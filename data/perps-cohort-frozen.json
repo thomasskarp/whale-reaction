@@ -1,0 +1,3719 @@
+{
+ "version": 2,
+ "kind": "jupiter-perps",
+ "frozenAt": "2026-12-02T11:20:55.865Z",
+ "rule": "owners with >= $100000 open on Jupiter Perps, bot filter on 30 days of position activity, top 200 by open size",
+ "hash": "bbe906d279ca8369c0f9b73f03ebe0bae8516b572e74ac3b5fd9e4a127496801",
+ "wallets": [
+  "67RzuDY4sWpfhMj76KxNrP57BFMAR2RHLwpSuAyZioUQ",
+  "4TUWahBJoVpHoBfgHsB41Lfps2gp35WTzsgr1WH2vKk4",
+  "8w7bcJVi6vpRC1o8LtmuLXmdkG8F4cEwJntnYyvv3Yyx",
+  "8Mtzci2dVHHFe7kVkXFCt9NegD84scFwGLjUp1WRZzoH",
+  "DyU61v2FvGRF4mS84kCgugE6Umm6crcuUwCPnBD6Hoex",
+  "CCQtLjUsRg1HhKte8theCC4LBFMRTxMzPx8fyzGjeKov",
+  "8dXAExL3ikQHZ753aeH2ygjert68r7LQ9NzZXFpgfSk6",
+  "HC89PkBwGZykxK6hpSWdHeAJJgU7A6HHJcmBvNr2qfnF",
+  "XLNEqFBK5FwNmxqCNfy1iaJ5GDfNGzKz1NALTpgPnco",
+  "CA3Crknvvy64xWrLaNCZqAUvuq4N6yBNyWVkFowwV8he",
+  "EzsVdvEdKqD699VE25sndNKuBXBeLC9kv7mvEJTpzsvL",
+  "8DUt4hCibfHYGx51R3AJiKevfay7iZCsSemU4NQo86en",
+  "2sw6zoXbTeJzSpf1KVonwPUqtmPuWw7jYH2MUNW625se",
+  "FRQxhmW5RZDsUwrag6gotN1s1CpGj59yM5hA2FifHTCp",
+  "A3sUdf2jPEPvp4y6ZsNJVy9NWt9NHRL8sLpL2YNykuK",
+  "GvqQTGHHjqAUSNUSGrzGw19FkWrg42PPru11yAUNbgiS",
+  "5kQFLSrENo4SZn1r5LUcSBtRFnfKtxtn2zmUaKhZvHym",
+  "5TF2T8DnuhYVyD4ZwmWaQcZLvP6UrKSebCBLtfvKYzbf",
+  "2hcwzJ9Jjb657EdDMsh7AtjcqTKBjXg5jPBqAkQn2tHz",
+  "AhHdYm4exzexzUdndkUoj9SQUGq3PA1ruFhTQD5LEKQ7",
+  "4MkkKooswfjm7Cfnc5BzBteXb4qyDcPqG7scWqeD7i7U",
+  "8XbMZJhUjtZCbvmHsM1vUDn69qajvjzHJwsfXtr4vxpM",
+  "4Tsa27MSbyX5kiGnb8JMiTMQgiFBzvPHofR5aBGxY8K1",
+  "emagyoxQTibVQ4j9P9qfFAaxV1ai3SULhkSwkACmuEP",
+  "2etqLKEnm8c9NZ2c3yzNDsfxJia77z2CpJkKPHXQP3XA",
+  "Aios65RTfmgKSAWyD19zsdiC51nTRBFSQeJ3mLhGAsNM",
+  "2U5H1ctn3T2cCXRh1gioL1b5nniCbpHfzDY2DFJEGfXu",
+  "6nKh7Y6Snn8LFDmWSmimsXbe33BajBSQR6vNeP1trY2u",
+  "8nCWjMKjbJ1EBLVpd6HrNT6nACmhuNv8iFBCCH3vg5hs",
+  "BGFmgYtFXvJDqmW7JPTdixhVcnEEC4G32oEXsjAgVKqn",
+  "A5METekcVZzFzzH6gtWmJjYnjoPrP856HKhVCyh8F7E4",
+  "5i9k9cBeVCkjWzLbp1uMe9qLv53Jqdvzhnk87qjLoK2F",
+  "FM8tQnar9AwHfhkjNWT8KcZKehiMdUzRNTXE1XYNRgdR",
+  "6EkYJHjQ7DTS6PnKRB6asQg4uwTUet1jEB21fDrs3uXe",
+  "GVAYjiZbxVe7YJhEsoG9jfqvpr5PqGN6kfQyg99ZzsSX",
+  "8z2ynVUWJzqZ5ppxReuWsdFwkW1uVXXVsNEhyqUusLEp",
+  "Hrnijd1zDttuDZwGwd9fqH9dKtNibSmfoUdc9eXFTZ7z",
+  "DWwC5fgArcSwkHPn3nVQz6KGLvE1Jn1WgMpnbjszXvrp",
+  "HjnmXgYrHnWMH8csxXjWKacyETVuyYDNQypUBztkdb39",
+  "7c5Ww6RphwPuYSzMQUXg4bqqoQ1wnVysGAFXV35Kdutf",
+  "CWbxEXv5PcZfXoU8nyGDfkiYScAwdeefYmdg1ZZLoMoM",
+  "DxWgi6mqZ6V6f7629fCvcgq3HL8hkavgNj7njRgeWpWD",
+  "CCP4JPsHvzbRzd1Ns9tJLpnaPENn5eKxbRfHYsQQNwTB",
+  "ChyxpftwqK3Hh5Q7WQF1u3cPG17dYVbNffCXMVeeDZFP",
+  "DztGxRibFtg61dbqJiFRZfCRWrUtX9kx31TBEutM3wVj",
+  "9Bz3Nuxn1RX3N2McvqjTg5jw1y7T7vC2Jwkb2vxLTWfB",
+  "AGFuhGQRW66TcW9Gx8cWzPXLs9sbFCpUfJtvMhaEyogS",
+  "FyHFEpRYYE5xgiArt3PSkQRH3xwWXMF6yLNExU7m9A3i",
+  "E95PaZhsPU5fBp6B4kg239BFjN6PgGkhChMBiidXG8Vn",
+  "CHq7sweZ5nvSsbAi43CaSd55zdoWwbZ77QFiHvTtSnVv",
+  "4X3QPkMaQ9hnSoNodAiGhCnA6fYUao6pwm6Hh8nEBJpm",
+  "AQw7fZiFZhSQAADaSuWb1TjsfBUE5d73vYmwQiTGZBSZ",
+  "FkGuQMBbVDHicQsdWuzrbGvqakWdg3nPRro9bx9a3Axa",
+  "GazR9LjjQfBxdCjEQW9Rq2qJ9wAFGejdRKi2eshMQKe5",
+  "6EG1Ti4tjkiEnwVwtFo47aL9hvywMYYXeXxvwreFiY8d",
+  "ALkukYWEz8oN5yqULGQB97Zmgkr24vc37b31puvvEMw7",
+  "Ec4sDqkYq8q5iV2SYfpdzt8qqsYtW7EcJRZFBm2tveDe",
+  "4t8iz8388KtP4RzS6CeR6CydqvAKpzC5Kd4A3quhtenN",
+  "GLtW2esmk1vAzPbVHeiGGRfyrngyifYjMAuuS7BS87k3",
+  "9QDuAixK8hZtHTnaqbJYeYeN9F3cvBkCQtVvQUjAtees",
+  "GR6qxgxgJa4GBrxKXHsokFU4BcZvhXFKN1ASn9VfWiFd",
+  "75JnbpCxDpv39CDco8RjGZTwxjr3o6NKvcy6GVfwYhNK",
+  "uyyB9WUUnCFYpVU898HexqjiAxZnamCuxfhcJCPwART",
+  "8nL6oVheoWGdHCYYBKqoW79DLDaWiGC3Defy5zHaStYv",
+  "QUXPCCYSQX8iRkUzyzA8JJGH6dzwDeA1CFHeK5Ysvdb",
+  "3RMzZL2oEcUDtv5igCXUQhCpYU2dEJtQZSWMpor3ptLD",
+  "4YfLsTMmubBDXcgAZe6p9N6zwkvqzKgpwegNBqxxnUJZ",
+  "GSGjnLJjee37L6TdDAwxzPSj5Nqx7budu2J5yus3ZYyF",
+  "75FLJiJKbmxUFZCAR1gGPZzAdygj1an1mm1X5UronyH2",
+  "BocyAqQnQa8yedTTgUKYc6kKPCDR3XRfadmypb95qAUn",
+  "AfCwBaCk1Gsh2MKZoXzm44VLZAGDVikPwPS6YXuHen2g",
+  "5Q1dHYZm42qz6z4adSTUgsARhJdYWZ3smX4rwmgGmuYz",
+  "82FaUKBL4mhoY3B11MDyDNAbnNkosGqqFyW3STcQ7ccF",
+  "6X35EzmwfqJauQbbYbsW6PqvxqpawsmpiMiXCjQESynk",
+  "4qKrmVzze2NPxqP1gmZrYxEUv7mAccQc2E1EEBEhEQin",
+  "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+  "oxcMUrdRU8ACU3RMPDev9mwcxWc8rYvtK9yidRB4nYJ",
+  "BZ4LvLqPzX5We5yhN4QaCyuhCQ2mZypfFBSh2jvhS11P",
+  "9ZFQSXAY6FJJjgX89iW5MJEYynSc9qXnUKqVmVyx7BVL",
+  "6cWYD5eW8Brs7QqErvkwdWYtYpWAQFDdxz6nHTBPpgHA",
+  "9q25ngX4eHSpKs3UxrM9DST21f4mc73cRGSjmpUUFUcX",
+  "FrMhee46Xqb3oAZ3ibG48o1CiAgUe4WbmQ5tVRwSYQmN",
+  "zFxeKuzJLYZf5TWTCk4cWNccEhtUs759SFsW1WpMotU",
+  "2r6D9hc8jypKAM2q7oxXA49gFYZKfcPW6WRV5PiT6CZP",
+  "AQm8HyDWmWLGpzwBD8HWb4bj95X92GNgRx4UePzLmNzc",
+  "J9RwPpjfPQoSfYdXrTBfqasaYq7VJLxtpVcoKjpnp5kH",
+  "HyNtfFAeqPRcJDf5pcUEH8UgDzxWLhj9zPkvcMKQ1Avs",
+  "AfBBsB8PDQaj8JrhoBjyHPAzmJrCLde3x9WuUq1wrPwF",
+  "G5KTxTz74icMwJYxfJDuYeYLRyJU29cKnR2bgecP8rNm",
+  "HByYwMBn59Hn7A9JiLwmHCv4T2UsfDHefwaEShNo1oY6",
+  "GTVHeYvXW3SNESzUSbyg389AT8ikVMLzDG5Yn936tjC6",
+  "3cTB2EoY5tnwHiFGwXx9Q8AmGDtALpajjkHt4wm6bFzk",
+  "GHZfurDHXN69c5HihzXDSqeehFnztoqXvM6CsiZKtyhW",
+  "8bj6A3V3ovh66zF51pFmnk5YiAijpb6JDkBezmzxAhxg",
+  "5SQmghQuGsA3ztPVMYLv26xaMPxyGP27u1kUnUWTSm5m",
+  "4Y5pTNqftHFzxKCAPo1HmiY6K5PNvtkKzKNMJqtCHh4W",
+  "5Nky6uHEpufa3TWYnBeq2wdAoj5AJzcuQno5bFGqvRGi",
+  "DaBBujR23Jy9apH42DtZ2BaF3JrCNh9tu5bzEN58TQE",
+  "9P3g7S92eWpAAG94rq8xsvDNvPcMuJ7yiYPRUyzGRUz",
+  "5PWMTAimR3Gp8jf6zhVaXugA5YrWfZfsCTPqr539uVec",
+  "6XCSYQvYLtteFxfLdSBgjUhHAVJxZ4CMM8eQcYzrDoeB",
+  "CmH7tnpyaByr8J4hWTUgdqS63vLdsLD6PRSAyGkCzAEh",
+  "DGrtAQEdD8ieEoxEZnPTN6DNENYDK2WANRdWpMLGdGHC",
+  "5gdjKyVYmWthbBgNWVVugcB5oqKnPQWwEFTpp7zifY8o",
+  "J4nzRVgwfFB8ZVbKveSzGkNAGh1sDdPph5NSBKChPAKq",
+  "84U1cX6xnBgLYt7GAHE78APg3ydJH6WpHUXFRneoL9cN",
+  "4juHmBZwJG3qbqx8WMVxc1xBk76MLEiL2FeX9gib1DNw",
+  "FdjGTYKMpB6Wgj1RAPnG1RQ43jLW7H6KYtLhTZdNL58z",
+  "4tdpfd64iz9YkkbqF1BBeaJYJphxtrXy5ChZbLffewR2",
+  "CRDcPZMKevsAPfxtDE8gW2dcamvPPKEPaC7ksA43sD73",
+  "2Eiawrtw8B1t35wbj3YsEmXy6nS8XCHd1hWoKtTWUdKu",
+  "3QPFD4fWNT1C5qmRc5exeCSsTAnAX1tPY4Dc58jrwMjD",
+  "51vrHHUkX6E6CWyBp6JjCNnaHaSqaNiz62quDtXgGYSV",
+  "2hSGzqGWKkSri65Nkdz1NS5Wk7ucoaQjXUGYiTqUt9Bo",
+  "FK8M2UERzrgcQsZppmR1wTMWkTZup4n5EsKpRGSPfKSF",
+  "HmpqcXPn98SMGkbSE2w4oSi8V615X9KJv5ifvMQMvx2m",
+  "GykwUwgCXkAZ5Zu7Jr8nUDH3KRZheWrE7ffDXnx52ALf",
+  "2zntBEiYDLdt4ixgH5R9sPP3MZVE4jA3wpJ3KJuXbFrx",
+  "FsRrwxLcXFDF3F3iUpyxPB3HZngJPEQEGNZFUvPnjRuM",
+  "8SKUKbiBmRcitWgvLe3C9YaokBfHMxvUvMAzgFP7dwNE",
+  "AfZGaAfb9KB1gmr94EbcZh7KiA4GkkVMxBoG5v12zdjU",
+  "H1ReNxGZK3yX8rUMr9uzL9Uh5cuHmXXKbrqadeTwHr9H",
+  "GiVcsC4rs4axB1N7uy3Q8JpfTve72sy7RttHb7zwLHz5",
+  "DKXSktawVAHpM3ASxnKFvwsLgqHARhPpdf5TXrunNZCN",
+  "J6YZemt2NbeGK2ERrp2HoZn58azRk6Mzu96PCJyj9pdd",
+  "boss4SwqjCyHP8vhV9yofKDtG93sTNRxW5NW2bcnzNS",
+  "8Dz97jVJedRJpETe27PZuexZ78RSaknjp83TKevYEwSA",
+  "B48ksS8PgFpPSdYoKXBXZQXHXoewgcVCcgn5de4BsSwP",
+  "FmZzgbsaaeRjesCKSc5KuhbmSom1CCeVY3PxLc434Vrt",
+  "5D73RraWbNa1zZwqiq4u7YbW1tg9bEijqsZWC3pejCvC",
+  "AGtCqfRFdv94vCJPU2vQFEfwBrs1XVsnoXT8YkLBuHdk",
+  "HHdf8EFmTMbPaqXaUnsp2YqEkRM2yVA5c9Zm95YFyRMj",
+  "73y1CNZncvNwxbX96CMisbXaLeCxsLmqP28TJWoU8drS",
+  "2vXsMnyXwL8ekw3EbYk8owEXeR7ebeRasGmY6remy4Vu",
+  "EZ3f2M7whnGDAezfQPmrZKrMagBK5AHAbfqYGF5tL1yf",
+  "2DG9Qjjq728PiCPPdpt8ZnwFPRGY3CtegvT6rs9RC9Ce",
+  "9MCjXSQbfNdnj5EVNWWNX7d8cFoFRpRtWwBgUn7HePn7",
+  "DAFX3QZL4fSbp3WkrYXUv9nbHoYUiwECo4YxhBznTrea",
+  "6p7X8wUehwX3ybStXHwpZ7CrUp5hSQfy8LRW6EmwU6Ke",
+  "7qWNvn9bDcMrY4VUxAacrLw5nSKoabHNUKWZ6ojow5FK",
+  "2TdiptLxHfVMW7yvaDxZ3qpqNcKDpLuD67A4j3Qt87Cw",
+  "9Gk1SKDRSxyZ7jKCG4Cnapeoyua3STyEHDXjBsmxQbDZ",
+  "3zKMRRb33CxRSN6LzDmzoQik7ZXE1w93jGU266w5bUdy",
+  "4UaG8J7uT5aTpSUeT3CLw7YMDaDUqwdPjaDhqdHF5mRo",
+  "B8JZFf794tKuGKnGeLJeMD4LEtaysgL78omdFSfJukiX",
+  "92PvppM843ggGXXCCS8t44r2uk5YVDzYWxCUo5pwGe7t",
+  "E53wvsSebhtZviCvDV4hVC4ieCz6n66JTdBrBBV937TZ",
+  "8LXPFBQCkN7wNtZajCg8b8gSabDTFZZUJhJRAiQoojd5",
+  "2BgQnjrdRV3Qg4b2BoPHRKg5VGUdcmsz6TTS4EDAArJX",
+  "BRg4oJU87CnYeQTQcAbwQxACJaTBtdHi2kZw31np8ZQ2",
+  "EB4ZC3ooWbAZHKgvUpTeWUEpjPsUFTf4UnFBxJ25QbNZ",
+  "4gQSA27TWVkj5NEZcaZ9uJTDhZQHrcDfsJnVUqV9EhhW",
+  "8DN7otuvgp681J9rLaH1HqH3oq8mWjYDQBNNxzP8NgPo"
+ ],
+ "openInterest": {
+  "SOL": {
+   "long": 46014137.50418698,
+   "short": 7471853.722127998,
+   "positions": 3274
+  },
+  "BTC": {
+   "long": 29800174.121999037,
+   "short": 4537071.946421997,
+   "positions": 1586
+  },
+  "ETH": {
+   "long": 4562056.841308,
+   "short": 1431846.035537,
+   "positions": 639
+  }
+ },
+ "members": [
+  {
+   "wallet": "67RzuDY4sWpfhMj76KxNrP57BFMAR2RHLwpSuAyZioUQ",
+   "openUsd": 4659053,
+   "positionTx30d": 15,
+   "positions": [
+    {
+     "address": "ED5cGudvpiVxn9qeVwGu1q9SE6YRaxEJnw3ncG8ojzDt",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "HXCF1r6SFCKweUvjGVUnQgEH3wVhnDrunNFiaoVR9ER2",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4TUWahBJoVpHoBfgHsB41Lfps2gp35WTzsgr1WH2vKk4",
+   "openUsd": 4658849,
+   "positionTx30d": 3,
+   "positions": [
+    {
+     "address": "5amUTVnRJtekQZvTkU9ksS36pMGxuhYwg4vWQygcrDzj",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "3eEpx6NMgijYrDEXhBbJCnJbVbBDyiiqUKyZdgjRqu3D",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "FVvVgCWTBK9U7a9CuEXPpGP1Rbmgw1UpukAQfQ4NS2sb",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8w7bcJVi6vpRC1o8LtmuLXmdkG8F4cEwJntnYyvv3Yyx",
+   "openUsd": 4614236,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "BBAFpBnSxEqvPdsFQpLEZG82BRvPrnB5BTczJHiwVNqJ",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "Ffz9rxyWyGThANUWdxoJfBKnMAUVSVedU4wnRgGkuEqr",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8Mtzci2dVHHFe7kVkXFCt9NegD84scFwGLjUp1WRZzoH",
+   "openUsd": 3559186,
+   "positionTx30d": 9,
+   "positions": [
+    {
+     "address": "DoS9e4UZ3ByriQaVh18YjrqpXdaf6BqqHwdRASuyywFd",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "DyU61v2FvGRF4mS84kCgugE6Umm6crcuUwCPnBD6Hoex",
+   "openUsd": 3438253,
+   "positionTx30d": 550,
+   "positions": [
+    {
+     "address": "4NVTUyhZqudhpTJNFpLQtSC1JhjrbeNSEAt2jN6TkyHa",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "BFYxw3vnUjQPjQP3CV4ieuvvfohJpmCHCRCAf169UfhV",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "C7nwLzPgiWby2kX7HiqK465P6pRjvWaMWBDXXpj8ZkEx",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "2po3E6YAFmbKK6Eadcwe1hSsoaRDJWnVeuLSMMr5PgSn",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "AfuP8pSVgyeGWNZxMDiH6SpTNagT3c1DsrFfiAJUsBzo",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6ykiP8KdUJytXxqU2QEBX3DPmEu6HoFiLp3jyixcuGec",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "CCQtLjUsRg1HhKte8theCC4LBFMRTxMzPx8fyzGjeKov",
+   "openUsd": 3213277,
+   "positionTx30d": 12,
+   "positions": [
+    {
+     "address": "4t1mFP99ZrysBGubKFKhq8KTtaqE7X8kk4nhNwuphYD4",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "EWVYAMXoGqHo9gMNsbXG9jiFmKXqbPeBfBWuD3YWUj8v",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8dXAExL3ikQHZ753aeH2ygjert68r7LQ9NzZXFpgfSk6",
+   "openUsd": 1767506,
+   "positionTx30d": 313,
+   "positions": [
+    {
+     "address": "CVkQhCUMiJSifScE9yL7Q74fhxYMrQixGscZnnTdNAyR",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "EdVc1jpYtS1owZxxaJhN1NXTHTJXgYvjp5rADiMtHRyQ",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "5VYFefDKgewstKtRz5Ng6CnmkiaEhMCmtYgr1YPYuHLq",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "39B8VhNPS2oD85Yc6SmeBPz2vZAVgbSynnVDBxGYf2eo",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "mrBiZ4sDzmVPum3ZuaJuPWa43mrZpoTURZFPdGmPoX5",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "HC89PkBwGZykxK6hpSWdHeAJJgU7A6HHJcmBvNr2qfnF",
+   "openUsd": 1416651,
+   "positionTx30d": 28,
+   "positions": [
+    {
+     "address": "4VZB53vsd4qZDrmK9StP3gKKHe2X5HA2wS1rJG3Vbtfy",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "BikQ5LZ9uHDBSX6VJc9PuV8WUFRWiRYaDDu6pMtUB3dm",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "5TWupweKQqYUijtcErnd6TohLSxXCHyUU3PAwreSrY5v",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "Fe4XyayLkZJkXNGMCAB5eDnydCRKG9QumdtWZkrf6Eg1",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "H6ALnAKKtFMmyKB5Uiz8QyYF2Vg17QbGrGzfdrsrSEc7",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "HwZkEfLCuhUXWUaZPdcnmU3oGbLYBSAZGUTgNcWmzmjT",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "XLNEqFBK5FwNmxqCNfy1iaJ5GDfNGzKz1NALTpgPnco",
+   "openUsd": 1240247,
+   "positionTx30d": 93,
+   "positions": [
+    {
+     "address": "CqQV798GChTBM3aKY9hw6t5cgBkeuJ52ZF7EAiLkpNYG",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "CxZFkhmFvYgKKbUkbxcUwLBYuCKwSDsHZW5wLtFqHBcc",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "BvYFE5eoa3L3XrSjNsAGNwZhBUUmZLEHbcGK9qofuzgp",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "3Vms2kPKH5oqjhW4n7ne73czHhiEwR7Q6B6uggRn2cka",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "GQf7t7YUb213VSqVZNvxHyj1wFLct4hmbFd9KcDLBmAE",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "74CnEMUXutNwwKuRw73huXiSUpJGJMAticLuxXvs8knN",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "CA3Crknvvy64xWrLaNCZqAUvuq4N6yBNyWVkFowwV8he",
+   "openUsd": 1206270,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "BJ5AXP2brgrzYZzzmS93PEE8ibkuyMAKk2NdWsRDjFm2",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "EzsVdvEdKqD699VE25sndNKuBXBeLC9kv7mvEJTpzsvL",
+   "openUsd": 1191364,
+   "positionTx30d": 66,
+   "positions": [
+    {
+     "address": "GN4PP3QhPU84TLAYS6TjWD3ugiNQfwWz6tYzNfxiA6d1",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "AHUAk3gwzzeuPEgzZLtP5sz4SUA1t4bhCztWHBuQZYg2",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "CW7T6YaXJqo48C1sowoSpTxGZf1gnd3FmbfyYVY4WqZ",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "8DUt4hCibfHYGx51R3AJiKevfay7iZCsSemU4NQo86en",
+   "openUsd": 1104423,
+   "positionTx30d": 29,
+   "positions": [
+    {
+     "address": "4XxWZEvqJuBaF5ibr23wvxKsodrpFwp5FPXwywYUKweU",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "54i1Mtvw54G9iYREFt9ZmvkQRDD9syVLTNfkKQ1ZwVfd",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "GfWGarXQpydoHzBJPJD2AQFbfNz7hMekyDFPGo9GQcYF",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "sYZxUy2QYL1JegASJVoWq9RY1oP8ToN7kCv2DKEEY9K",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2sw6zoXbTeJzSpf1KVonwPUqtmPuWw7jYH2MUNW625se",
+   "openUsd": 953619,
+   "positionTx30d": 371,
+   "positions": [
+    {
+     "address": "CamwzAfJ5tUh9WYibGHHQnMKKtk21mRt8kpYfd1ADFjG",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "DY35hPfvojR7hDPzRP88cHNC6JJtYaRb55fQbiYEWDCa",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "DsrdHZM2pKXVde7xTfjk3pRJc9Fz1qk9SwnxuSrKPY8S",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "ENzS8nQYLjY8Hv76JyZLWttrCE8eYHGv8yWpxV3bVv1W",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "5NgaCB2z29Ex9XhcnQGvWaBTUboDVDQ7ZyzrDG42g9XB",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "FS3YBFMpLVekUrwtscdJ7NHi6sRTK92biMuuQksRuTmr",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "FsGNkJhd6og91oGfivHLh6Weyu7ydxghjG58DxZRTYYQ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "GAnKzd7EknHUHqCJFwhU8MLxXvL2FLj7KxEz58EMmghA",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "AdiRxYJdmsr7zWLSxDxEcnNRwA2G3aDoxEMbKMkPWV3",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "FRQxhmW5RZDsUwrag6gotN1s1CpGj59yM5hA2FifHTCp",
+   "openUsd": 699070,
+   "positionTx30d": 35,
+   "positions": [
+    {
+     "address": "Bw7r1UxaDGAroHSDcLfzqdHwpKEmSbRAR4CYzQFvC8xw",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "HbKwwxBWwitpZyzAUw8wnGd7BdSyP65wjc5qRAxtQ6BG",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "A3sUdf2jPEPvp4y6ZsNJVy9NWt9NHRL8sLpL2YNykuK",
+   "openUsd": 686924,
+   "positionTx30d": 50,
+   "positions": [
+    {
+     "address": "DporLgahpY7K6q8M5QAkxu9uWWeGuCaPJktuX2ZAQANj",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "Dw1eKAvbsPTqf1JBDRwz8p71ivgtCcYJmJpCuYMXj5jm",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "6qmUAXM8Bp2WQ2vpX1qSZoGS4uWdQFXUXg3pGcnKRKKg",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "8j2SFsLzsLhTdYZiH7x2oLqpgKMUhLssbGSbcJih9po8",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "GvqQTGHHjqAUSNUSGrzGw19FkWrg42PPru11yAUNbgiS",
+   "openUsd": 685344,
+   "positionTx30d": 7,
+   "positions": [
+    {
+     "address": "Dr3kjJkgruzEBEYgooV1MPdrXdyorq1UUKkdgFbPyVoS",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "CBaqJFRURK4kQQfT5L1itrb6jPafVshLNa43iegxdWtt",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "b1DUTMZqRH1PhBUTBjiTDLEbrHj2do7kYQqRsJoxhAx",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5kQFLSrENo4SZn1r5LUcSBtRFnfKtxtn2zmUaKhZvHym",
+   "openUsd": 667692,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "Dji51DT8VmHopmroipenRcjb3s2HhUj2g6PxeDHGR8E",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5TF2T8DnuhYVyD4ZwmWaQcZLvP6UrKSebCBLtfvKYzbf",
+   "openUsd": 657353,
+   "positionTx30d": 28,
+   "positions": [
+    {
+     "address": "DYMKfoNfRkgAmz2sx9vzUuvpRTae2Jj8hLPzAZCsGNrY",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "Dt7CsmdW158QqgoePcfh8WxmXNfhKSSL4yhtRUBj1USd",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "EFyhMhAansGsSD4ZhXXVqmv5B7kv7KSHdCR7Dg4kqXdE",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "5PLndgUGuWHEg4ARjrJ48awqNgAgDyVoqY22kNBq9f8N",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "AHRyyhzwET7NbwQULqm7sGBLg6asWTjPBJAxuFuPY8XF",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "ALSHQQfcz6wPkhYWHPBKYVWzsJmPZfmRjNNZeT9qm4wz",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2hcwzJ9Jjb657EdDMsh7AtjcqTKBjXg5jPBqAkQn2tHz",
+   "openUsd": 606249,
+   "positionTx30d": 102,
+   "positions": [
+    {
+     "address": "2T4Uzjpt84AUtu59HeHLXgAMrXZZ12nmXjWcSoy7PhaG",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "9v28WQT2g6PnkMZd3ZNuNHJCzPYSqdj9svSMR4eLA8m4",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "9zmHdZHHL4fJAbLCgprgFrFXwC2Y42xYfLJWbYw8vBZv",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "AWJLc6NNoH2Cpv5C7muSvPzMH9V18jPqB7gfifMh52AG",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "AptmQS2cjyiHTasLH32Tcv8Ks27jGH64uqnhkspjY36k",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "7XJEPN1e2LKzLkiFDjs8zQ22jQK3xcbiktAu8DrmDxEt",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "AhHdYm4exzexzUdndkUoj9SQUGq3PA1ruFhTQD5LEKQ7",
+   "openUsd": 507493,
+   "positionTx30d": 41,
+   "positions": [
+    {
+     "address": "DQ79VV7w8Q9FXDqmS9Q7ESMBzLRZGkYAoqK528gHPfSU",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "5P9qCRDq5AipUvfmnVJgLrekqQYz4ciVPE23u2NriTzv",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "74kdL2ym7XDCX7DBWFDuhvtgxZyR4ScAfPSX25r4aM82",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4MkkKooswfjm7Cfnc5BzBteXb4qyDcPqG7scWqeD7i7U",
+   "openUsd": 504355,
+   "positionTx30d": 27,
+   "positions": [
+    {
+     "address": "HHvvbfnst9Q7KT4SjPvYXeseesRkT6fgGvgyQjDePo5Q",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "GtggwHjj1a7XrBaqeVFXvjDAw3K5fnR1Bj31HZoYt8b",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8XbMZJhUjtZCbvmHsM1vUDn69qajvjzHJwsfXtr4vxpM",
+   "openUsd": 484651,
+   "positionTx30d": 176,
+   "positions": [
+    {
+     "address": "42XrMMH8pRGU7t8hVBwY3zaH7jMAMwHNGSUXw3JHxxCY",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "4tDo8qdUCvyKeGofX7z8NGq5HjPmYKkfdohSFt8MBeVW",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "5AhwFHWEH2M4aY67hDrQHSXMsawZ2kwaa4WTCvZFJZLr",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "ESdGcEjEkCWSYbLFk8ME2QAhgN7SXpvCNVG3gyXHKFNJ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "Ei8ePPNPK1YUUQdW8Uws91Jwt5tvt4k1BFxEQmgJScuF",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "C2ToYj8iTSLYuL2tmip1naGdFJ9SMy1PNSe26Z8anMJw",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "GRRXPjSH1cLXdgSCHTcEEDASxhbcAqTBeXhWRXpmrAgp",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "HpUPicNSp8YYTLW5Du9M5gwo1SV4TTGkNBDAbP6EU8eF",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4Tsa27MSbyX5kiGnb8JMiTMQgiFBzvPHofR5aBGxY8K1",
+   "openUsd": 478754,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "Cay3ZdHxbMjZVRBu5aNJ7W5W4hafbvYm1hHXRGdJLgaC",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "emagyoxQTibVQ4j9P9qfFAaxV1ai3SULhkSwkACmuEP",
+   "openUsd": 478522,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "EftHwuKrCAYu65fi6uLKMXW6wzkk33JYDuU8PfVNiK1g",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "6KMSWiy3BaBsgcpT47FfwrTb8eDjP6HBrxStRXhBoYgp",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "3PiRtoMpPumkWyG7QHpz1hUbDMMsuhtzeiJxXRypU7dT",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "ALQR7tnvGGmvSKvZZpUAbV2n1G4EwUtfnVLo2yNZtyB4",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "2etqLKEnm8c9NZ2c3yzNDsfxJia77z2CpJkKPHXQP3XA",
+   "openUsd": 469197,
+   "positionTx30d": 11,
+   "positions": [
+    {
+     "address": "DcJYyV1GHER4Eva56vBHQMYVfaAvaReV49Ve19baycXG",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "4VQesHSSw9f9z3hqJc1NTUEjqLKXyQMNui6EhjG74rM7",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "5duF7qnd1HpizZXu63BQf2PpDciez4uVNFhFAZGYRBJa",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "Aios65RTfmgKSAWyD19zsdiC51nTRBFSQeJ3mLhGAsNM",
+   "openUsd": 440000,
+   "positionTx30d": 20,
+   "positions": [
+    {
+     "address": "2TgBGrNyLMaws3x8V3qaBt2fDAKxa8Ft35XiQ2MvfCyL",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2U5H1ctn3T2cCXRh1gioL1b5nniCbpHfzDY2DFJEGfXu",
+   "openUsd": 440000,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "B1iswZvdHWFLHnfT1YttkJXE2aocbmGBgb4FmQYDq8yA",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "6nKh7Y6Snn8LFDmWSmimsXbe33BajBSQR6vNeP1trY2u",
+   "openUsd": 429268,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "J2zPeAVMT8rjU623D9oZUyc3dpWJmHzNFq7zyvTRDVkA",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8nCWjMKjbJ1EBLVpd6HrNT6nACmhuNv8iFBCCH3vg5hs",
+   "openUsd": 421821,
+   "positionTx30d": 220,
+   "positions": [
+    {
+     "address": "6zXxdrTm8MkLXK6RXCiE48hHewwY5ityu26sMAvQtb1M",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "BGFmgYtFXvJDqmW7JPTdixhVcnEEC4G32oEXsjAgVKqn",
+   "openUsd": 399936,
+   "positionTx30d": 164,
+   "positions": [
+    {
+     "address": "DH9pUPk7azGR3swTLPjGuiMLLWu5ZPe34PnuF76Xez7D",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "4MWdwtYYLYJ3q4duScSDBzPrktLbu6vXeJVTw2RpYfr6",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "Frc4JH4LvkXALmqB3hsaHoPE6pxQ2rZg3bfgJAVNTUDs",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "AwMEqpJrTUPosNBktdixstvpX4e9VeQJGJbtoDLej3cg",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "HFxd2YawXYLdr512HWLyJxnwsXS2yii2GthZwNMXbR4M",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "HgL7kR3JdZvQiB9Y4oaQnv4rjV11bZrTsgoVBBgxeC4t",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "7yy9tLTCzB6n55fskn9KW6YGr5K2HTnfTJvuuEduh9Nx",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "A5METekcVZzFzzH6gtWmJjYnjoPrP856HKhVCyh8F7E4",
+   "openUsd": 390626,
+   "positionTx30d": 4,
+   "positions": [
+    {
+     "address": "9RSM6ETVenTCTCvMVHMwgh3f4dnY7yBpL1fMmGyvZRdQ",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5i9k9cBeVCkjWzLbp1uMe9qLv53Jqdvzhnk87qjLoK2F",
+   "openUsd": 375000,
+   "positionTx30d": 12,
+   "positions": [
+    {
+     "address": "GUSkkcZ3dSoTyntqZNtqzvTyAjTkG2QY9PmsT5krv6ky",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "FM8tQnar9AwHfhkjNWT8KcZKehiMdUzRNTXE1XYNRgdR",
+   "openUsd": 375000,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "GXKq6mZVuE4PafhkhuYazgnLn7xsTXB4QiZSx98ELpxt",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "6EkYJHjQ7DTS6PnKRB6asQg4uwTUet1jEB21fDrs3uXe",
+   "openUsd": 375000,
+   "positionTx30d": 16,
+   "positions": [
+    {
+     "address": "HCZeo3Wb75ybBU3cdLDCfLyEyNp8GcwFWXHLkHW1yNjg",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "GVAYjiZbxVe7YJhEsoG9jfqvpr5PqGN6kfQyg99ZzsSX",
+   "openUsd": 375000,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "2N4YUPBrL2knMXaX49Wo7jrhGBTUH72vPyQRgGye9eRZ",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8z2ynVUWJzqZ5ppxReuWsdFwkW1uVXXVsNEhyqUusLEp",
+   "openUsd": 367225,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "2AHJ5JPwUx2RbYpk1kjSTyPu7X8Cvfcazi2mzGuFJwMu",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "Hrnijd1zDttuDZwGwd9fqH9dKtNibSmfoUdc9eXFTZ7z",
+   "openUsd": 363221,
+   "positionTx30d": 84,
+   "positions": [
+    {
+     "address": "CjJFjzdHNVjqWQZ4VCJKqoWyp5JAU7fCCWmUtGR22EQh",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "H65ZCtFU3bi4mcMArXUvN9gq64vxSqDyJotkyR7ohHTU",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "haeQbuq2L3atSSzwusy5586wHRpDyxQkbyC3xf4eTrw",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "DWwC5fgArcSwkHPn3nVQz6KGLvE1Jn1WgMpnbjszXvrp",
+   "openUsd": 353372,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "318efKxB7zcmc1G5shAieaAYH3fca5d2xJUNtzLpNtdf",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "HjnmXgYrHnWMH8csxXjWKacyETVuyYDNQypUBztkdb39",
+   "openUsd": 324688,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "4a9tUKoc4zBavNbRrWUWdRUHkKtHrGrbsf5DD5NmrPZR",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "7c5Ww6RphwPuYSzMQUXg4bqqoQ1wnVysGAFXV35Kdutf",
+   "openUsd": 324100,
+   "positionTx30d": 3,
+   "positions": [
+    {
+     "address": "CKwt92QqvwR4pVM3adjgC4Vg4EmjdnCpnBwBT8bMvXH4",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9gzsyVN88hdpzEmKsH7anyFs5y8BwQZWPKqki3jnKgoZ",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "CWbxEXv5PcZfXoU8nyGDfkiYScAwdeefYmdg1ZZLoMoM",
+   "openUsd": 319892,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "9NqS7KT6xG8KZgpYFEruv4Z5VRk7586x2wuCrXhXpM3D",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "DxWgi6mqZ6V6f7629fCvcgq3HL8hkavgNj7njRgeWpWD",
+   "openUsd": 318529,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "BVgbyVthsujQ91kzuqte6n1X2ke72sy4XCbZ5QKh9vs1",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "CEPoE3DgLA6D8gxzLHYxD4hwC3225ZdRateNfrMag6Xp",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "Apn1sgzZPmitvzCwJ5uK7VE1vFFju5DTkJEtTDhRHery",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "CCP4JPsHvzbRzd1Ns9tJLpnaPENn5eKxbRfHYsQQNwTB",
+   "openUsd": 316260,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "FNoXYJ7fX1WgEmZuQcJZj7qdR7YzYhbvekebcJQc1wLJ",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "ChyxpftwqK3Hh5Q7WQF1u3cPG17dYVbNffCXMVeeDZFP",
+   "openUsd": 316207,
+   "positionTx30d": 20,
+   "positions": [
+    {
+     "address": "FDrzZNoxDgAYeAbKgW3UuJferH4iPeHRAaLwWGSyx7uP",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "G6XM7YQv78zr4QnY2qwsCVCt7sXbEkfMPsckB5C5MTbP",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "DztGxRibFtg61dbqJiFRZfCRWrUtX9kx31TBEutM3wVj",
+   "openUsd": 312293,
+   "positionTx30d": 4,
+   "positions": [
+    {
+     "address": "CE9Kn49XJNvLKokgsPRX5pBe56SZQGbmxRgtq6gQV3RZ",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "2Z2w3rJcg6vVasBNTobT3kbdndjVc6Si3eFFx5otByZh",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "EKBPyzvWSirVbDrQ8NRDW7fUAgdf8s2rBkgudk56ruZ",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "9Bz3Nuxn1RX3N2McvqjTg5jw1y7T7vC2Jwkb2vxLTWfB",
+   "openUsd": 309469,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "CJDdyN7vVtjQC9Ba8nfAYryuArQsm1e8AXsVm4fMzXd7",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "AGFuhGQRW66TcW9Gx8cWzPXLs9sbFCpUfJtvMhaEyogS",
+   "openUsd": 298109,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "DqbpuGP8QfyKHHzBWLynbhabTtJsfBYDktNCuMETSMUh",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "CNXgFhh76uniKsqocyh3mqx3u82QhBePCNAk1yRaLMCS",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "Gzcxuj2tEKKSFAjSkqd6kozE73Pn7Gk9WbKUh2fct8Tb",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "8ExWEKJVoMzXqUYDVoCXAuaYrs7EeaMha3emz3ZM7pD4",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "FyHFEpRYYE5xgiArt3PSkQRH3xwWXMF6yLNExU7m9A3i",
+   "openUsd": 296173,
+   "positionTx30d": 16,
+   "positions": [
+    {
+     "address": "ES6LyqQypbU2sufXP76JDXrKcVQTw8vdqLQXB72135gU",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "B8nFVERLvfK2pu9XN9MFpK31xUtFcqiqtNKYDEUG7peS",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "3n2r2KE9iuxq9YcnYFcMG2bziTAdZeLZijx24h2799aH",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "E95PaZhsPU5fBp6B4kg239BFjN6PgGkhChMBiidXG8Vn",
+   "openUsd": 295363,
+   "positionTx30d": 28,
+   "positions": [
+    {
+     "address": "FJMFzj6raAzE33J553x4dh2NBXoizMMaGTEqzrfGiQp1",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "3AuSfvfaXHmbxJwgFR2nP3B1TVRiUrPxBSA8p5G5k2Xn",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "FjYU6AFprfj4AXx5VF9pw5gDTCcjSovg3tPKPrjLFvEo",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "9oQdCQkNh9B9v3Y7c2bnd7QzVhbkkHfA8t17Y3rK1qRQ",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "Ho2AN1pD7EHtkPpr4JMWGdiHQE6aEV3Nb8zqZA3SmoAt",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "c6NQraCEPEdUpLi2Z9bMf2wWYkmfPmdiKbmvcZUPNvQ",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "CHq7sweZ5nvSsbAi43CaSd55zdoWwbZ77QFiHvTtSnVv",
+   "openUsd": 295096,
+   "positionTx30d": 1175,
+   "positions": [
+    {
+     "address": "DcBiArvj1pQf9o9Ug4gPpN3MUtaVfFSXAR7NLfWKYSjr",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "2eneBNhCWbgGyAwePG5qCXmttNcjtmkvCuqv1nZiZWEj",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4X3QPkMaQ9hnSoNodAiGhCnA6fYUao6pwm6Hh8nEBJpm",
+   "openUsd": 292425,
+   "positionTx30d": 18,
+   "positions": [
+    {
+     "address": "53JvhwaX3nwgyibCRBtzxjpKL67DkkKz6gD3cYQ22G6S",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "8TZFLiSXvwuAEckAQhnuYbGyPJX1RYCmADiZKrtNYKAt",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "AQw7fZiFZhSQAADaSuWb1TjsfBUE5d73vYmwQiTGZBSZ",
+   "openUsd": 291242,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "7qAFUvRQTERi8WNU8E2ETN4GmpH83tYViYyLqs6oesML",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "7sgQHL6y7ajgjLQ9GJL8BioPjEPyx7qkUwNSmqJnwR1K",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "YiM53XhoYh3ApbvsJXgXy2wNEdFXJzuVuxpezfm6vgX",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "FkGuQMBbVDHicQsdWuzrbGvqakWdg3nPRro9bx9a3Axa",
+   "openUsd": 288250,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "FJN6iznhLB6B4rcrmFv1kN5xeivG3GuKRUA9XdrzzSPx",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "GazR9LjjQfBxdCjEQW9Rq2qJ9wAFGejdRKi2eshMQKe5",
+   "openUsd": 286935,
+   "positionTx30d": 62,
+   "positions": [
+    {
+     "address": "BYHYHutqLrMi4XWCrQmE8HfHJiVxcNTZBbjU13XUHHB5",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "2XYawCjEDozsHCL6akhJK67PcCK4N9wzG3rQ8KtATngn",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "GTpZohAj8fX7UJhzFuugCw71vXbQigEF47jMcb9kKfLJ",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "Az5ihVCcbWUikZYbBue4jyFJEmJEDf8J1MHZW9kbHh1B",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "B2Bbejy74H8NWD1m79nHvMkHFrLPNZTfRCtjNxPKH1Kr",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "8DVdhpHMKdqMi3uzfSPPPD1tt8AN1EEy2zNgTTyhXoka",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "92effMse12YZ6C2SYCuZEQaefmrrxQFzLxWWpMHQtkPD",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "99oJn4goU3eFyGNVGtEembjLnT6HevFCw9n1g3o7N2P8",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "6EG1Ti4tjkiEnwVwtFo47aL9hvywMYYXeXxvwreFiY8d",
+   "openUsd": 281002,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "DWu7J2pFAzAAb5zytbk6CDENVpxpnrtbdRM9nhyqizzJ",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "E7jXQTowM2YC44o7XSR6mdMov386bkH5fgqgZeF6WyHA",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "6XwJrEwFSJyHiB8sU97cMdY6vVLJvnjVRtRtYGUruFSB",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "7uf1AfWtonKgbLPeWwMMHNvk44TSPQMVLNdeHJ1qJ2hK",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "YkfELfvWGztzeiLTipLTTfmCg2SpSkZxhGbbFNnXTTd",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "9c9PhegPSwy53jF7FYxpg7Je65ZeHUrSUiRxCWGjWyRw",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "ALkukYWEz8oN5yqULGQB97Zmgkr24vc37b31puvvEMw7",
+   "openUsd": 274621,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "BsDh5X7mC9qZXpFAMXbS1XedMv7TbAXuxV9i5Pvkmpra",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "Ec4sDqkYq8q5iV2SYfpdzt8qqsYtW7EcJRZFBm2tveDe",
+   "openUsd": 267940,
+   "positionTx30d": 74,
+   "positions": [
+    {
+     "address": "D2DyKduZ9JG9qoeyBzfk2ks1SaPJ6U8k16zQt56j6wYS",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "4t8iz8388KtP4RzS6CeR6CydqvAKpzC5Kd4A3quhtenN",
+   "openUsd": 266122,
+   "positionTx30d": 96,
+   "positions": [
+    {
+     "address": "F1tHpKozavJMHbvB5C6RhuAnQ7wvcNE2BV2xVpDaiUyn",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "ANzjLu7JCTY6egAVbeJH7HTJAHgygRuh5jWHph2uA6BK",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "GLtW2esmk1vAzPbVHeiGGRfyrngyifYjMAuuS7BS87k3",
+   "openUsd": 263710,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "GhU9AVgNSxqvpt8AnbpPgz35JoaA84AnRZbweNbchfCD",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "9QDuAixK8hZtHTnaqbJYeYeN9F3cvBkCQtVvQUjAtees",
+   "openUsd": 263460,
+   "positionTx30d": 70,
+   "positions": [
+    {
+     "address": "JDjvsq9AeBodaECQU48FVd3saTiHPxicjGrG1oTQ8o5E",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "GR6qxgxgJa4GBrxKXHsokFU4BcZvhXFKN1ASn9VfWiFd",
+   "openUsd": 259586,
+   "positionTx30d": 16,
+   "positions": [
+    {
+     "address": "3vd1CYdMbbdY1q6eNbaGgCfUH7QwSpTcBQtRv6PTjqbq",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "61bmiruorZ88vzK56kjDbLGg17Hx8wFfVgn9qU4cymt6",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "FSVmZ4G458ak1nDnf7X9xJrepF6HXvSSqUSZo2hc9uVJ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "FwQcHdmPv3mFyomFPRiFvocPZKbXRfogsZyL3sYWYNoM",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "AD4wLu8TT8PCEAS8R2SZVZNNZe6XEHGFCtUtdbtBZGR9",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "94x8AZ9SupEwndrwZ33WEpD25znMJ7rA2xM5WgiR5VXw",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "75JnbpCxDpv39CDco8RjGZTwxjr3o6NKvcy6GVfwYhNK",
+   "openUsd": 256709,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "C9L7fEctq2EsHgnmgVX7zkC6yVjvh28rMXnsQkJUUfdk",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "FaFe4GCB7UgrLTD6obSzRDpr9eq67nJPErWkZJyrDZgB",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "Ft8y3DxTnSSzYFNTZpLP4gPk247ZCjLYA7Vn6uK1e3jj",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "uyyB9WUUnCFYpVU898HexqjiAxZnamCuxfhcJCPwART",
+   "openUsd": 244420,
+   "positionTx30d": 163,
+   "positions": [
+    {
+     "address": "48gr4Z76pSTTTRJwDJGg4yE1Cd5wKrtpMFCK3B9S5sgA",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "CFeL5qwThgESujHoTTVbYHcwfvJpe9Vjfo91Nb7hBwHo",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "3idvnc9omXzxDy3FFRb1FmKghfNVngoTkw7spt7LKEYQ",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "HwxBuSvcWGsNJ6MGsYTyqZccvHuWNK5XvAs9knDmjdMz",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "8nL6oVheoWGdHCYYBKqoW79DLDaWiGC3Defy5zHaStYv",
+   "openUsd": 240270,
+   "positionTx30d": 188,
+   "positions": [
+    {
+     "address": "CatuF3zahTaMZusDaL6fPQBLeWVMoC9fHd8jfvPbSyQX",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "C4Ma77xsJgp6HTu7TkHo4x6YKtJedhxxVgb3aioyqSQ8",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "FPDTptckwtxbaE95WCuCsGYhDYPnMj6gkRkE2E6LZ1F3",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "GcJRc8dHp3nZGpbVPkwxkpsXTMMRkdEy5vi3gT6AQSdz",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "7N6pSuJG9P73Hf9oSZNm98odQaXUC4j7LsaW6Ui7sgjZ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "8KacdhFQHeDvirmwnFwqWo5AaM9DwLki8fkhPPKQCvtN",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "QUXPCCYSQX8iRkUzyzA8JJGH6dzwDeA1CFHeK5Ysvdb",
+   "openUsd": 239533,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "5H92a9L8oSyVrmvcSuzQGBuQZY5ea7gENsVAHHB3AykZ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "5TV9JggZSrmYXkbMr1gtjWPhR5xiMCpaY3onJ3XbFtG8",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "5kzJQs1eDKao3SS6MdDGJ22oqMMLiaRMwiDQXtE3JdfJ",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6BZa1Svxvu8byFzcFMTsoV1pingVWBmYquyacdHYNbDV",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "9wXRwDAJo2N5nKZiKBjBWkjWaxXZT3JEjxLc2URcVYNV",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "ADXkPau1qDWmh8shDQQpggHtLR6nrT4vpMh9S5rso5jU",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "7ocGGWTUDyRUY7t5gesDhG99kVFADEehPaeuiLRN4s9W",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "2Bu2d63x1sL1bpWbQhMf3BbdepqhfwFiEWzsjQ5ka28V",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "8t32V1zkCBQKr7tTwzshwL57teXfZfGdq3fCvjRHTau2",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "3RMzZL2oEcUDtv5igCXUQhCpYU2dEJtQZSWMpor3ptLD",
+   "openUsd": 237605,
+   "positionTx30d": 1325,
+   "positions": [
+    {
+     "address": "BayeVtmDRruYvcCmXRi1VW4ib1pEvWeoza4nUGkBAKYQ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "J4Sd5oi45v2RWkmUQsLU9hRoAHDWgADmpSjs1HLsYq4D",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4YfLsTMmubBDXcgAZe6p9N6zwkvqzKgpwegNBqxxnUJZ",
+   "openUsd": 235837,
+   "positionTx30d": 41,
+   "positions": [
+    {
+     "address": "D7PEUxDbKUvJ3TJFzqGLfEWMdjTNhxMjvm3m2JY3XBvE",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "Fst8wMA79c4NSAaWimgWv5TjLKk5k5DofGPoJEXJEMDa",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "7xhmSzXnEwLTjAMoAUPSMP58w8dtNb7W3vt3RfsrFXYh",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "87DYw8rjMTpRcLxGxiD9DHKHGGYD2zJxRNs5qhn7ooPS",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "7yy6D2Vk5FJuyYNq127ZSqLjHqBYERd8JNy9GCECmTt",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "GSGjnLJjee37L6TdDAwxzPSj5Nqx7budu2J5yus3ZYyF",
+   "openUsd": 233273,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "5NkVTcHq5WdVHihXJH5fnbTi9YHNDBurqhEMFYjjPLAr",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "75FLJiJKbmxUFZCAR1gGPZzAdygj1an1mm1X5UronyH2",
+   "openUsd": 232448,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "BYZfuAee2CrLqFUkvKR8fRvZghieTdsW24yMXVcZEPi8",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "G8j8Z4eTy19RP72Km6JDDBCXkmi3HWYAmgRVxuvFBMx1",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "BocyAqQnQa8yedTTgUKYc6kKPCDR3XRfadmypb95qAUn",
+   "openUsd": 231320,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "4Z64cNcxA7PhAByTkQpujppJvLoKGQToz13gScJy38En",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "AiJcknFQK4M78teMfCvF7nJ3UQJx7mAA8QHFdLLkpwf2",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "6VzFxwgbUnSaxtcbxA69eEy2LUK5zsVyWNyX83Z9cqy",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "AfCwBaCk1Gsh2MKZoXzm44VLZAGDVikPwPS6YXuHen2g",
+   "openUsd": 219853,
+   "positionTx30d": 50,
+   "positions": [
+    {
+     "address": "DNhfFPwY458otBRaVMAnkaY4AkS5GCxczZH187shaYeW",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6R81r8WQqaH8B1xiqXZgm6zFte2GNm6962wL7FUWJT1w",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "3WV8cMNCdqM5Py9QNQD1qSD2rQeWDSpkhUJFwm8PnxUq",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "FnEqcDSiNFLwBzEyMqmWQ8fcdeELaEDpNaR2mb1eJZqD",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "Ft9tgDbBdRPEAamkhuMfoJDGnUyw2skQEiSuXSJgaKAY",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "H48faSeULd9tbpcQwycomaN8rQ2XtNdNts4mepTZn47q",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "SqHDuuxyRjTmzioXjYYFPSQekqpWae2TbccbDw7b86u",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "5Q1dHYZm42qz6z4adSTUgsARhJdYWZ3smX4rwmgGmuYz",
+   "openUsd": 214000,
+   "positionTx30d": 8,
+   "positions": [
+    {
+     "address": "CWoZ7grxc3zMRxRJi5kTDYgmQg1rNpPd1euaUgddBdsK",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "82FaUKBL4mhoY3B11MDyDNAbnNkosGqqFyW3STcQ7ccF",
+   "openUsd": 214000,
+   "positionTx30d": 12,
+   "positions": [
+    {
+     "address": "Da5dzKZGcVuW3Ze9QZR6LM6o2rtuc73iZxCrDMKtXdon",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "6X35EzmwfqJauQbbYbsW6PqvxqpawsmpiMiXCjQESynk",
+   "openUsd": 208862,
+   "positionTx30d": 38,
+   "positions": [
+    {
+     "address": "2poWHgxryhzbTR4utrbcb1kz4DtLp3xBHQtBzLrxF83A",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "33kzBzF5VLayoDxrirLmjwN3TMhoiKA6FkBCtKdfyhD6",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "3FgiiAvtCJjCDQCx1JpeatyJ1xKB7bkDm2v283aj2U9U",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "4qKrmVzze2NPxqP1gmZrYxEUv7mAccQc2E1EEBEhEQin",
+   "openUsd": 207487,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "5Nipkqf6K9WafanhYVvpRYhVBQXepzv7c7AHDYSE6Cex",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "openUsd": 206217,
+   "positionTx30d": 715,
+   "positions": [
+    {
+     "address": "CY53UtznDcD3vWxpKGZH5vgdpssb75BsjYoHaKSgXcDd",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "D6QtT7yTh8v4SwoYJq1vSekQRQhkgepbgaJTSCMsRHZX",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "BBtycaXHHJiXbV15gJUugQ6ZwpD9EK7vRhkHwhHahGCt",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "id4Cbe7BxTipx8AW4vpwxUqMZ5SbcjuCQydbSGApsbr",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "oxcMUrdRU8ACU3RMPDev9mwcxWc8rYvtK9yidRB4nYJ",
+   "openUsd": 199274,
+   "positionTx30d": 9,
+   "positions": [
+    {
+     "address": "BJGVJUUCU2oCp5DPPiEBb7x8DdqMhug6t4qbD7FZ6bkg",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "CQzoaaY9CqocMexSkgt1BUhZxQizba5ywbxwGNXEMmpk",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "9DueQP77Bc6SK7VNXNMrV9CnPy9gdQB1pSRsqxLRdki3",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "BZ4LvLqPzX5We5yhN4QaCyuhCQ2mZypfFBSh2jvhS11P",
+   "openUsd": 197877,
+   "positionTx30d": 1075,
+   "positions": [
+    {
+     "address": "DwPtqim2zH2YV9nqdC7gMT1d4cZCfDe1sprkFJNpfQyK",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "ExNGW2pnF4jBM8UUr61iod7SUsimeaK2rqhC6W56tom1",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "C8571f58GC3XtqYiUWpNNNjYr1AcwTJ8V8BWfLDVKKzo",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "5K2FfZtUdEbB5Pjr4yw54kcxVgkRRTZfdPhFm633Vykn",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "3TvHQzQuQ1DsWi5gh9ssqWF5kjQHCtF3rMqDndM9kgPH",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "3YZRt62e7zTj9v4mzeBdsNzaxma5nP7uuiV3Rj6o6MyW",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "Gwhe8zDmfNsuM71Y4mBPt4QahKkkMkaTWaA4u9TEgRWt",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "XotUGpa8kmNaCiqh5DmianM4RLaU3aNHGzxjHDUdLBA",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "9DpBBeNQRaQx67eSQmW8SfgY1VeZ53zRShg8FQ7nxqEw",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "9ZFQSXAY6FJJjgX89iW5MJEYynSc9qXnUKqVmVyx7BVL",
+   "openUsd": 196733,
+   "positionTx30d": 10,
+   "positions": [
+    {
+     "address": "CfQyfFL5p7161vb3NGq5CK2TT227sxupJjAkLtSscZvL",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "6GdAHtCdmR4YjP8i2CHvPcZwZba7CxDwqZGeWmPPwqaa",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "8T4yi6xXkDU4rNJmz1KgXn1H7YcJ7g9xedrtWwWtoTSW",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "6cWYD5eW8Brs7QqErvkwdWYtYpWAQFDdxz6nHTBPpgHA",
+   "openUsd": 189785,
+   "positionTx30d": 34,
+   "positions": [
+    {
+     "address": "Dh1icdYwoAmFixyHwgoiszhLQJABgrXVEc3VoKYSD8sZ",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "EqKHyCMRGCLdfQHV7RpoxS9aEf2b3qLSo2e2rdDJjxAE",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "BFCSMpRei3wQM2xhP4Wx5QAUrij5Xr3ECL3UCPpeNKdY",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "HKaqHSZ9C5qTheig5dEfDRtVB4KuWhUcgDwJZLHyzBQg",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "2GDBXUJ248iWftuKGX9edehrXsaF5J2jfhbM17SwpY7a",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9QXVwUgm8ndibmGNEMfC6ptxi7uqrpwtsXDNFsSTTWSh",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "9q25ngX4eHSpKs3UxrM9DST21f4mc73cRGSjmpUUFUcX",
+   "openUsd": 186020,
+   "positionTx30d": 18,
+   "positions": [
+    {
+     "address": "516N4zfjgdbTTipvHApcKazcRE9XAtKstUsGmjsgHZsj",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "2Uqo3w5CmSMFYUqC3Zrxv51Hgiu7JLhzTFVnYWZ2JDtD",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "HPpEZCLFYSSYjSishrRgo7RuECf1ow5YySgdcp2sSmpf",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "FrMhee46Xqb3oAZ3ibG48o1CiAgUe4WbmQ5tVRwSYQmN",
+   "openUsd": 184434,
+   "positionTx30d": 21,
+   "positions": [
+    {
+     "address": "6ZaNTVhQPfZkG4nyeQ2jtNWCSm2bvEvjr8KSSxFB8BwL",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "zFxeKuzJLYZf5TWTCk4cWNccEhtUs759SFsW1WpMotU",
+   "openUsd": 183749,
+   "positionTx30d": 127,
+   "positions": [
+    {
+     "address": "53qVsuKYebEAs41ZBGcFz3sqazyGs3ETAYKtM7h7HQub",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "BfZm94EVfyoHbjYPXAdGBL19ZTV5UUyRb7RFWCtrjmkK",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "CPJwBify8tS1A6AZS1Ef1DK6iyV2vbyfwDtKHC9C3MGQ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "Gtv7qKTPgKYysWaE43GTBrJsEx4kKz5V7JY6P3Z8EayK",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "HKXsbmJAnh9HsuAYx5LxpiZafP3M752VcAuyQPVRdFGD",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "2r6D9hc8jypKAM2q7oxXA49gFYZKfcPW6WRV5PiT6CZP",
+   "openUsd": 183221,
+   "positionTx30d": 203,
+   "positions": [
+    {
+     "address": "EKSuoyfhW9AKXE8t7YSv2ToZLpJzGQkEe82R1xnUi9Nq",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "2A12A3g8cTUV4mRku2R8GYgVzrfQVNNXAiRvNNjzqQd7",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "AQm8HyDWmWLGpzwBD8HWb4bj95X92GNgRx4UePzLmNzc",
+   "openUsd": 182345,
+   "positionTx30d": 3,
+   "positions": [
+    {
+     "address": "BeYhPJzpBDXhC2EsfiTqST7k7qLoY2tcJsw1AMrQNWmH",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "CJ5fUUUc4t9PNeJjFsfzLG3dyUG659RZE5ZxeSgMAi9X",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "8VE8yVfDbBcaydvoXhbXeSHkqBx8k3yGHeUBZk46qtzR",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "J9RwPpjfPQoSfYdXrTBfqasaYq7VJLxtpVcoKjpnp5kH",
+   "openUsd": 179237,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "41KyZyaFGUG8KwXZKdpv2VwbAf5bUmbRPet6ej4ZwVES",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "5Rmn1gadf1YhdHxeavPyDLdc5iMwYiQ8sN5PaMnoP77j",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "5aG7tHcJVvJ3wtxnudRLrDrPip3iYAoqyMYLLKmMczbF",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "6W3YsuERx2YwcygiYeT8KBg4ra3YPXpYJHwH6stiZUA9",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "9RBREJccxXefa6urB8Emt3ehxi9ohQLPX5RQgALrxp5i",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "HyNtfFAeqPRcJDf5pcUEH8UgDzxWLhj9zPkvcMKQ1Avs",
+   "openUsd": 178120,
+   "positionTx30d": 243,
+   "positions": [
+    {
+     "address": "DG4e6dXe5fB3sKH1rxvBmWojCX1vKG33wFuzBQ3CAp5p",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "4gtbvMZHoMKiG4wBipvjYFSMLsA9pRLrseMepELHZkCs",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "3JPvavYs8k2fqfEDMH8WL1nWKHE45jn9k87ZxhdKodG5",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "Go7pkppkuT7PTxveYvKd9o8YFJNE5rcDY8FEeXwUqicP",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "7SAKwui7F1SQaiQBStvdUuMF7TCDmqw1Dj1fd8kYmW7K",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "8Kn9kubEVpT88b5oYGoK8W7TA8h7kDHQSXveXx9HCivW",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "AfBBsB8PDQaj8JrhoBjyHPAzmJrCLde3x9WuUq1wrPwF",
+   "openUsd": 176328,
+   "positionTx30d": 10,
+   "positions": [
+    {
+     "address": "CrFp8mvvkfYcUKz7gFv6TZrJPU9KGNaG1DHeVEGkZkor",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6LdvPtFG5okWh4pw499wDsTDqovnzr7T2WgeHXjw7won",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "G5KTxTz74icMwJYxfJDuYeYLRyJU29cKnR2bgecP8rNm",
+   "openUsd": 173963,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "6wd7SBBLrABiSEhVpsx5wBaUb2hBYa5TWS581gWpDEp4",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "HByYwMBn59Hn7A9JiLwmHCv4T2UsfDHefwaEShNo1oY6",
+   "openUsd": 173175,
+   "positionTx30d": 273,
+   "positions": [
+    {
+     "address": "4Voao3MPvPF4WoYLBdtyZthN5mBb6qNVsG1ckDX9rFqW",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "4xk4hAGmRjrsqxB8mVQbpBti7MyhEAotdCsg5EFDDmiN",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "HTHTTXB9tZQ4xN1VvKBRqqC4buhQhG7vkTjs2C8h87W6",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "wcMkssgC4rLKq6XPppE379uq3NQGH4zHZJCqceh3ys9",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "GTVHeYvXW3SNESzUSbyg389AT8ikVMLzDG5Yn936tjC6",
+   "openUsd": 169349,
+   "positionTx30d": 21,
+   "positions": [
+    {
+     "address": "BGeTNDE6NXYJ97TuF8QMpaowEXnzuJuJtRDjv2Kw4djM",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6UZZReRwCYVFdWmnZGm39NMNTY64HTGE4vMeh2LYvErx",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "85wTsEFzi4vE9fYY6NsiceeKDqNXqpRd8UTHUoXFiQVM",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "3cTB2EoY5tnwHiFGwXx9Q8AmGDtALpajjkHt4wm6bFzk",
+   "openUsd": 168732,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "ETCnP6YYgG4barpdwf9AtTnyZYMpF6xT4XkW2Bb8V5JX",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9PiJ5JPRnPWMGYyBV7kgvct4bvMrTrwxxtPKhjJa9Bs5",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "GHZfurDHXN69c5HihzXDSqeehFnztoqXvM6CsiZKtyhW",
+   "openUsd": 167077,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "GqMQ3pHiyzKdDfLhoGQvjrRn9BA9YmdBaYGxwJqHhHTA",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8bj6A3V3ovh66zF51pFmnk5YiAijpb6JDkBezmzxAhxg",
+   "openUsd": 164045,
+   "positionTx30d": 50,
+   "positions": [
+    {
+     "address": "3xM2UnCf9hgFpZ99tWcnqD34A1cYj7gosHfZ3Q4tcQWY",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "5rtZdEr4Nva9t8umU2PBx5xxGkALAqwzEkdQc51EgQiA",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "5vd7swruVMTBzMzZW2wdWuszLZC5cuDHJrPK3V6HC5hE",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "ASEVpJiSV7Tqk8ffM2D9mcn1RZX2UaSZopykK6grCqsX",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "12J6d1FSLUHuND4cmLji9b7pz1P2mLMBZcfX6WeDaZzH",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "99yRN4vvasjy2KF64xZTFFWQ9J8hWJ53u6LGAYU9atc8",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "5SQmghQuGsA3ztPVMYLv26xaMPxyGP27u1kUnUWTSm5m",
+   "openUsd": 161160,
+   "positionTx30d": 45,
+   "positions": [
+    {
+     "address": "4ej1mkfX5RqgcGWx3MnayuvQTtgE2ErTQGLY5h3wFKbV",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "BwybdeoH4j8xNEguQmiYeydDvMfQcu8BDtw9Uzeoi4Bj",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "6N6sQpGRxtkzXhftPQHUKFoyd8k5DCxKXECRtRLa7Soy",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "FXtzvcigpHtafHabRJWWGLAcptBxNtMusww7GviR7XYc",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "J8VsHSXGt5gSDSPUQRdDJCRB4ghTVopt2YN7a4w3GLiM",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "8VVqKiSBt4LmRuTmdBKx6ZPKQRd5dqm3nSMXp22CsB5v",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9C2Dhsqvssxxu9gtKqCqjEimgi4hUMfAQhfVgrM7VDFA",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "4Y5pTNqftHFzxKCAPo1HmiY6K5PNvtkKzKNMJqtCHh4W",
+   "openUsd": 159556,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "CCNrPyeyZfmty6V3KhLzX4vWVuuwVQ2WcxTF16EfJucg",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5Nky6uHEpufa3TWYnBeq2wdAoj5AJzcuQno5bFGqvRGi",
+   "openUsd": 157211,
+   "positionTx30d": 95,
+   "positions": [
+    {
+     "address": "FAvdd2P5agD4LcFHbJfnZQvVwXZLavHk3ZHz15dwAXm1",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "DaBBujR23Jy9apH42DtZ2BaF3JrCNh9tu5bzEN58TQE",
+   "openUsd": 155587,
+   "positionTx30d": 362,
+   "positions": [
+    {
+     "address": "ChB3orz3qpCij3TfWFs5JNC9hTzeqVAK9be8JEdNJh1s",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "DPmAEV7kvVgkSsW1hst4zZrNYpz4sLCky16YeGgmPS5h",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "EudhXe7HhXXtQC56nLvxNCeMdezjyP3HRKRjho2RVw4F",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "BsKvmtC75vRotKPhwEhYvKyLUzMy1HjqJJX2xJWqArmG",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "AkkbnKgA4d4PqN69DKqG2HUR7GQKUixnNATEpbSmGS8h",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "JAAPp38qCg8NjckUqVKBgnJEv81x1dnc4uVr22qKbHnz",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "9P3g7S92eWpAAG94rq8xsvDNvPcMuJ7yiYPRUyzGRUz",
+   "openUsd": 155017,
+   "positionTx30d": 237,
+   "positions": [
+    {
+     "address": "BkDLx2e5G7sZy4w8JnhuDjSJCRmXaXsfkYynrLoMMANp",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9kbLYmPYX2DNHhzq11ojCf3AsvHi5uPsKDvurZXich1n",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "ABE5PUpjGzyjACibbW44vt3wWWEjzqFKDjWXi6SC1pRv",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "7BL18DWuJQG5C3XbqDFZwsRRz3ApjSzBZTf9VzoYiVrr",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5PWMTAimR3Gp8jf6zhVaXugA5YrWfZfsCTPqr539uVec",
+   "openUsd": 153680,
+   "positionTx30d": 70,
+   "positions": [
+    {
+     "address": "D7SdVmFHvs9aWoujcSgptMKvJhffqvDwk3BVHsmwkjHm",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "9d7EwSwMjnEtG9LJ8MTEFuf6qSdWSqNwdvxYMQHzoQy3",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "Gv8xMPkk7Xhq9yxfKMh7buSWhbpMzd9DBG3z5Sm768fP",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "HBh9mmQz6fk8F6Mqrwnxq4PdGf1RcgmDshA3StGdJbrB",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "HTVuQwxcEfjjUiumrMpg3f3fHC1i9Qe13fVRENcRt9oD",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "78nr7QUd7PXpSgzyWqiXgmUceZooEQxf8D9jKsCwHgDY",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "QLz8xVKDb2mEy9ohRyxQCHFwd6aHgz4EGAcPgGHrLKQ",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "8FuoB6mpwTJBRRdQZBbSe2LPhSMTQ9zaDWdoL4EHZTxm",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "6XCSYQvYLtteFxfLdSBgjUhHAVJxZ4CMM8eQcYzrDoeB",
+   "openUsd": 153503,
+   "positionTx30d": 112,
+   "positions": [
+    {
+     "address": "DCQZh8Cre2fYCaVkiLhcvmbRTVdowgb6HJzgH1qddZ3s",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "GayKPWg6iZFjR3D3vCbpoYNXW1tSvhP8RmDKPSaedGsL",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "8KUYDJ4jt4CUPjpvbinZGtmabBnwTRYLmiy9ttCktoG5",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "CmH7tnpyaByr8J4hWTUgdqS63vLdsLD6PRSAyGkCzAEh",
+   "openUsd": 149577,
+   "positionTx30d": 56,
+   "positions": [
+    {
+     "address": "CbRVPJy5ch81dpUyqxcmNpJsLUqK7hh9F8pMXpQM8fep",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "Cfpm5QtocWq2mLB2ZbJxnMQxWFvapzktTYdYL5xqHBfm",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6dp3muMayWeLFGajSnWraQBTb4UmFtuyDMiDX4YxTV6L",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "DGrtAQEdD8ieEoxEZnPTN6DNENYDK2WANRdWpMLGdGHC",
+   "openUsd": 147540,
+   "positionTx30d": 11,
+   "positions": [
+    {
+     "address": "B6AnXT94cZ1zb1K5wnnUKGfHPrDkxHux7cepdA7tkhtC",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "GRFV5SpwP8HTPadEo7GqnBhPxU3XwVd6CpPtrQKe7H2q",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "5gdjKyVYmWthbBgNWVVugcB5oqKnPQWwEFTpp7zifY8o",
+   "openUsd": 146868,
+   "positionTx30d": 10,
+   "positions": [
+    {
+     "address": "4WpCWGCyisYN7VA8u6fWfnM8k5PQKYara8patizwp6Gn",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "ESK4GLqcgMQRoHikP8x8SnYV1Kr46XSqndSbNRUB7EFn",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "J4nzRVgwfFB8ZVbKveSzGkNAGh1sDdPph5NSBKChPAKq",
+   "openUsd": 146787,
+   "positionTx30d": 48,
+   "positions": [
+    {
+     "address": "5D5vAQMsRRCkdgTFcxt7UDqAV73YJwyrQo5QaZsTNeV3",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "88HbMUhq3JGcQWcWc7xGFqo77kSbXajSutnqaevibLgv",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "84U1cX6xnBgLYt7GAHE78APg3ydJH6WpHUXFRneoL9cN",
+   "openUsd": 146479,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "6DuCULyBmCXMvfaRDSD544ULuWpZXTXq26epBtWQjdrZ",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4juHmBZwJG3qbqx8WMVxc1xBk76MLEiL2FeX9gib1DNw",
+   "openUsd": 144936,
+   "positionTx30d": 83,
+   "positions": [
+    {
+     "address": "6SpuJ6cubNTRxsKdVuCmk7KVCEJicrzpGnLQxYErVf6X",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "HZaDyfHK4zTMqAysJZtMiyA7i8hEx3pGszt44gwYPZHh",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "T5Q3WMPDqkZo1usov9B2Xmi5ajYhqhZYkvgq3PQJJuS",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "iidGDGiWppVRLwQ7AEh6UjGQpfkPVvHbif8KSjMEHYL",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "8SyT6BN5b8yJ82Ck2Cev1dyVmyGmjmQTsxJN9CxihCXy",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "99LAkwt1TEhaoRU2hi8et6roLbbVkeMG5CuueEzo7yMY",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "FdjGTYKMpB6Wgj1RAPnG1RQ43jLW7H6KYtLhTZdNL58z",
+   "openUsd": 143148,
+   "positionTx30d": 13,
+   "positions": [
+    {
+     "address": "4LX44XJAPvaBkAt3CMPFTCahZHzLJVAEx7eedxvV3kFy",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "BLn3un5huVaYKq7L3Qx3uVQ1kacwWvudYmxCyQxRSSic",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "6Lt36eF3QS4ommqD9pNMgqgR4XgHb956svh8efoqRoCf",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "G7x6pVqeiCYtsh4nvA9iq4P38dqgH4K6uLSWggzuqKuL",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "JDvcCjnFxw36rRZFbjYd3ZDyHD6k17yZpddwMHvjooVc",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4tdpfd64iz9YkkbqF1BBeaJYJphxtrXy5ChZbLffewR2",
+   "openUsd": 142929,
+   "positionTx30d": 3,
+   "positions": [
+    {
+     "address": "9Evj8ZBrBqPJajnVXqG5ULHJXfZGd9raTiNiveHGKiHT",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "CRDcPZMKevsAPfxtDE8gW2dcamvPPKEPaC7ksA43sD73",
+   "openUsd": 142404,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "4iA3V5A4qyutu7FAGSYLTvz3g21Qv7jmzRfhHmhJ8qKo",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "Bm937AezWUa4WQD1CuDYs2BKEd2v6UWCBxKtNbiZRtnz",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "9wiRvgYzQWbSNQCfxsLvr7xhy5UpzUshAKmneGcnH42r",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "AwbCq53QyLQo3fbCdrWavjUgiCZEszUPnvLVvCUA9Hem",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "7Ks5ivBWbNDNLmdu5o3csy8HtZqQZLdp5c5gsiWdyrfq",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "86Auv46SpCHgfndGVqcT5fWqcwkaCoCpE47Yc66GZzU4",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "5G5EeCbba1Vcn7PnvdQ6EH9UwpqzDRMczQTQMGVsMMF",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "8mrjHGerEvCaHtXSs4ozDGhnitt13Y1ug4sBJsCboodY",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "9YSG98RDPPQqFdXC17idxxGGv92BvgqVbX6FejgEK7wo",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2Eiawrtw8B1t35wbj3YsEmXy6nS8XCHd1hWoKtTWUdKu",
+   "openUsd": 140986,
+   "positionTx30d": 4,
+   "positions": [
+    {
+     "address": "BWfM47VMdcfSo87SnZcYuVh9JT5nL17kK29emMHofZCd",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "7L32Q7642mTUWNBGSZ7b1uDy9ESt4DBboiv5LmDaVnAJ",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "3QPFD4fWNT1C5qmRc5exeCSsTAnAX1tPY4Dc58jrwMjD",
+   "openUsd": 138298,
+   "positionTx30d": 11,
+   "positions": [
+    {
+     "address": "613E9MJgRF8mv2xfX87XxUrSbwMmDsjnkQcRBsRrCR1k",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9WpxminJfmDGdAne7VPwfU4mMvCoHZ1z5XhUyqqTobvU",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "51vrHHUkX6E6CWyBp6JjCNnaHaSqaNiz62quDtXgGYSV",
+   "openUsd": 133602,
+   "positionTx30d": 141,
+   "positions": [
+    {
+     "address": "D3UtmbTqxiVSiJxLkWdPKZpz5QCLHsxgLM4nFL49S6VG",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "4SzB9tUwYYbugZgtQL5DoA5PuZtXWCSgnAQyvwUCzV4Y",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "EEzDpCzZxCZ3fuxwWiMHti9S8ywFppXYiQArUMcmiSPL",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "AyEZDvA6Y86PBjXtmq2KWznfg7L3uCuC3SP4D8VDVUtE",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "2hSGzqGWKkSri65Nkdz1NS5Wk7ucoaQjXUGYiTqUt9Bo",
+   "openUsd": 133579,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "CFAhtSLVgXnF5Ehnj2jHf25bobhGSjZwHro38RYEwe2D",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "FK8M2UERzrgcQsZppmR1wTMWkTZup4n5EsKpRGSPfKSF",
+   "openUsd": 130919,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "ESykeRECfmaC1QFhSw7igVtzmKaRNz8SWHQAtXfKDCe4",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "HmpqcXPn98SMGkbSE2w4oSi8V615X9KJv5ifvMQMvx2m",
+   "openUsd": 127334,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "5kSyZ27YErVE9hsVe1ZTbkxykjWbSCgNMzmopgnpbTsu",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "GykwUwgCXkAZ5Zu7Jr8nUDH3KRZheWrE7ffDXnx52ALf",
+   "openUsd": 127256,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "1fwbZLKvkY49zus7CGCibu7pcSgqNz1j7cnToihp34j",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "2zntBEiYDLdt4ixgH5R9sPP3MZVE4jA3wpJ3KJuXbFrx",
+   "openUsd": 126856,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "DByZANBfWEtZjPHFoaqJ9SannydfppgTkacxxtPiHQfC",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "F14BuobyhqNNHgGodbwAQNsgpHyUtiLStGdupzExzLE4",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "3TfzBDVQVkvjNrLMJFrTtBCkY8LfFGqkfUJmoYdKw77w",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "FUfAWAx4rYtiDhxUHMp9w7FpZ7FUFJtQpkhZAzy9tqEg",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "FsRrwxLcXFDF3F3iUpyxPB3HZngJPEQEGNZFUvPnjRuM",
+   "openUsd": 126737,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "CvfrDx9ELENPoyWc1j1psiUWaD5FBJLRu5CzKxCW2cLG",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "8SKUKbiBmRcitWgvLe3C9YaokBfHMxvUvMAzgFP7dwNE",
+   "openUsd": 125287,
+   "positionTx30d": 24,
+   "positions": [
+    {
+     "address": "4ogSy7rsLC4FagRS2YMpnW57A6wLXnWzyWpdif2NNgt3",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "EAkETG82vWDkuVyyQMnPQENtKxsWEPcLkbYJD8xrnC2e",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "EK3SQzMst1cNnvjva9ZTSC28WpaQuSsSi8B4HbY3hUjx",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "BHzE18kbC6u4wA421E5yWyjeSMCqTTdpfuoQktsbfmx4",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "J36v9dYethfc1vN1gsmbXZDn9yEg26NazkMEBhfUQuXo",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "86HKeJbE6hFRYNera2Trqn3UJ46vzgXcQsEP7S827ohu",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "AfZGaAfb9KB1gmr94EbcZh7KiA4GkkVMxBoG5v12zdjU",
+   "openUsd": 124731,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "9C852msTpbVdYrsNzro1gxNRYtzarxzj1MyQgV7jPXUh",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "H1ReNxGZK3yX8rUMr9uzL9Uh5cuHmXXKbrqadeTwHr9H",
+   "openUsd": 124594,
+   "positionTx30d": 16,
+   "positions": [
+    {
+     "address": "4VAVVgxewNUYt81buqNC9qfmFqx26SKVbxVkZBcCdbLP",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "GiVcsC4rs4axB1N7uy3Q8JpfTve72sy7RttHb7zwLHz5",
+   "openUsd": 124242,
+   "positionTx30d": 83,
+   "positions": [
+    {
+     "address": "BPXZTZNDrwtrnCDRrS1B8PfiEULy3rJSusEzeuWFmfM3",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9WK9sZBGodW5rVL2upgu2h1sayQY1DKTCuBhhro7LSz6",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "DKXSktawVAHpM3ASxnKFvwsLgqHARhPpdf5TXrunNZCN",
+   "openUsd": 123813,
+   "positionTx30d": 53,
+   "positions": [
+    {
+     "address": "4RAHwLWgTwnhWpSsXUFBQzmG9NTmar7awaFAM68rTzhG",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "Eu5nKWGzpHrnaPvPPbb3w2EwAK1CJsXVoKuLt9nDvQc9",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "FKxoYCWnZGPdXh7p48wAZ6NPPo1FfNo6gXHMqRSd7f7z",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "5k8RKnBFBHmWSLMHfAMKgVNsuULWfg8jbj5HnjozeRGk",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "GGqNNBBmbZmMs7qPTPppjcDU2Lsq4SvMKrKgYLhNjZ4r",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "9jxpbT4p7rgpPpmYAKvRmHxu9h8SxJesu5XM1MpKYu9p",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "7a2bp4yno1X2BhHftQX6pSgB7pjwKGtuzxE1GyNs6y45",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "J6YZemt2NbeGK2ERrp2HoZn58azRk6Mzu96PCJyj9pdd",
+   "openUsd": 122769,
+   "positionTx30d": 26,
+   "positions": [
+    {
+     "address": "3UQRVnFTGBCYKHh9TvKWHChM5udstraVbnL3Fd6TLxLe",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "Gmb9tP4wfc9cSftGJvCfUkp5DCtEQjBtZ1XRcRjnJVio",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "7FMRujWe9TxJvdWVdsnsTSqL4f47ch391hZFxz4t8xQz",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "8XXxQ9fW3XPgN1zfGojsUFACmsDgrncgGtakBHdjNBsC",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "boss4SwqjCyHP8vhV9yofKDtG93sTNRxW5NW2bcnzNS",
+   "openUsd": 121815,
+   "positionTx30d": 236,
+   "positions": [
+    {
+     "address": "4nvRmFXpbGpf6ZzayVDSqwaTbqKYfSnKnZqBef5XTKHb",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "5UjmnUyqDc8YgNsxYF5wDXETMNdbXzMrfnssscntjQuv",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "3XvQ4Wva29CaybztVmuPZR5eG4hM5SLncw5t8EdWhtCt",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "7uQiT7wUHWmR9eoDg2ovrJQrL6D2qsNEnDQfq37KPfZF",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "8Dz97jVJedRJpETe27PZuexZ78RSaknjp83TKevYEwSA",
+   "openUsd": 119144,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "4rTWi9BaCiPNQVhmetWGrWUNPEYEiyh6pm2VHQoy1rBH",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "756cLF4NnjA1e43sYctakPwiXF9EUTuv9MqnsCwG5xKh",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "B48ksS8PgFpPSdYoKXBXZQXHXoewgcVCcgn5de4BsSwP",
+   "openUsd": 119136,
+   "positionTx30d": 33,
+   "positions": [
+    {
+     "address": "CrTsN8oE73CXFfLLNNiXT1BWWodDVo6xxfNZuzL3jKZz",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "BS2hHvcJBYoWswmqMUHrifXVqr546WhNRCJYAs3tX8V7",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "AsHQDXnftQ37RREhjYStAZrEeEWMwxLPdk6WdKdmvr1u",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "FmZzgbsaaeRjesCKSc5KuhbmSom1CCeVY3PxLc434Vrt",
+   "openUsd": 118590,
+   "positionTx30d": 112,
+   "positions": [
+    {
+     "address": "DEyn78792Rw6vvNz1hqxMdAAYSq1t4AovrmdufBFdP7R",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "4o8apx6xJuEZaPCRCAsWxNkVQKvYULiRBGyson2pcVK2",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "AfnLgEtpiPTM7BLR4b1bPotJtoQtb2xGov1g8Jh8rEeq",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "5D73RraWbNa1zZwqiq4u7YbW1tg9bEijqsZWC3pejCvC",
+   "openUsd": 118373,
+   "positionTx30d": 143,
+   "positions": [
+    {
+     "address": "DC5qS1dsaQgkouZPA6naaBGB7ZWZLGgwbeh9GgExt5KU",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "DnhpwX5vFqXF6Q5NPpBDN73BAcU2eqPgpLNjQ6AyDyeJ",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "CP47Ka2P398xErSkaCraTXUQSGBNLsU5NXR11Twg9JES",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "6FjUyLMTsgiXwL8uiYPpJasm1GuqhGsgi1pLHXoRHMUr",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "2WGnRoce4R1tsjtWXdm4Ge7afT3A2bA5prtwAJaJKsjp",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "3M4Rf6m7YBW3MyiHZEgiFRWf54McbKWSs6VgS6NQTPQ4",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "7t3akAiG6qbt4awZcg4BTeDX2vqR5LRnQUiNov4KJ216",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "9TBx4TWAc9EdL7ZGTWQ7m2uL9F3JXX3rQueESJAvKptK",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "AGtCqfRFdv94vCJPU2vQFEfwBrs1XVsnoXT8YkLBuHdk",
+   "openUsd": 117657,
+   "positionTx30d": 604,
+   "positions": [
+    {
+     "address": "DQHNSFmE6Uq7qRGQJ5ii6p5gvWuFruaZu5wf39Qm2ByE",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "BrQmzG17dJSRGfCE3YeoZ9oAFi9CZBYDWX1huLD4KC7d",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "B2usfFxEKtXwbiEKck7onx8NPE6q7CKVzESfyyvKebXT",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "9Nz1Q6tFEH1XWpeEzuavbzvguLJHApQLVxS7Lc1MfE3S",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "HHdf8EFmTMbPaqXaUnsp2YqEkRM2yVA5c9Zm95YFyRMj",
+   "openUsd": 117636,
+   "positionTx30d": 90,
+   "positions": [
+    {
+     "address": "54QUXtB5gxeA2wKx582cLnHKwHxBNmGeDD31cZRmob2t",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "FJkQg1ixawYdH1pamx93LTwKbqyVs5UNzacmESuCoSHb",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "5b9diNzLAW2pCvVXBaToKR3p8cS16Z9LZBYCdYzjkiGw",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "6dRo7LVTc7uei4SVTDEH7B6tGpNvcGw8ZktASwMFGwuo",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "7WKWTPmB3YMNm8nhHHKusfzYZBbnfhu4hyyx6gyt68gP",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "7YivqRb5z3wpLV2dYFhoDcUit1WN5KPo5ZbzCfuYFxdU",
+     "custody": "BTC",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "73y1CNZncvNwxbX96CMisbXaLeCxsLmqP28TJWoU8drS",
+   "openUsd": 117190,
+   "positionTx30d": 137,
+   "positions": [
+    {
+     "address": "EQoreyz9PuMj2DHvc7gLz2Bgh6X4jNP3ENDQTSodgKo9",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "2rHmjX9wLnLUw7uff7Gr4SsBtp9BdcpV96geWb1eZwMy",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "GJmUxttz1CFchuGjA1AqQ3q9v8CtfMNg3fQ1SRf6tjLT",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "GKuphQXRBQyDHMTFUvGiyXEKw3qNBeAHh7GSSuDdSknD",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "mZQrDTVpLDryWb2CZoxXuGcuxtU3qt3hmyW1ZwjqQrA",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2vXsMnyXwL8ekw3EbYk8owEXeR7ebeRasGmY6remy4Vu",
+   "openUsd": 114139,
+   "positionTx30d": 2,
+   "positions": [
+    {
+     "address": "3eYpZ87whJHrguMEsni14MQL8viuLtCn6JvHXxBwpHBV",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "Ag9psA1zRHx8fBtNRr5kKk1FPtq2ZYub635NYV7F5pjw",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "HBEKLUaqFtFUjmoCyY4h3xzWmiKVEvVwHt39RF9hFkvx",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "EZ3f2M7whnGDAezfQPmrZKrMagBK5AHAbfqYGF5tL1yf",
+   "openUsd": 114015,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "BUY3hoSdTSwe3NMieosJEVCxxQXkjf3qCXzeMtpAiV3Q",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "GUwDCrLKumrT9aQZEvvZrKnATEptWNpvbNbmsWP2K8Sy",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "2DG9Qjjq728PiCPPdpt8ZnwFPRGY3CtegvT6rs9RC9Ce",
+   "openUsd": 113172,
+   "positionTx30d": 36,
+   "positions": [
+    {
+     "address": "6SpPXQsBXaFg2cjmxDdFJGLMPsvYEwzk6sJ7VH96ASxS",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "B2VuLKkKSYUcNwa4FpTR1iPu49FWm9Kaxpqa5ur1McVn",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "9MCjXSQbfNdnj5EVNWWNX7d8cFoFRpRtWwBgUn7HePn7",
+   "openUsd": 112702,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "Gf8GVxpwr6cLFyfmiZ1GmLNqJfpJPbsLxLmDRgpoRuhR",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "DAFX3QZL4fSbp3WkrYXUv9nbHoYUiwECo4YxhBznTrea",
+   "openUsd": 110505,
+   "positionTx30d": 70,
+   "positions": [
+    {
+     "address": "3cLYqhfgMjbs36qAnuD6NW3HzEv2gdwwj9UySzuAiP2U",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "FP3sgBnQiYMHGPSyk1quKAfx63s2VMg9aVDwTMFQQPe5",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "Gmd2xuPf1dfsBShwy4eBkEt1i58oSrEnAweCV88ayp5N",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "AukkHo5K2iGK4CRytWHKLKs9zgP4GbMPXyEAie1RUQuv",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "HMyN4QSCLBNZAwkzCCrctRrAazrVhssjpAQFSCpfJqb4",
+     "custody": "BTC",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "6p7X8wUehwX3ybStXHwpZ7CrUp5hSQfy8LRW6EmwU6Ke",
+   "openUsd": 108959,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "3wXVZM5Y9QsHCfLAZsWHZiWQYLuEqe1mHP9sst7uTARG",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "5hJ3Jb5i4esKoDh2F2hbGooNFDF6DaNhuJ5CEV64qvDM",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "7qWNvn9bDcMrY4VUxAacrLw5nSKoabHNUKWZ6ojow5FK",
+   "openUsd": 107827,
+   "positionTx30d": 97,
+   "positions": [
+    {
+     "address": "4upr5gVXibjcYLQX8hBXAXf85rMFCAVAinQ62WqYLg9X",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "3G6Z8ViVyKUuWvPZv3Ukx6jjyw88JAEGDbqn1igL1GB1",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2TdiptLxHfVMW7yvaDxZ3qpqNcKDpLuD67A4j3Qt87Cw",
+   "openUsd": 107292,
+   "positionTx30d": 129,
+   "positions": [
+    {
+     "address": "56YoUaKiFMM4SXN2QCyvCbdVY7JzfFdtRWHXHG8NnQaT",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "751JsACeauvBt7cq9CWzhJQkfN7cvN9SSwmotUuj7eDK",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "9Gk1SKDRSxyZ7jKCG4Cnapeoyua3STyEHDXjBsmxQbDZ",
+   "openUsd": 107016,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "EzdWiKY1716HK5FrVyTu4QbDzAxpxT8AGRM9xmq8t4Et",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "F9ZnhaYD1RivV51gendn4ynes8UXCgALvxNwLnEDwcw5",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "HuJYteoJyZMJxZuP7c5S6qVo26kndYQ34E3Q9qpkqQHs",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "12xh7oBWmb6qFCu3b4R6rjk2iMiwPSwEzUE59e9H4knf",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "3zKMRRb33CxRSN6LzDmzoQik7ZXE1w93jGU266w5bUdy",
+   "openUsd": 106706,
+   "positionTx30d": 288,
+   "positions": [
+    {
+     "address": "FBR6HuQDwmAGsZsp3APfYGWRcNZxgv7AWgfiYbSi7Ys3",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "GHNuaoH6pxZDbgqEbhW6ubLHWU529sRMYUxkPPZbNgVf",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "GedSEkdWeiVjMVLNjw1BEciTK1bET63b5MjuZEuYtSYu",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "HBC4KRKesqtRcrXoftj76U8W3RKgUnSJevADqyqEt8no",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "4UaG8J7uT5aTpSUeT3CLw7YMDaDUqwdPjaDhqdHF5mRo",
+   "openUsd": 106666,
+   "positionTx30d": 0,
+   "positions": [
+    {
+     "address": "AKGZdPSMGK7NBDc58Qb5pRX5bEzyWRbqVK9RgG1s85TT",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "B8JZFf794tKuGKnGeLJeMD4LEtaysgL78omdFSfJukiX",
+   "openUsd": 106301,
+   "positionTx30d": 171,
+   "positions": [
+    {
+     "address": "4kyBc87SNHactLyRePVhDUMwYzxStubt4qxkfdUykYmK",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "E5knqdo4Mzjv7o7grFk1m1L5fYeqr7XgfLfq9i6afTJW",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "CQKoJcKpZaYBbT9KUf931SAN5XLRrjGMAwxLNpcbHNUf",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "9wk9aVJ2FwA7wim8GkArh55ZUpfaoBkCEZVar6NdsPo5",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "ATCD3SQqJn8dQLvrCvLkXXQwKvCoBUipLzz3rQedXhAj",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "DBxciqz7R7Cd3a9oxeYF1rQghnnuQLKdcrTDAAfXu3y",
+     "custody": "ETH",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "92PvppM843ggGXXCCS8t44r2uk5YVDzYWxCUo5pwGe7t",
+   "openUsd": 105643,
+   "positionTx30d": 25,
+   "positions": [
+    {
+     "address": "Hq63qmXPW4P92Lr5ct59qcs76SQh1utqD3ECqqb9DBoA",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "8GgvupwddpY7LfZH3YCcME1puWkenCV1fRVexiGDd26T",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "E53wvsSebhtZviCvDV4hVC4ieCz6n66JTdBrBBV937TZ",
+   "openUsd": 104519,
+   "positionTx30d": 1,
+   "positions": [
+    {
+     "address": "FxDqjFKGvspn27KppCTGJdF8xQ1tzwJdATA7d2c7EA9j",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8LXPFBQCkN7wNtZajCg8b8gSabDTFZZUJhJRAiQoojd5",
+   "openUsd": 104484,
+   "positionTx30d": 804,
+   "positions": [
+    {
+     "address": "Cz8HGnZdixkFJXXsbJYQWGAZskPrTwbvZNZYnku5BBBF",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "DaFwwqe7XXpZeDDAdVc61L6f9cDGm73oTWSfYNrr4tmN",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "FLiDKsPGVVqUEBbwx52cmN9RapHdfRRVhGWr47H9dPEy",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "CBxTiwRNQy3AbjVfRVcUv6bjCRcHd79a5BhqyXqwFkfn",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "7VEhSUpFf4a8efMT6pgW6BMUU3mKev1zL9eBCofNWpx6",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "26TAQriwqdcEdNZizA895KSsoZXcF9CH7VBGNkrYrNzG",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "2BgQnjrdRV3Qg4b2BoPHRKg5VGUdcmsz6TTS4EDAArJX",
+   "openUsd": 104139,
+   "positionTx30d": 9,
+   "positions": [
+    {
+     "address": "CxCR6Pr4LDmtZtJWAof47Xi1jDPjp2s3fdLiXpYVUrRT",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "EZFJVZUzTnvSGgEHattws8THKgms85RQ8PUvJsZKqGn1",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "GcK4FP3VPEGGJB6rvUbCe1u41JM8YQB2UniGRduHAY3p",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "9sTMaCWuJLXe4EaWqppSt69V7SAmJQ97Sz2c87p4CYnt",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "HX46Qgx25EiruEbnKgfJL9Nh8W8ULGJEnEyt9cGjNUNB",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "HnMQNzoa3fu443aZJ33XvUpe5veommjcM5vacimGddwu",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "2Q7HdhSmw8y1DQoDXHC3RcJ2dYLCjPcstp3g5mZTuihg",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "8jREgFHhwBzJkfgiErtnhkN324znLF1GhWXrH6psfrED",
+     "custody": "ETH",
+     "side": "short"
+    },
+    {
+     "address": "8shnzxXVE9rJ3qh5Wt3SAr7fra2Lcvy74SRaGnmAiRqY",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "BRg4oJU87CnYeQTQcAbwQxACJaTBtdHi2kZw31np8ZQ2",
+   "openUsd": 103335,
+   "positionTx30d": 10,
+   "positions": [
+    {
+     "address": "58JCkh9nrq3jaDqiZyYHezGBy6gqVm85C7WDGidTsYqo",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "2mDFApXbLdNpa7keAC4JUuMSM2PHetwpkjMwpqFMMNiR",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "3H9hmPjttXVnaF5g87R99euh9rpn4f1KEgkPxQ4aQMJa",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "HZF9iqwiMH7a45vuGCD9YymwVzk4AgKgMqbs5h9tpubC",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "rSd9wyiMT4jhCMaWmDwqJhfoQKBEkDZ8dXHBVLbdp4y",
+     "custody": "ETH",
+     "side": "long"
+    },
+    {
+     "address": "rYAE5DtmSRAh4VbcVn2qUTiqZAgnbT493YdMwkryfNd",
+     "custody": "SOL",
+     "side": "short"
+    }
+   ]
+  },
+  {
+   "wallet": "EB4ZC3ooWbAZHKgvUpTeWUEpjPsUFTf4UnFBxJ25QbNZ",
+   "openUsd": 102842,
+   "positionTx30d": 6,
+   "positions": [
+    {
+     "address": "Evjr5A8e4Enh3Qp9AJiCzdt9R9rf6SDN6uzFjcBDKeBb",
+     "custody": "BTC",
+     "side": "short"
+    },
+    {
+     "address": "AuksiJV6UGnkRRjpKw5qeVyBDxR8A9KX9V9X4wQFCpWM",
+     "custody": "BTC",
+     "side": "long"
+    },
+    {
+     "address": "JCcnVDsNKL49EyubhHNnqSS2bAfJmgcuz7wkFuAEpMCb",
+     "custody": "SOL",
+     "side": "long"
+    },
+    {
+     "address": "26hzC5L4oYAR6bRa5zKxTTnZX8aSg61KhK1BNigHsQDB",
+     "custody": "ETH",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "4gQSA27TWVkj5NEZcaZ9uJTDhZQHrcDfsJnVUqV9EhhW",
+   "openUsd": 102360,
+   "positionTx30d": 45,
+   "positions": [
+    {
+     "address": "HwvEWHJT3NrQ7u3HJPKhd2XNQ32yTbgjWZHesEkiDmhQ",
+     "custody": "SOL",
+     "side": "short"
+    },
+    {
+     "address": "7Tv5sPqpQuJSokMo7koxjwe1zvrUMwa3esQ9NdjF6wBp",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  },
+  {
+   "wallet": "8DN7otuvgp681J9rLaH1HqH3oq8mWjYDQBNNxzP8NgPo",
+   "openUsd": 100996,
+   "positionTx30d": 5,
+   "positions": [
+    {
+     "address": "Afmhnr2JaYS4BwGpu9y9Ck4JdhZQo3hhTQMS2HLher8W",
+     "custody": "SOL",
+     "side": "long"
+    }
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "wallet": "v92vNyjL9thcMvyAbXmAS23cNfAVLa2YZXf6yT8r1oL",
+   "openUsd": 260628,
+   "reason": "too_many_position_tx: 51.8 tx/day"
+  },
+  {
+   "wallet": "7QYoineP55hDmikbPUwsZ57sErE1ztTvhMhwCk8zV5Pu",
+   "openUsd": 198313,
+   "reason": "too_many_position_tx: 76.6 tx/day"
+  }
+ ]
+}

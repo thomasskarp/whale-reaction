@@ -1,0 +1,90 @@
+{
+ "nfp-2026-12-04": {
+  "cluster": "devnet",
+  "news": {
+   "id": "nfp-2026-12-04",
+   "title": "US jobs report (November)",
+   "at": "2026-12-04T13:30:00Z",
+   "source": "bls.gov/schedule/news_release/empsit.htm (checked 2026-12-02; 8:30 AM ET)",
+   "verified": true
+  },
+  "authority": "BSzbmfgWCHMCiBXZrT5CfNdc7zbsQVVxYXZ6tToJHXwe",
+  "openedAt": "2026-12-02T11:46:11.846Z",
+  "markets": {
+   "A": {
+    "key": "A",
+    "name": "WhaleReact Jobs 12/04 A: more perps whales go long SOL?",
+    "endTs": 1796390940,
+    "outcome": "A_more_whales_long",
+    "marketId": 104958508073146,
+    "market": "7fgUVGzB3SpN3FUQExLDEvhfJb3pekWaXVFmBpshdY5j",
+    "createSignature": "3zMbfsRR1biXJmcTkti5r936DLbengkWrUAQ9vK1QFvbpuhnng53b2fBuvsGQjDYGY4XjMZ3N27CGNc8tKTWntHa",
+    "liquidityMusdc": 150
+   },
+   "B": {
+    "key": "B",
+    "name": "WhaleReact Jobs 12/04 B: more whale liquidations than prior day?",
+    "endTs": 1796390940,
+    "outcome": "B_more_liquidations_than_day_before",
+    "marketId": 78557184333805,
+    "market": "CVbnjw6LBMcWL6FokGZdjpBsLkE82nT9cRsY7o7Wkz4V",
+    "createSignature": "g4tLJfUNyVTDgYb1GudpDpcT7KPxTG1eWHam8tyDLD9CWrZMRYcB46AZQxPpP3QVdr3L9Smo3WddsBv9RpsqBxm",
+    "liquidityMusdc": 150
+   },
+   "C": {
+    "key": "C",
+    "name": "WhaleReact Jobs 12/04 C: SOL higher 24h after?",
+    "endTs": 1796390940,
+    "outcome": "C_price_up",
+    "marketId": 16873259832475,
+    "market": "9K27Bw7h4m5sMMbEEDfu24Ri4AXPKjLFmRskNSH86YyD",
+    "createSignature": "3UvWSd6p42Q6fDLy2LLsQc2oZ1PXNNT8a4TFmhU1DExgPy9vQexgEQ7ZkDtoy3tgYt8QxbgTmiicTiJjBv6Wub9e",
+    "liquidityMusdc": 150
+   }
+  }
+ },
+ "fomc-2026-12-09": {
+  "cluster": "devnet",
+  "news": {
+   "id": "fomc-2026-12-09",
+   "title": "FOMC rate decision + projections",
+   "at": "2026-12-09T19:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm (meeting dates checked 2026-12-02; statement at 2:00 pm ET)",
+   "verified": true
+  },
+  "authority": "BSzbmfgWCHMCiBXZrT5CfNdc7zbsQVVxYXZ6tToJHXwe",
+  "openedAt": "2026-12-02T11:51:31.444Z",
+  "markets": {
+   "A": {
+    "key": "A",
+    "name": "WhaleReact Fed 12/09 A: more perps whales go long SOL?",
+    "endTs": 1796842740,
+    "outcome": "A_more_whales_long",
+    "marketId": 59001822334287,
+    "market": "EmSb97xR1HFMmRrRdA9zRNgByxMJiVRZpDvtRwTZWnBG",
+    "createSignature": "2gEirqqRR7bLTKEPmEPcuXyUimbuyTtWgGuss1RrDck2H8BwrSj1HbBidnpNbGKVmJHA1wZkS37xhBdzRUqVbHTH",
+    "liquidityMusdc": 150
+   },
+   "B": {
+    "key": "B",
+    "name": "WhaleReact Fed 12/09 B: more whale liquidations than prior day?",
+    "endTs": 1796842740,
+    "outcome": "B_more_liquidations_than_day_before",
+    "marketId": 134362301557722,
+    "market": "8trm2LrYpnQ7Grmwhq3sLgN9psVRbXQ7XagmtU8pTUpp",
+    "createSignature": "54fVcGEgQnd43CeXcYmdRvTP9tpEMiTUQ9MK5CjicKLS7b6nnkkJUNke1S28xCuiKB16aT6hBUav7wq15BmVkVtN",
+    "liquidityMusdc": 150
+   },
+   "C": {
+    "key": "C",
+    "name": "WhaleReact Fed 12/09 C: SOL higher 24h after?",
+    "endTs": 1796842740,
+    "outcome": "C_price_up",
+    "marketId": 124052975306000,
+    "market": "3XmrPv1nj8Gfm6gD2uDEkjKGHmZqRaYec3JjPPh69bea",
+    "createSignature": "44X1puJnmULCHfcDnozoApy4tRaz4fogBp7tFJrmqfaJUhAHyYBPyuotyoZMBEAqxwY3GK8mkFUiMjDqRDTJUx4P",
+    "liquidityMusdc": 150
+   }
+  }
+ }
+}

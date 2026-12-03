@@ -1,0 +1,40 @@
+{
+ "note": "Scheduled news only (Rule 2). Times in UTC. verified=false means the date/time still has to be confirmed against the official source.",
+ "events": [
+  {
+   "id": "fomc-2026-10-28",
+   "title": "FOMC rate decision (past, for the backtest)",
+   "at": "2026-10-28T18:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm (meeting dates checked 2026-12-02; statement at 2:00 pm ET)",
+   "verified": true
+  },
+  {
+   "id": "nfp-2026-11-06",
+   "title": "US jobs report (October) (past, for the backtest)",
+   "at": "2026-11-06T13:30:00Z",
+   "source": "bls.gov/schedule/news_release/empsit.htm (checked 2026-12-02; 8:30 AM ET)",
+   "verified": true
+  },
+  {
+   "id": "nfp-2026-12-04",
+   "title": "US jobs report (November)",
+   "at": "2026-12-04T13:30:00Z",
+   "source": "bls.gov/schedule/news_release/empsit.htm (checked 2026-12-02; 8:30 AM ET)",
+   "verified": true
+  },
+  {
+   "id": "fomc-2026-12-09",
+   "title": "FOMC rate decision + projections",
+   "at": "2026-12-09T19:00:00Z",
+   "source": "federalreserve.gov/monetarypolicy/fomccalendars.htm (meeting dates checked 2026-12-02; statement at 2:00 pm ET)",
+   "verified": true
+  },
+  {
+   "id": "cpi-2026-12-10",
+   "title": "US CPI (November)",
+   "at": "2026-12-10T13:30:00Z",
+   "source": "bls.gov release calendar",
+   "verified": false
+  }
+ ]
+}

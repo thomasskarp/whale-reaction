@@ -1,0 +1,739 @@
+{
+ "note": "Centralized-exchange wallets on Solana, from the Solscan account leaderboard labels (top 2,000 accounts by value, read 2026-12-02). These are exchange hot/cold/treasury wallets, NOT per-user deposit addresses: sends to deposit addresses are not detected yet (see LEEME).",
+ "source": "https://solscan.io/leaderboard/account",
+ "readAt": "2026-12-02",
+ "addresses": [
+  {
+   "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+   "label": "Binance 3",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+   "label": "Binance 10",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "7mhcgF1DVsj5iv4CxZDgp51H6MBBwqamsH1KnqXhSRc5",
+   "label": "Upbit Hot Wallet (7mhcg)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "5gUuDFHswKi2QMA1qJHf6FEVhNCrHnyAdfWniMaUUPE4",
+   "label": "Paxos Hot Wallet (5gUuD)",
+   "exchange": "Paxos",
+   "source": "solscan label"
+  },
+  {
+   "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+   "label": "Kraken Hot Wallet (6LY1J)",
+   "exchange": "Kraken",
+   "source": "solscan label"
+  },
+  {
+   "address": "H8BgJgae6qhMtf7BM2JtddywSQt11WdxHHxkGLNX5hss",
+   "label": "Binance Cold Wallet (H8BgJ)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "3WjxkXbu9JBosUWUnJpjzec7Wa4rSkWo9khUbbLDCssk",
+   "label": "OKX Cold Wallet (3Wjxk)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "c5f9zfpkKMD9N8uLqJcFeJAAz7v12vDMnup9Y6EeQkk",
+   "label": "Binance Cold Wallet (c5f9z)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+   "label": "OKX Cold Wallet (CBEAD)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+   "label": "Binance Hot Wallet (8DfHu)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "5PAhQiYdLBd6SVdjzBQDxUAEFyDdF5ExNPQfcscnPRj5",
+   "label": "MEXC #2",
+   "exchange": "MEXC",
+   "source": "solscan label"
+  },
+  {
+   "address": "4GC3a1RkRXx5shwGP8pTY6cxXgSWkbfc66vM53a6qSKj",
+   "label": "CoinSpot Hot Wallet (4GC3a)",
+   "exchange": "CoinSpot",
+   "source": "solscan label"
+  },
+  {
+   "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+   "label": "Bithumb Hot Wallet 1",
+   "exchange": "Bithumb",
+   "source": "solscan label"
+  },
+  {
+   "address": "6FEVkH17P9y8Q9aCkDdPcMDjvj7SVxrTETaYEm8f51Jy",
+   "label": "Crypto.com Hot Wallet 1",
+   "exchange": "Crypto.com",
+   "source": "solscan label"
+  },
+  {
+   "address": "G7vNg68KfbjVLCTc8Uw9JVmaC4ZajpX97ApkToBqvviy",
+   "label": "Binance Bidge",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "38xCLm9kSExfGU1GdyVuX4vop7SZns9kU2mQyTmmMdUP",
+   "label": "Binance Cold Wallet (38xCL)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "3Ln6KEgLoMR2xFHfqtYazP7CxFQPDtUVVtwCVsLKVfmV",
+   "label": "BingX Cold Wallet 1",
+   "exchange": "BingX",
+   "source": "solscan label"
+  },
+  {
+   "address": "22Wnk8PwyWZV7BfkZGJEKT9jGGdtvu7xY6EXeRh7zkBa",
+   "label": "Crypto.com Hot Wallet 3",
+   "exchange": "Crypto.com",
+   "source": "solscan label"
+  },
+  {
+   "address": "E2RvJg2myWpKcbkhBuF81gfhYr6KvmNcDbSmr5qnatYy",
+   "label": "Kraken Cold Wallet (E2RvJ)",
+   "exchange": "Kraken",
+   "source": "solscan label"
+  },
+  {
+   "address": "3n7E2gZmCaDGpmvmHVHhHg13x7y1zG37tnEXvizxnKY1",
+   "label": "OKX Cold Wallet (3n7E2)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "3LzmBquLMap6ak2ofyeDbH99VhJ84k336RJzkLBwq3b1",
+   "label": "OKX Cold Wallet (3LzmB)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg",
+   "label": "Robinhood Hot Wallet (4xLpw)",
+   "exchange": "Robinhood",
+   "source": "solscan label"
+  },
+  {
+   "address": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR",
+   "label": "Kraken Cold Wallet (EFE3j)",
+   "exchange": "Kraken",
+   "source": "solscan label"
+  },
+  {
+   "address": "BbHG9GvPActFGogv3iNrpDAj4qpXr8t3jF16uGxXcKci",
+   "label": "Backpack Exchange Cold Walet (BbHG9)",
+   "exchange": "Backpack",
+   "source": "solscan label"
+  },
+  {
+   "address": "9CKnC2kmqG9ZBtQXDfxR5H7Av7X878geV367DdYtybT4",
+   "label": "FalconX Hot Wallet (9CKnC)",
+   "exchange": "FalconX",
+   "source": "solscan label"
+  },
+  {
+   "address": "8ZPaybdHeNwpoxmU1ALcbLoE3eK443Jq4emk82VCscag",
+   "label": "Bitget Cold Wallet (8ZPay)",
+   "exchange": "Bitget",
+   "source": "solscan label"
+  },
+  {
+   "address": "DMe3ddj7awSR3LFC64rjmCPexsrSv33QAxFoJux4vGH3",
+   "label": "SwissBorg Hot Wallet (DMe3d)",
+   "exchange": "SwissBorg",
+   "source": "solscan label"
+  },
+  {
+   "address": "GL8T72PKygWaYrLKtSteN9UUvYYnuC8azNDunk4eaqqQ",
+   "label": "KuCoin Cold Wallet (GL8T7)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2",
+   "label": "Bybit Hot Wallet (AC5RD)",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "FPRFLszBJFHCThF2yWvkGkfvtwyFPRGX9MFHnDGP6UYp",
+   "label": "KuCoin Cold Wallet (FPRFL)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "42brAgAVNzMBP7aaktPvAmBSPEkehnFQejiZc53EpJFd",
+   "label": "Bybit Cold Wallet 1",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "FZ1t8TZtx7VSCQdBsxvFJiezj9paUBF6Ub7RKA2eTGyE",
+   "label": "KuCoin Cold Wallet (FZ1t8)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "FyJBKcfcEBzGN74uNxZ95GxnCxeuJJujQCELpPv14ZfN",
+   "label": "Bitfinex Cold Wallet (FyJBK)",
+   "exchange": "Bitfinex",
+   "source": "solscan label"
+  },
+  {
+   "address": "5rhms6jZQaXnQc6wbicnrxDTkKqKi4iwfWW3612r5rHb",
+   "label": "Uphold Hot Wallet 3",
+   "exchange": "Uphold",
+   "source": "solscan label"
+  },
+  {
+   "address": "A77HErqtfN1hLLpvZ9pCtu66FEtM8BveoaKbbMoZ4RiR",
+   "label": "Bitget Exchange",
+   "exchange": "Bitget",
+   "source": "solscan label"
+  },
+  {
+   "address": "8wM44Ryv9DFCSfkgUnPEPgnsc53arT4cnmXL6LnnC4UW",
+   "label": "OKX Hot Wallet (8wM44)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "GBrURzmtWujJRTA3Bkvo7ZgWuZYLMMwPCwre7BejJXnK",
+   "label": "Binance Cold Wallet (GBrUR)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "FxteHmLwG9nk1eL4pjNve3Eub2goGkkz6g6TbvdmW46a",
+   "label": "Bitfinex Hot Wallet (FxteH)",
+   "exchange": "Bitfinex",
+   "source": "solscan label"
+  },
+  {
+   "address": "FixDET3jRBMjT9M69Wim8iRpMQiJHkSSfD7wivStuuph",
+   "label": "Bitvavo Cold Wallet (FixDE)",
+   "exchange": "Bitvavo",
+   "source": "solscan label"
+  },
+  {
+   "address": "C68a6RCGLiPskbPYtAcsCjhG8tfTWYcoB4JjCrXFdqyo",
+   "label": "OKX Hot Wallet (C68a6)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "41Mjig92SfveWPKkqis78hF3a75cpe96n1uuVuMAdkJF",
+   "label": "Kraken Cold Wallet (41Mjig)",
+   "exchange": "Kraken",
+   "source": "solscan label"
+  },
+  {
+   "address": "GD3tr9DR8ZnSy2pQ22RwzSR4vKY48SxHLdgCymXQ6W5i",
+   "label": "OKX",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "8N2ssXZGJbvVLszanERuCJpLZd2nuADgpZwLkDDxwNnS",
+   "label": "Upbit Hot Wallet (8N2ss)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "fr6yQkDmWy6R6pecbUsxXaw6EvRJznZ2HsK5frQgud8",
+   "label": "Paxos Hot Wallet (fr6yQ)",
+   "exchange": "Paxos",
+   "source": "solscan label"
+  },
+  {
+   "address": "DLY8RdtrGELZh7Dnmf1tm99sfcXh6KdMtgjgRD1m1uQ7",
+   "label": "Bitstamp Cold Wallet 1",
+   "exchange": "Bitstamp",
+   "source": "solscan label"
+  },
+  {
+   "address": "4SQQkqaouajAj9HaALAE1GUYhrkis96AhGr4gfnSDiUA",
+   "label": "Bybit Cold Wallet 3",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+   "label": "KuCoin Hot Wallet (BmFdp)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ",
+   "label": "MEXC",
+   "exchange": "MEXC",
+   "source": "solscan label"
+  },
+  {
+   "address": "8m5Aj17QvyLXuS747LEWMhoQ7gWrSNXia2ZfpBK4C5za",
+   "label": "Upbit Hot Wallet (8m5Aj)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "giPVBame6yenRbuYdsjXwku6TS3FaEkw7Nwy2VHiq8X",
+   "label": "Bybit Cold Wallet 2",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "ADqZYsW9SVZ6bCSGDqfBiPkfaZuQKGg79MA357otX8Ud",
+   "label": "Crypto.com Hot Wallet 5",
+   "exchange": "Crypto.com",
+   "source": "solscan label"
+  },
+  {
+   "address": "EuPYwHdtee4eVRHoXcw4ZkekNt4Y2nnuxMX7WHtVxF58",
+   "label": "Coinbase Cold Wallet (EuPYw)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "9D8xSHWqF9NJWqCtn3rNxYEox63aCbWxYzTMfMur7Cc9",
+   "label": "Bitstamp Hot Wallet (9D8xS)",
+   "exchange": "Bitstamp",
+   "source": "solscan label"
+  },
+  {
+   "address": "HgTWrWU195u6s4v3JiEjJFCb6J6wxtQh8DAYV63tCx6Q",
+   "label": "Squad Vault \"Backpack USDC\" (HgTWr)",
+   "exchange": "Backpack",
+   "source": "solscan label"
+  },
+  {
+   "address": "5stwKMsakQkH3uzN5eQx9LKzq6N8q3DBjXzkHyvudFde",
+   "label": "Squad Vault \"Backpack USDC3\" (5stwK)",
+   "exchange": "Backpack",
+   "source": "solscan label"
+  },
+  {
+   "address": "2qo8jvuc49pFmTjmUHLiARSV6ppPTaE7gw27ZJ6DnNZy",
+   "label": "Bybit Wallet 12",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "4raqd4tCEnm2yGeUocVqPgN2MPB1W6A3EZfC8LoMChvf",
+   "label": "Bybit Hot Wallet (4raqd)",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "CAxKWUpSbsNsWu2gEFjed64jrNxiNYfRMVEMahshHotb",
+   "label": "KuCoin Cold Wallet (CAxKW)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "HcTix2bYjPFCtY6bxwXPMwjnz8nNYE7zruxz2WeaAHwS",
+   "label": "Coinbase Cold Wallet (HcTix)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "iGdFcQoyR2MwbXMHQskhmNsqddZ6rinsipHc4TNSdwu",
+   "label": "Bybit Wallet 10",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "5PLU3MB93miiNvd1dcY6VkWSzjeGBQpssqbbBJDALrkm",
+   "label": "Upbit Hot Wallet (5PLU3)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "9goN9WevrARGxw7vLuZn6o9ZdrZnGrMXvjL8J1De9TKZ",
+   "label": "Bitvavo Cold Wallet (9goN9)",
+   "exchange": "Bitvavo",
+   "source": "solscan label"
+  },
+  {
+   "address": "6QJzieMYfp7yr3EdrePaQoG3Ghxs2wM98xSLRu8Xh56U",
+   "label": "Binance 11",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "51PZFsSVorGDsWLopZvsqZ4zT1cHNzhfsL9KaJtBqZk1",
+   "label": "Upbit Hot Wallet (51PZF)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "6BhBoBB47wSGjK5uzcGWNcTf2oNRPQNuv6GVdkNyj9PB",
+   "label": "KuCoin Cold Wallet (6BhBo)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "Biw4eeaiYYYq6xSqEd7GzdwsrrndxA8mqdxfAtG3PTUU",
+   "label": "Revolut Hot Wallet (Biw4e)",
+   "exchange": "Revolut",
+   "source": "solscan label"
+  },
+  {
+   "address": "48Zo7g9SReCWmNtCvr2es4H9CLCRQHrSND2Wzi61sCsQ",
+   "label": "Bitget Cold Wallet (48Zo7)",
+   "exchange": "Bitget",
+   "source": "solscan label"
+  },
+  {
+   "address": "27b4PRN7K37rpTywq65t29rjuNfQkYpxZUjkbtHc5VvZ",
+   "label": "Upbit Hot Wallet (27b4P)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "43DbAvKxhXh1oSxkJSqGosNw3HpBnmsWiak6tB5wpecN",
+   "label": "Backpack Exchange",
+   "exchange": "Backpack",
+   "source": "solscan label"
+  },
+  {
+   "address": "9FtGm6hJULCpA8An4sFg5ysHUExDZBtMeDCxsYnTnWh5",
+   "label": "Robinhood Cold Wallet (9FtGm)",
+   "exchange": "Robinhood",
+   "source": "solscan label"
+  },
+  {
+   "address": "7gQ1CfjdysJkSEVSDXNjJHnzrqvP2zQYQDJHJP67o1bb",
+   "label": "KuCoin Cold Wallet (7gQ1C)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "5z7gxL5u4jCW9D6acu28LEw4RKTiBSG1EmXbtCX7efg2",
+   "label": "Revolut Hot Wallet (5z7gx)",
+   "exchange": "Revolut",
+   "source": "solscan label"
+  },
+  {
+   "address": "8PFD2CYF275p8YdRmhk4C1wcNoKeRVrouYdMbZV6HwHH",
+   "label": "OKX Cold Wallet (8PFD2)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "2AQdpHJ2JpcEgPiATUXjQxA8QmafFegfQwSLWSprPicm",
+   "label": "Coinbase 2",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "FpwQQhQQoEaVu3WU2qZMfF1hx48YyfwsLoRgXG83E99Q",
+   "label": "Coinbase Hot Wallet 1",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "AGVhmrhDi3RKLu9nxnRqp3CUpaG3SVeYXWkWcygHAk8N",
+   "label": "KuCoin Cold Wallet (AGVhm)",
+   "exchange": "KuCoin",
+   "source": "solscan label"
+  },
+  {
+   "address": "EtwjSV65xPjZxDmmoNTw78gdYxLa1ayqVo4kXGsjhMiA",
+   "label": "Binance Cold Wallet (EtwjS)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "53unSgGWqEWANcPYRF35B2Bgf8BkszUtcccKiXwGGLyr",
+   "label": "Binance.us Hot Wallet",
+   "exchange": "Binance.us",
+   "source": "solscan label"
+  },
+  {
+   "address": "Gem2VAypSg7Ai7vjDKPTtqFahpoQWkfgVkyzx3rPoTka",
+   "label": "Bybit Wallet 14",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "DFFN6XgrTYDR2uFvaXJFRcFrMrtt6ZbPxpDs3mVbpxuR",
+   "label": "Squad Vault \"Backpack SOL\" (DFFN6)",
+   "exchange": "Backpack",
+   "source": "solscan label"
+  },
+  {
+   "address": "5LZkATrLwHYCQj2YuVbjjgsDZzBk6YfL4pFQRJmtboT2",
+   "label": "Bybit Wallet 15",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "555oNTKdRECgyLn8fBvySoN6hXMCszFq1Y4oea9p3ZFB",
+   "label": "Upbit Hot Wallet (555oN)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "2UL8hbNaoErAYNePqgQYPP9yDCDRZGWbzKW4krLqkhNL",
+   "label": "Bitvavo Hot Wallet (2UL8h)",
+   "exchange": "Bitvavo",
+   "source": "solscan label"
+  },
+  {
+   "address": "Cyog5cFHAqy7xtQTLM92L8zmdSf5iJv6J1e1Dc2VVquu",
+   "label": "Upbit Hot Wallet (Cyog5)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "EPxGiguU5j5tKFnMQpzMrzczEQ5NRtLWrpG9fADvtadX",
+   "label": "Bitget Cold Wallet (EPxGi)",
+   "exchange": "Bitget",
+   "source": "solscan label"
+  },
+  {
+   "address": "32WMXy2CjmgweedFaUuNVHj6yM3DyVWH6eLQ4g2PHzkw",
+   "label": "Upbit Hot Wallet (32WMX)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "8NBEbxLknGv5aRYefFrW2qFXoDZyi9fSHJNiJRvEcMBE",
+   "label": "HTX Cold Wallet (8NBEb)",
+   "exchange": "HTX",
+   "source": "solscan label"
+  },
+  {
+   "address": "6xfPFKnwv48XvxpFf4athewqGFvSTKQcMmfzYapgZ2sG",
+   "label": "BingX Cold Wallet 3",
+   "exchange": "BingX",
+   "source": "solscan label"
+  },
+  {
+   "address": "3vxheE5C46XzK4XftziRhwAf8QAfipD7HXXWj25mgkom",
+   "label": "Coinbase Prime: Hot Wallet (3vxhe)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "DwdrYTtTWHfnfJBiN2RH6EgPbquDQLjZTfTwpykPEq1g",
+   "label": "Robinhood Hot Wallet (DwdrY)",
+   "exchange": "Robinhood",
+   "source": "solscan label"
+  },
+  {
+   "address": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+   "label": "Coinbase Hot Wallet (8JUEo)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "DPqsobysNf5iA9w7zrQM8HLzCKZEDMkZsWbiidsAt1xo",
+   "label": "Coinbase Hot Wallet 4 (DPqso)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "8TWNcXvh9BXKdgNdRKGAfKzGUYsoVDMKUuAdbMYxCJEA",
+   "label": "Coinone Hot Wallet (8TWNc)",
+   "exchange": "Coinone",
+   "source": "solscan label"
+  },
+  {
+   "address": "7TWnq4WeYcwQWBCwKeEX2Q9xqVtthPGkB7adNvueuVuh",
+   "label": "Bitget Cold Wallet (7TWnq)",
+   "exchange": "Bitget",
+   "source": "solscan label"
+  },
+  {
+   "address": "GK35nWN6ZHSGZrRTf8kTQd8RkFCighChPEb41XwSFVAC",
+   "label": "Binance Cold Wallet (GK35n)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "7cAui6ADtxLnpRr2wYvwJWTkzwgmVF2LYKnjKTLx4xR8",
+   "label": "Bybit Wallet 1",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "4VULyn2PoqzF6EyQ9acJqeAwg7pwmQPppM56NRJyQ1Fi",
+   "label": "Squad Vault \"Backpack SOL3\" (4VULy)",
+   "exchange": "Backpack",
+   "source": "solscan label"
+  },
+  {
+   "address": "5g7yNHyGLJ7fiQ9SN9mf47opDnMjc585kqXWt6d7aBWs",
+   "label": "Coinbase Hot Wallet (5g7yN)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "GCRJD52pGwcCSs4oswYxTBCPatxY1P6WpxCC9R9zty6r",
+   "label": "Coinbase Hot Wallet (GCRJD)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "is6MTRHEgyFLNTfYcuV4QBWLjrZBfmhVNYR6ccgr8KV",
+   "label": "OKX: Hot Wallet 1",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "D89hHJT5Aqyx1trP6EnGY9jJUB3whgnq3aUvvCqedvzf",
+   "label": "Coinbase Hot Wallet 3",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "9obNtb5GyUegcs3a1CbBkLuc5hEWynWfJC6gjz5uWQkE",
+   "label": "Coinbase 4",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "GJRs4FwHtemZ5ZE9x3FNvJ8TMwitKTh21yxdRPqn7npE",
+   "label": "Coinbase Hot Wallet 2",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
+   "label": "Coinbase 1",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "4NyK1AdJBNbgaJ9EsKz3J4rfeHsuYdjkTPg3JaNdLeFw",
+   "label": "Coinbase Hot Wallet 4 (4NyK1)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "EMXJqHznGSnSzeMyigBGQNEFw4EeaNDbj1UwaFTpp3sg",
+   "label": "Robinhood Hot Wallet (EMXJq)",
+   "exchange": "Robinhood",
+   "source": "solscan label"
+  },
+  {
+   "address": "AafGzY9eiC5Ud3YFZQwkaKApp48cVBAT2kksGvEjhUvH",
+   "label": "Coinbase Hot Wallet (AafGz)",
+   "exchange": "Coinbase",
+   "source": "solscan label"
+  },
+  {
+   "address": "EU3X4ihDECNrLEwrgkfgppwbGKgTdjQ1RFiEtFdVXExS",
+   "label": "OKX Hot Wallet (EU3X4)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "AgsYPSd9jQZEpbTMsvBWKdiAux3eyghdSY355QVHH9Hs",
+   "label": "FalconX Hot Wallet (AgsYP)",
+   "exchange": "FalconX",
+   "source": "solscan label"
+  },
+  {
+   "address": "CK8i4zFXkDE2KWfyg7g9S748r6mwxajbcKcyGhQMR3qQ",
+   "label": "Bybit Wallet 13",
+   "exchange": "Bybit",
+   "source": "solscan label"
+  },
+  {
+   "address": "CSEncqtqbmNRjve42sNnbs5cCSmrjUNsAEwc17XY2RCs",
+   "label": "CoinSpot Hot Wallet (CSEnc)",
+   "exchange": "CoinSpot",
+   "source": "solscan label"
+  },
+  {
+   "address": "6pVyMqt1j4Dvq9sB781Sp6uBBFzshGTgRA8K4zDPhskp",
+   "label": "Upbit Hot Wallet (6pVyM)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "Cw32Ny2xcYdpfJmvFd7h2pRhcbcjoJFq8KrrA8YLwZeh",
+   "label": "HTX Cold Wallet (Cw32N)",
+   "exchange": "HTX",
+   "source": "solscan label"
+  },
+  {
+   "address": "2YxQCXt9spMwoQZiwFLwdjHtscVvXi4nmxCkQCD6Rvgg",
+   "label": "OKX Hot Wallet (2YxQC)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "AobVSwdW9BbpMdJvTqeCN4hPAmh4rHm7vwLnQ5ATSyrS",
+   "label": "Crypto.com Hot Wallet 2",
+   "exchange": "Crypto.com",
+   "source": "solscan label"
+  },
+  {
+   "address": "FYchVwTvXSDf1mEndg8p1DvBUagYV7444VYHWq9GTxq6",
+   "label": "Upbit Hot Wallet (FYchV)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "G9RCBaYb8aBRxoe8QBC2ucGrVqjuZFysRhY8d56cnNT1",
+   "label": "Binance Cold Wallet (G9RCB)",
+   "exchange": "Binance",
+   "source": "solscan label"
+  },
+  {
+   "address": "7yEJAtVPDop5P5Xgn8qkjMb3RqitpfmJwQHTbT1TBdwJ",
+   "label": "Upbit Hot Wallet (7yEJA)",
+   "exchange": "Upbit",
+   "source": "solscan label"
+  },
+  {
+   "address": "BmJ6fXE7rhitzn55W7axssBpCQ3swThEsF9YXPiPMLVW",
+   "label": "OKX Hot Wallet (BmJ6f)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "BQUPHCk9Vk8dxU1GHfoAYbv8s16T1dKUBeyZ5oqpQXZ9",
+   "label": "Bithumb Hot Wallet (BQUPH)",
+   "exchange": "Bithumb",
+   "source": "solscan label"
+  },
+  {
+   "address": "9bAV2yg9oTWMc3sTdXhSeyDhuxs3iYfqvBzq1boYTLJT",
+   "label": "OKX Cold Wallet (9bAV2)",
+   "exchange": "OKX",
+   "source": "solscan label"
+  },
+  {
+   "address": "Fe7SEekiKygziaEGKxsDsgLVzrCfNvVBvAYsaJBwFA8s",
+   "label": "SwissBorg Vault",
+   "exchange": "SwissBorg",
+   "source": "solscan label"
+  }
+ ]
+}
