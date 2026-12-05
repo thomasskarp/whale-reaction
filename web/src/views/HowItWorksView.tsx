@@ -277,13 +277,15 @@ export function HowItWorksView({ onGoToProofs }: HowItWorksViewProps) {
               <span>PREDICT Docs</span>
               <ExternalLink size={13} />
             </a>
-            <span
-              className="stat-pill"
-              style={{ fontSize: 12 }}
-              title="Public GitHub repository will be published on Dec 7 for hackathon submission"
+            <a
+              className="btn-secondary"
+              href="https://github.com/thomasskarp/whale-reaction"
+              target="_blank"
+              rel="noreferrer"
             >
-              Public GitHub: publishing Dec 7
-            </span>
+              <span>GitHub Repo</span>
+              <ExternalLink size={13} />
+            </a>
           </div>
         </section>
       </div>
