@@ -84,6 +84,124 @@
     "market": "3XmrPv1nj8Gfm6gD2uDEkjKGHmZqRaYec3JjPPh69bea",
     "createSignature": "44X1puJnmULCHfcDnozoApy4tRaz4fogBp7tFJrmqfaJUhAHyYBPyuotyoZMBEAqxwY3GK8mkFUiMjDqRDTJUx4P",
     "liquidityMusdc": 150
+   },
+   "W": {
+    "key": "W",
+    "name": "WhaleReact Fed 12/09: whales buy SOL? YES=A buy, NO=B sell",
+    "endTs": 1796842740,
+    "outcome": "W_whales_buy",
+    "marketId": 89218027911205,
+    "market": "3D3Ny2dVf1v8TeHDmkCX7Ys9PrL8e1WPnGJbpsyw9bAs",
+    "createSignature": "uQYK9sX5TnXpDU7gDeX4mDgYuRFFhu9yymrzR68AY5YxS2S9fW6d48y11HHt9qVXpD1TMsobvM3DcozoxzzvP8i",
+    "liquidityMusdc": 300
+   }
+  }
+ },
+ "cpi-2026-12-10": {
+  "cluster": "devnet",
+  "news": {
+   "id": "cpi-2026-12-10",
+   "title": "US CPI (November)",
+   "at": "2026-12-10T13:30:00Z",
+   "source": "bls.gov/schedule/2026/12_sched_list.htm (checked 2026-12-03; 8:30 AM ET)",
+   "verified": true
+  },
+  "authority": "BSzbmfgWCHMCiBXZrT5CfNdc7zbsQVVxYXZ6tToJHXwe",
+  "openedAt": "2026-12-03T23:22:09.609Z",
+  "markets": {
+   "A": {
+    "key": "A",
+    "name": "WhaleReact CPI 12/10 A: more perps whales go long SOL?",
+    "endTs": 1796909340,
+    "outcome": "A_more_whales_long",
+    "marketId": 65282886225832,
+    "market": "6myG9hQfSAQYrh2jrYJSFzJ6Lu1y9XwKNS17Rv8aEJFM",
+    "createSignature": "4wE7CascxkYCYg7iCu4pdYfkkm2k8bngWVe8mFbT8UZEgFLHpeQAsRAi7TfD6FB3YFujRuK6o4ed3YtZWqLwRKTY",
+    "liquidityMusdc": 150
+   },
+   "B": {
+    "key": "B",
+    "name": "WhaleReact CPI 12/10 B: more whale liquidations than prior day?",
+    "endTs": 1796909340,
+    "outcome": "B_more_liquidations_than_day_before",
+    "marketId": 214643768070030,
+    "market": "ACpq7iES1Hh5dxcYM7KGVwbeyJyUELRRPjfBBZ5PmtDv",
+    "createSignature": "38hTgEWQu5kZUJvFD9pcYwsVRtaKSaaDhNvVwupr4xy1vTYUEvde6w9Xa4avS3Zfpzu5VTQ8pcYZsftGXJCHCtY2",
+    "liquidityMusdc": 150
+   },
+   "C": {
+    "key": "C",
+    "name": "WhaleReact CPI 12/10 C: SOL higher 24h after?",
+    "endTs": 1796909340,
+    "outcome": "C_price_up",
+    "marketId": 162271777973024,
+    "market": "DwQummVCsVguVCZJPHejsMjQ8bJ6rqGToPJ7sZNtagTF",
+    "createSignature": "1q3e8sSNx1QzWrjrWoLdfHwNc1Syxie3aRNiVujA4wL9RYtc82TfZzqksobVxTcWmhn6YxpVBZjCooZCaSpqdPt",
+    "liquidityMusdc": 150
+   },
+   "W": {
+    "key": "W",
+    "name": "WhaleReact CPI 12/10: whales buy SOL? YES=A buy, NO=B sell",
+    "endTs": 1796909340,
+    "outcome": "W_whales_buy",
+    "marketId": 103714927546698,
+    "market": "GPNXvqhurF6bHzjVgVFRE6VshfiQaydCLhH8zCwrqsR6",
+    "createSignature": "4Y5U6KQKoZ1geEzC7Zcqo8z2s5MusjH9mRFJ4rZ58aXaw82stkSEuny418rNMPBrmRiE6Pqwc3jfW1yjAoGTHBAM",
+    "liquidityMusdc": 300
+   }
+  }
+ },
+ "imp-2026-12-17": {
+  "cluster": "devnet",
+  "news": {
+   "id": "imp-2026-12-17",
+   "title": "US import/export prices (November); weekly jobless claims usually come out in the same 8:30 ET slot",
+   "at": "2026-12-17T13:30:00Z",
+   "source": "bls.gov/schedule/2026/12_sched_list.htm (checked 2026-12-03; 8:30 AM ET). Jobless claims time not officially scheduled by DOL",
+   "verified": true
+  },
+  "authority": "BSzbmfgWCHMCiBXZrT5CfNdc7zbsQVVxYXZ6tToJHXwe",
+  "openedAt": "2026-12-03T23:22:20.969Z",
+  "markets": {
+   "A": {
+    "key": "A",
+    "name": "WhaleReact Imp 12/17 A: more perps whales go long SOL?",
+    "endTs": 1797514140,
+    "outcome": "A_more_whales_long",
+    "marketId": 185905780874315,
+    "market": "9qXYUUF59wQEAhU54HMGQdsPwLGsNKpyRdYbDrSrypu1",
+    "createSignature": "4EYKYzaSGLPmuEyQZ6v68een9hgCxqRAeLCmWtQFwjTw3LY5ckzXrkPG671of5tq4AsMdHX4UCzBnTyQrKK7YomZ",
+    "liquidityMusdc": 150
+   },
+   "B": {
+    "key": "B",
+    "name": "WhaleReact Imp 12/17 B: more whale liquidations than prior day?",
+    "endTs": 1797514140,
+    "outcome": "B_more_liquidations_than_day_before",
+    "marketId": 144374482971758,
+    "market": "Euz1ahk2RRD4fZdme3m5p1iEBnFNBQ4SWYWqdnPsjtMZ",
+    "createSignature": "54pV8QM3ULB6qcdfiFZh6KRMDhbsWxt4iHWuGfJy6bDxASF6PdY6DLktxtZDMJQNNGiP2kz7JTHxh1WHmvjvDTMg",
+    "liquidityMusdc": 150
+   },
+   "C": {
+    "key": "C",
+    "name": "WhaleReact Imp 12/17 C: SOL higher 24h after?",
+    "endTs": 1797514140,
+    "outcome": "C_price_up",
+    "marketId": 202038841061935,
+    "market": "9gGQfHy8BC89k82U1B9eM3rWuLZYWJ7W39sEHLsUaebX",
+    "createSignature": "4sbPSMCwM7nZrShdJ2zjeF9AiL8FjSbhCHgXaJ6BKmdyBtxVrtYeehgPMX2xZbqufaEWH5WgXCLiSChAK9a1N7hx",
+    "liquidityMusdc": 150
+   },
+   "W": {
+    "key": "W",
+    "name": "WhaleReact Imp 12/17: whales buy SOL? YES=A buy, NO=B sell",
+    "endTs": 1797514140,
+    "outcome": "W_whales_buy",
+    "marketId": 29638737768194,
+    "market": "BiF4wSWXe3DxZ6fVTVkHZRQLPm1pwEDQWccrctoTqxin",
+    "createSignature": "57vYkRSDLaRuaXJi7XuDjxvb488WEF4cVM7k1G8r4GaM39vmowHUQZycEEKKnpTs2W7qVv5X27WP8Cq3kKvJPTpT",
+    "liquidityMusdc": 300
    }
   }
  }

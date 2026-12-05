@@ -8,7 +8,10 @@ import {
 import {
   MARKET_QUESTION_COPY,
   eventsData,
+  isLegacyBundle,
   marketsData,
+  sideLabels,
+  visibleKeys,
 } from "../lib/dataLoader";
 import {
   formatCountdown,
@@ -18,7 +21,7 @@ import {
   solscanAccountUrl,
 } from "../lib/format";
 import type { LiveMarketSnapshot } from "../hooks/useMarketsLive";
-import type { MarketConfig, MarketKey } from "../types/data";
+import type { MarketConfig } from "../types/data";
 
 interface MarketsHomeViewProps {
   snapshots: Record<string, LiveMarketSnapshot>;
@@ -59,7 +62,7 @@ export function MarketsHomeView({
   );
 
   const allMarkets: MarketConfig[] = bundles.flatMap(([, bundle]) =>
-    (["A", "B", "C"] as const)
+    visibleKeys(bundle)
       .map((k) => bundle.markets[k])
       .filter((m): m is MarketConfig => Boolean(m)),
   );
@@ -81,7 +84,12 @@ export function MarketsHomeView({
         <div className="hero-minimal-top">
           <div>
             <h1 className="hero-title-min">Bet on how Solana whales react.</h1>
-            <p className="hero-sub-min">153 Jupiter Perps whales · Verified on-chain</p>
+            <p className="hero-sub-min">
+              One market per news: <strong>whales buy SOL</strong> or <strong>whales sell SOL</strong>.
+            </p>
+            <p className="hero-sub-min" style={{ marginTop: 4 }}>
+              The blockchain is the referee — no oracle. 153 Jupiter Perps whales · verified on-chain.
+            </p>
           </div>
 
           <div className="sync-inline" style={{ marginTop: 0 }}>
@@ -123,9 +131,8 @@ export function MarketsHomeView({
 
       {/* Event Bundles */}
       {bundles.map(([eventId, bundle]) => {
-        const marketKeys = (["A", "B", "C"] as MarketKey[]).filter((k) =>
-          Boolean(bundle.markets[k]),
-        );
+        const marketKeys = visibleKeys(bundle);
+        const legacy = isLegacyBundle(bundle);
         const firstMarket = marketKeys.length > 0 ? bundle.markets[marketKeys[0]]! : null;
         const closeTs =
           firstMarket?.endTs ?? Math.floor(new Date(bundle.news.at).getTime() / 1000 - 60);
@@ -154,6 +161,12 @@ export function MarketsHomeView({
                   <span>{formatUtcDateTime(bundle.news.at)}</span>
                   <span>·</span>
                   <span>{shortSourceLabel(bundle.news.source)}</span>
+                  {legacy && (
+                    <>
+                      <span>·</span>
+                      <span>Earlier 3-question format (first live cycle)</span>
+                    </>
+                  )}
                 </div>
               </div>
 
@@ -169,6 +182,7 @@ export function MarketsHomeView({
               {marketKeys.map((key) => {
                 const cfg = bundle.markets[key]!;
                 const copy = MARKET_QUESTION_COPY[key];
+                const labels = sideLabels(key);
                 const snap = snapshots[cfg.market];
                 const yesPrice = snap ? snap.state.price : 0.5;
                 const noPrice = 1 - yesPrice;
@@ -178,7 +192,11 @@ export function MarketsHomeView({
                 const expired = snap ? snap.state.expired : cfg.endTs * 1000 <= nowMs;
 
                 return (
-                  <article key={cfg.market} className="market-card">
+                  <article
+                    key={cfg.market}
+                    className="market-card"
+                    style={key === "W" ? { gridColumn: "1 / -1" } : undefined}
+                  >
                     <div>
                       <div className="market-top" style={{ marginBottom: 8 }}>
                         <span className="market-key-pill" title={copy.rule}>
@@ -208,8 +226,8 @@ export function MarketsHomeView({
                         </div>
 
                         <div className="price-values">
-                          <span className="price-yes">YES {formatUsdPrice(yesPrice)}</span>
-                          <span className="price-no">NO {formatUsdPrice(noPrice)}</span>
+                          <span className="price-yes">{labels.yes} {formatUsdPrice(yesPrice)}</span>
+                          <span className="price-no">{labels.no} {formatUsdPrice(noPrice)}</span>
                         </div>
 
                         <div className="price-bar" aria-label={`YES price ${yesPct}%`}>
@@ -226,7 +244,7 @@ export function MarketsHomeView({
                           className="btn-secondary market-cta"
                           onClick={() => onGoToProofs(eventId)}
                         >
-                          <span>Resolved: {winner.toUpperCase()} · Claim</span>
+                          <span>Resolved: {winner === "yes" ? labels.yes : labels.no} · Claim</span>
                           <ArrowRight size={14} />
                         </button>
                       ) : expired ? (

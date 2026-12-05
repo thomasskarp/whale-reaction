@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "cohort": {
+    "size": 200,
+    "pnlLookbackDays": 90,
+    "rankBy": "balanceUsd",
+    "minBalanceUsd": 1000000,
+    "excludedLabelCategories": [
+      "exchange",
+      "protocol",
+      "pool",
+      "bridge",
+      "program"
+    ],
+    "refresh": "weekly; the list is frozen when a market opens"
+  },
+  "botFilter": {
+    "lookbackDays": 30,
+    "labelCategories": [
+      "market_maker",
+      "arbitrage",
+      "bot",
+      "mev"
+    ],
+    "maxTxPerDay": 200,
+    "roundTrip": {
+      "withinSeconds": 600,
+      "maxShare": 0.5
+    },
+    "circularSwap": {
+      "maxShare": 0.1
+    },
+    "priorityTips": {
+      "maxShare": 0.9
+    },
+    "neverSleeps": {
+      "minIdleHours": 6,
+      "maxAwakeDaysShare": 0.8
+    },
+    "medianHoldHours": 24
+  },
+  "counting": {
+    "assets": [
+      "SOL",
+      "USDC"
+    ],
+    "minTradeUsd": 1,
+    "windowHours": 24
+  },
+  "markets": {
+    "B": {
+      "exchangeInflowThresholdUsd": 10000000
+    },
+    "C": {
+      "priceAverageMinutes": 60
+    },
+    "W": {
+      "note": "From 2026-12-04 the product is one market per news: YES = A 'whales buy SOL', NO = B 'whales sell SOL'. Buy = a whale's net long change over the 24h after the news is >= +minNetChangeUsd (open/raise a long or close a short); sell = <= -minNetChangeUsd. More buying whales than selling whales -> YES; more selling -> NO. Tie in whales -> the summed net long change in USD of all cohort whales (flat ones included) decides: > 0 YES, otherwise NO. No whale moved -> NO (B)."
+    }
+  },
+  "perps": {
+    "note": "Version 2 (2026-12-02): the cohort is the largest Jupiter Perps traders. Holders by balance barely trade (3 of 167 traded SOL/USDC in 30 days). Markets: SOL only (decided by Gaston 2026-12-02).",
+    "program": "PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu",
+    "minOpenUsd": 100000,
+    "size": 200,
+    "markets": [
+      "SOL"
+    ],
+    "windowHours": 24,
+    "minNetChangeUsd": 10000,
+    "botFilter": {
+      "maxPositionTxPerDay": 50,
+      "neverSleeps": {
+        "minIdleHours": 6,
+        "maxAwakeDaysShare": 0.8
+      }
+    },
+    "marketB": "YES when cohort liquidations in the 24h after the news exceed those in the 24h before"
+  }
+}

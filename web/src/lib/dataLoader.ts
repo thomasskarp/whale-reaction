@@ -48,7 +48,7 @@ export function getAllMarketEntries(): FlatMarketEntry[] {
     ([, a], [, b]) => new Date(a.news.at).getTime() - new Date(b.news.at).getTime(),
   );
   for (const [eventId, bundle] of bundles) {
-    for (const key of ["A", "B", "C"] as const) {
+    for (const key of visibleKeys(bundle)) {
       const config = bundle.markets[key];
       if (config) {
         result.push({ eventId, bundle, marketKey: key, config });
@@ -58,10 +58,36 @@ export function getAllMarketEntries(): FlatMarketEntry[] {
   return result;
 }
 
+/**
+ * Since Dec 4 the product is ONE market per news (key "W"): whales buy SOL (YES) vs
+ * whales sell SOL (NO). Events opened before that only have the old A/B/C markets.
+ */
+export function visibleKeys(bundle: EventMarketBundle): MarketKey[] {
+  if (bundle.markets.W) return ["W"];
+  return (["A", "B", "C"] as const).filter((k) => Boolean(bundle.markets[k]));
+}
+
+export function isLegacyBundle(bundle: EventMarketBundle): boolean {
+  return !bundle.markets.W;
+}
+
+/** Labels for the two sides of a market (YES/NO on-chain). */
+export function sideLabels(key: MarketKey): { yes: string; no: string; yesShort: string; noShort: string } {
+  if (key === "W") {
+    return { yes: "A · Whales buy SOL", no: "B · Whales sell SOL", yesShort: "BUY", noShort: "SELL" };
+  }
+  return { yes: "YES", no: "NO", yesShort: "YES", noShort: "NO" };
+}
+
 export const MARKET_QUESTION_COPY: Record<
   MarketKey,
   { badge: string; title: string; rule: string }
 > = {
+  W: {
+    badge: "Whale move",
+    title: "Do the whales buy or sell SOL?",
+    rule: "A wins if more of the 153 whales add SOL long exposure (open/increase a long or close a short) than reduce it in the 24h after the news; B wins otherwise. Tie: the net USD change decides. No whale moves: B. Read straight from Jupiter Perps on-chain events — no oracle.",
+  },
   A: {
     badge: "A · Positioning",
     title: "More whales go long SOL?",

@@ -1,4 +1,4 @@
-export type MarketKey = "A" | "B" | "C";
+export type MarketKey = "A" | "B" | "C" | "W";
 
 export interface MacroEvent {
   id: string;

@@ -12,7 +12,7 @@
  },
  "cohortHash": "bbe906d279ca8369c0f9b73f03ebe0bae8516b572e74ac3b5fd9e4a127496801",
  "cohortSize": 153,
- "rulesHash": "7f83b11ce9da56b1949b85e419f63b9a65ad0910b04d13223940257fe1d514f9",
+ "rulesHash": "1093df8d5903272b781f2466fb3c39eb313530da10753192d70fbda995cc444a",
  "markets": [
   "SOL"
  ],
@@ -32,7 +32,8 @@
  "outcomes": {
   "A_more_whales_long": "NO",
   "B_more_liquidations_than_day_before": "NO",
-  "C_price_up": "NO"
+  "C_price_up": "NO",
+  "W_whales_buy": "NO"
  },
  "moves": [
   {
@@ -91,7 +92,7 @@
   },
   {
    "wallet": "8LXPFBQCkN7wNtZajCg8b8gSabDTFZZUJhJRAiQoojd5",
-   "netLongChangeUsd": -3062.637460000007,
+   "netLongChangeUsd": -3062.6374599999945,
    "events": 14,
    "direction": "flat"
   },
@@ -1820,7 +1821,7 @@
    "explorer": "https://solscan.io/tx/4hmXAe7jgXbDyFCXaPgMp734rLC8h9RDZHgeZumW8uW4ziCoHny5ESCKcoH4orLwffFiGWZG6n2neERPQJJQNczS"
   }
  ],
- "generatedAt": "2026-12-02T11:32:13.485Z",
+ "generatedAt": "2026-12-05T12:15:28.967Z",
  "baseline": {
   "whalesUp": 4,
   "whalesDown": 3,

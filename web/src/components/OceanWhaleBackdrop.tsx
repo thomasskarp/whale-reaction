@@ -156,11 +156,21 @@ function computeJawOpen(t: number): number {
   return 0.02 + openSlowly * closeSlowly * 1.08;
 }
 
+// Official Solana logomark (viewBox 0 0 397.7 311.7) and its brand gradient.
+const SOLANA_MARK_PATH =
+  "M64.6,237.9c2.4-2.4,5.7-3.8,9.2-3.8h317.4c5.8,0,8.7,7,4.6,11.1l-62.7,62.7c-2.4,2.4-5.7,3.8-9.2,3.8H6.5c-5.8,0-8.7-7-4.6-11.1L64.6,237.9z" +
+  "M64.6,3.8C67.1,1.4,70.4,0,73.8,0h317.4c5.8,0,8.7,7,4.6,11.1l-62.7,62.7c-2.4,2.4-5.7,3.8-9.2,3.8H6.5c-5.8,0-8.7-7-4.6-11.1L64.6,3.8z" +
+  "M333.1,120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8,0-8.7,7-4.6,11.1l62.7,62.7c2.4,2.4,5.7,3.8,9.2,3.8h317.4c5.8,0,8.7-7,4.6-11.1L333.1,120.1z";
+const SOLANA_MARK_W = 397.7;
+const SOLANA_MARK_H = 311.7;
+
 /**
- * Render a crisp high-DPI metallic Solana coin sprite with beveled rim and 3-bar Solana emblem.
+ * High-DPI Solana coin sprite: glassy dark face, thin gradient rim, the real
+ * Solana logomark with its brand gradient, and a soft specular highlight.
+ * Drawn once at 2x and downscaled when rendered, so it stays crisp.
  */
 function createSolanaCoinSprite(): HTMLCanvasElement {
-  const size = 96;
+  const size = 192;
   const c = document.createElement("canvas");
   c.width = size;
   c.height = size;
@@ -169,80 +179,75 @@ function createSolanaCoinSprite(): HTMLCanvasElement {
 
   const cx = size / 2;
   const cy = size / 2;
-  const r = size * 0.44;
+  const r = size * 0.42;
 
-  // Soft outer underwater glow
-  const glow = ctx.createRadialGradient(cx, cy, r * 0.65, cx, cy, size * 0.5);
-  glow.addColorStop(0, "rgba(20, 241, 149, 0.22)");
-  glow.addColorStop(0.6, "rgba(56, 189, 248, 0.1)");
+  // Soft underwater glow
+  const glow = ctx.createRadialGradient(cx, cy, r * 0.8, cx, cy, size * 0.5);
+  glow.addColorStop(0, "rgba(20, 241, 149, 0.18)");
+  glow.addColorStop(0.55, "rgba(153, 69, 255, 0.08)");
   glow.addColorStop(1, "rgba(0, 0, 0, 0)");
   ctx.fillStyle = glow;
   ctx.beginPath();
   ctx.arc(cx, cy, size * 0.5, 0, Math.PI * 2);
   ctx.fill();
 
-  // Metallic Solana bevel rim
-  const rimGrad = ctx.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
-  rimGrad.addColorStop(0, "#14F195");
-  rimGrad.addColorStop(0.5, "#38BDF8");
-  rimGrad.addColorStop(1, "#9945FF");
+  // Thin brand-gradient rim
+  const rimGrad = ctx.createLinearGradient(cx - r, cy + r, cx + r, cy - r);
+  rimGrad.addColorStop(0, "#9945FF");
+  rimGrad.addColorStop(0.5, "#19FB9B");
+  rimGrad.addColorStop(1, "#00D1FF");
   ctx.fillStyle = rimGrad;
   ctx.beginPath();
   ctx.arc(cx, cy, r, 0, Math.PI * 2);
   ctx.fill();
 
-  // Recessed dark metallic coin face
-  const faceGrad = ctx.createRadialGradient(cx - r * 0.25, cy - r * 0.25, 2, cx, cy, r * 0.86);
-  faceGrad.addColorStop(0, "#17253d");
-  faceGrad.addColorStop(1, "#070c17");
+  // Deep glassy face
+  const faceGrad = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.05, cx, cy, r * 0.95);
+  faceGrad.addColorStop(0, "#1c2a44");
+  faceGrad.addColorStop(0.6, "#0b1222");
+  faceGrad.addColorStop(1, "#04070f");
   ctx.fillStyle = faceGrad;
   ctx.beginPath();
-  ctx.arc(cx, cy, r * 0.84, 0, Math.PI * 2);
+  ctx.arc(cx, cy, r * 0.9, 0, Math.PI * 2);
   ctx.fill();
 
-  // Subtle inner ring highlight
-  ctx.strokeStyle = "rgba(255, 255, 255, 0.18)";
-  ctx.lineWidth = 1.4;
+  // Inner hairline ring
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.12)";
+  ctx.lineWidth = 1.5;
   ctx.beginPath();
-  ctx.arc(cx, cy, r * 0.77, 0, Math.PI * 2);
+  ctx.arc(cx, cy, r * 0.82, 0, Math.PI * 2);
   ctx.stroke();
 
-  // Crisp 3-bar Solana logo centered inside coin face
-  const logoGrad = ctx.createLinearGradient(cx - r * 0.45, cy + r * 0.35, cx + r * 0.45, cy - r * 0.35);
-  logoGrad.addColorStop(0, "#9945FF");
-  logoGrad.addColorStop(0.5, "#00D1FF");
-  logoGrad.addColorStop(1, "#14F195");
-  ctx.fillStyle = logoGrad;
+  // Official logomark, centered, with a faint glow behind it
+  const markW = r * 1.0;
+  const scale = markW / SOLANA_MARK_W;
+  const markH = SOLANA_MARK_H * scale;
+  ctx.save();
+  ctx.translate(cx - markW / 2, cy - markH / 2);
+  ctx.scale(scale, scale);
+  const markGrad = ctx.createLinearGradient(360.9, -37.5, 141.2, 383.3);
+  markGrad.addColorStop(0, "#00FFA3");
+  markGrad.addColorStop(1, "#DC1FFF");
+  ctx.shadowColor = "rgba(20, 241, 149, 0.45)";
+  ctx.shadowBlur = 18 / scale;
+  ctx.fillStyle = markGrad;
+  ctx.fill(new Path2D(SOLANA_MARK_PATH));
+  ctx.restore();
 
-  const barW = r * 0.88;
-  const barH = r * 0.175;
-  const skew = r * 0.15;
-  const gap = r * 0.27;
-
-  const drawBar = (yCenter: number, slantDir: number) => {
-    const xL = cx - barW * 0.5;
-    const xR = cx + barW * 0.5;
-    const yT = yCenter - barH * 0.5;
-    const yB = yCenter + barH * 0.5;
-    ctx.beginPath();
-    if (slantDir > 0) {
-      ctx.moveTo(xL + skew, yT);
-      ctx.lineTo(xR, yT);
-      ctx.lineTo(xR - skew, yB);
-      ctx.lineTo(xL, yB);
-    } else {
-      ctx.moveTo(xL, yT);
-      ctx.lineTo(xR - skew, yT);
-      ctx.lineTo(xR, yB);
-      ctx.lineTo(xL + skew, yB);
-    }
-    ctx.closePath();
-    ctx.fill();
-  };
-
-  drawBar(cy - gap, 1);
-  drawBar(cy, -1);
-  drawBar(cy + gap, 1);
+  // Specular highlight (top-left), clipped to the face
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, r * 0.9, 0, Math.PI * 2);
+  ctx.clip();
+  const spec = ctx.createLinearGradient(cx - r, cy - r, cx + r * 0.2, cy + r * 0.2);
+  spec.addColorStop(0, "rgba(255, 255, 255, 0.22)");
+  spec.addColorStop(0.45, "rgba(255, 255, 255, 0.04)");
+  spec.addColorStop(1, "rgba(255, 255, 255, 0)");
+  ctx.fillStyle = spec;
+  ctx.beginPath();
+  ctx.ellipse(cx - r * 0.25, cy - r * 0.35, r * 0.85, r * 0.5, -Math.PI / 5, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
 
   return c;
 }
@@ -357,7 +362,7 @@ export function OceanWhaleBackdrop({ enabled = true }: OceanWhaleBackdropProps) 
           homeRadiusX: rx,
           homeRadiusY: ry,
           orbitSpeed: (0.05 + Math.random() * 0.09) * (i % 6 === 0 ? -1 : 1),
-          size: (15 + Math.random() * 11) * (0.62 + z * 0.52),
+          size: (18 + Math.random() * 12) * (0.62 + z * 0.52),
           alpha: 0.45 + z * 0.5,
           hue: "",
           phase: Math.random() * Math.PI * 2,

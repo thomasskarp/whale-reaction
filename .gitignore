@@ -4,3 +4,9 @@ dist/
 .vercel/
 .DS_Store
 *.local
+.env
+.env.*
+*.log
+out/
+.claude-flow/
+.claude/

@@ -33,8 +33,15 @@
    "id": "cpi-2026-12-10",
    "title": "US CPI (November)",
    "at": "2026-12-10T13:30:00Z",
-   "source": "bls.gov release calendar",
-   "verified": false
+   "source": "bls.gov/schedule/2026/12_sched_list.htm (checked 2026-12-03; 8:30 AM ET)",
+   "verified": true
+  },
+  {
+   "id": "imp-2026-12-17",
+   "title": "US import/export prices (November); weekly jobless claims usually come out in the same 8:30 ET slot",
+   "at": "2026-12-17T13:30:00Z",
+   "source": "bls.gov/schedule/2026/12_sched_list.htm (checked 2026-12-03; 8:30 AM ET). Jobless claims time not officially scheduled by DOL",
+   "verified": true
   }
  ]
 }
