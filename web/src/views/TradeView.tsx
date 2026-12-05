@@ -65,8 +65,9 @@ export function TradeView({
   onGoToProofs,
 }: TradeViewProps) {
   const allEntries = useMemo(() => getAllMarketEntries(), []);
-  const activeEntry =
-    allEntries.find((e) => e.config.market === selectedMarketAddr) ?? allEntries[0];
+  // Default to the soonest market that is still open, not the oldest one.
+  const firstOpen = allEntries.find((e) => e.config.endTs * 1000 > Date.now()) ?? allEntries[0];
+  const activeEntry = allEntries.find((e) => e.config.market === selectedMarketAddr) ?? firstOpen;
 
   const [side, setSide] = useState<Side>(preferredSide ?? "yes");
   useEffect(() => {
@@ -247,9 +248,12 @@ export function TradeView({
     }
   };
 
-  const bundles = Object.entries(marketsData).sort(
-    ([, a], [, b]) => new Date(a.news.at).getTime() - new Date(b.news.at).getTime(),
-  );
+  // Open markets first (soonest on top), then settled ones.
+  const openAt = (b: (typeof marketsData)[string]) => new Date(b.news.at).getTime() - 60_000 > Date.now();
+  const bundles = Object.entries(marketsData).sort(([, a], [, b]) => {
+    if (openAt(a) !== openAt(b)) return openAt(a) ? -1 : 1;
+    return new Date(a.news.at).getTime() - new Date(b.news.at).getTime();
+  });
 
   const canBuy =
     Boolean(client) &&
@@ -264,34 +268,58 @@ export function TradeView({
   return (
     <div className="trade-view">
       {/* Compact Market Switcher Bar */}
-      <div className="market-switcher-bar">
-        {bundles.map(([evId, b]) => (
-          <div key={evId} className="switcher-group">
-            <span className="switcher-label">
-              {switcherLabel(evId)}
-            </span>
-            <div className="switcher-pills">
-              {visibleKeys(b).map((k) => {
-                const m = b.markets[k];
-                if (!m) return null;
-                const active = m.market === config.market;
-                return (
-                  <button
-                    key={m.market}
-                    type="button"
-                    className={`switcher-pill ${active ? "active" : ""}`}
-                    onClick={() => {
-                      setTxError(null);
-                      onSelectMarket(m.market);
-                    }}
-                  >
-                    {k === "W" ? "Buy / Sell" : k}
-                  </button>
-                );
-              })}
+      <div className="market-switcher-bar" role="tablist" aria-label="Markets">
+        {bundles.map(([evId, b]) => {
+          const keys = visibleKeys(b);
+          const isGroupActive = keys.some((k) => b.markets[k]?.market === config.market);
+          const open = openAt(b);
+          return (
+            <div key={evId} className={`switcher-group ${isGroupActive ? "active" : ""} ${open ? "" : "settled"}`}>
+              {keys.length === 1 ? (
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={isGroupActive}
+                  className="switcher-main"
+                  onClick={() => {
+                    setTxError(null);
+                    onSelectMarket(b.markets[keys[0]]!.market);
+                  }}
+                >
+                  <span className={`switcher-dot ${open ? "open" : ""}`} />
+                  {switcherLabel(evId)}
+                </button>
+              ) : (
+                <>
+                  <span className="switcher-label">
+                    <span className="switcher-dot" />
+                    {switcherLabel(evId)}
+                  </span>
+                  <div className="switcher-pills">
+                    {keys.map((k) => {
+                      const m = b.markets[k]!;
+                      return (
+                        <button
+                          key={m.market}
+                          type="button"
+                          role="tab"
+                          aria-selected={m.market === config.market}
+                          className={`switcher-pill ${m.market === config.market ? "active" : ""}`}
+                          onClick={() => {
+                            setTxError(null);
+                            onSelectMarket(m.market);
+                          }}
+                        >
+                          {k}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </>
+              )}
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
 
       {/* 2-Column Console */}

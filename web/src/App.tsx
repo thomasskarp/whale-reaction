@@ -14,7 +14,7 @@ export default function App() {
   const [oceanEnabled, setOceanEnabled] = useState(true);
   const allEntries = useMemo(() => getAllMarketEntries(), []);
   const [selectedMarketAddr, setSelectedMarketAddr] = useState<string>(
-    allEntries[0]?.config.market ?? "",
+    (allEntries.find((e) => e.config.endTs * 1000 > Date.now()) ?? allEntries[0])?.config.market ?? "",
   );
   const [selectedProofEventId, setSelectedProofEventId] = useState<string | undefined>(
     proofsList[0]?.event.id,
@@ -69,6 +69,7 @@ export default function App() {
               lastUpdatedAt={live.lastUpdatedAt}
               rpcError={live.rpcError}
               onRefreshLive={() => void live.refresh()}
+              connection={burner.connection}
               onSelectMarketToTrade={handleSelectMarketToTrade}
               onGoToProofs={handleGoToProofs}
               onGoToVerify={() => setActiveTab("verify")}

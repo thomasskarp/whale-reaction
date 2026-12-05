@@ -20,9 +20,12 @@ import {
   solscanAccountUrl,
 } from "../lib/format";
 import type { LiveMarketSnapshot } from "../hooks/useMarketsLive";
+import type { Connection } from "@solana/web3.js";
+import { RecentTrades } from "../components/RecentTrades";
 import type { MarketConfig } from "../types/data";
 
 interface MarketsHomeViewProps {
+  connection: Connection;
   snapshots: Record<string, LiveMarketSnapshot>;
   loadingLive: boolean;
   lastUpdatedAt: number | null;
@@ -40,6 +43,7 @@ function shortSourceLabel(source: string): string {
 }
 
 export function MarketsHomeView({
+  connection,
   snapshots,
   loadingLive,
   lastUpdatedAt,
@@ -115,6 +119,24 @@ export function MarketsHomeView({
           </button>
         </div>
       </section>
+
+      <ul className="virtues" aria-label="Why Whale Reaction">
+        <li>
+          <span className="virtue-k">01</span>
+          <strong>No oracle, no referee</strong>
+          <span>The answer is already on Solana: every whale move is a public Jupiter Perps event.</span>
+        </li>
+        <li>
+          <span className="virtue-k">02</span>
+          <strong>Verify it in one click</strong>
+          <span>Every counted move links to Solscan. Anyone can rerun the count and get the same result.</span>
+        </li>
+        <li>
+          <span className="virtue-k">03</span>
+          <strong>Bet in one tap</strong>
+          <span>No wallet to install. You get test SOL and 50 mUSDC the moment you open the page.</span>
+        </li>
+      </ul>
 
       {/* Empty-state Fallback */}
       {openCount === 0 && (
@@ -281,6 +303,8 @@ export function MarketsHomeView({
           </section>
         );
       })}
+
+      <RecentTrades connection={connection} />
 
       {/* Minimalist Upcoming Queue */}
       {queuedEvents.map((ev) => (
