@@ -10,12 +10,10 @@ import {
   eventsData,
   isLegacyBundle,
   marketsData,
-  sideLabels,
   visibleKeys,
 } from "../lib/dataLoader";
 import {
   formatCountdown,
-  formatUsdPrice,
   formatUtcDateTime,
   shortAddr,
   solscanAccountUrl,
@@ -29,7 +27,7 @@ interface MarketsHomeViewProps {
   lastUpdatedAt: number | null;
   rpcError: string | null;
   onRefreshLive: () => void;
-  onSelectMarketToTrade: (marketAddress: string) => void;
+  onSelectMarketToTrade: (marketAddress: string, side?: "yes" | "no") => void;
   onGoToProofs: (eventId?: string) => void;
   onGoToVerify: () => void;
 }
@@ -57,9 +55,14 @@ export function MarketsHomeView({
     return () => window.clearInterval(id);
   }, []);
 
-  const bundles = Object.entries(marketsData).sort(
-    ([, a], [, b]) => new Date(a.news.at).getTime() - new Date(b.news.at).getTime(),
-  );
+  // Open markets first (soonest on top), then closed ones (most recent first).
+  const isOpen = (b: (typeof marketsData)[string]) => new Date(b.news.at).getTime() - 60_000 > nowMs;
+  const bundles = Object.entries(marketsData).sort(([, a], [, b]) => {
+    const oa = isOpen(a), ob = isOpen(b);
+    if (oa !== ob) return oa ? -1 : 1;
+    const d = new Date(a.news.at).getTime() - new Date(b.news.at).getTime();
+    return oa ? d : -d;
+  });
 
   const allMarkets: MarketConfig[] = bundles.flatMap(([, bundle]) =>
     visibleKeys(bundle)
@@ -133,6 +136,7 @@ export function MarketsHomeView({
       {bundles.map(([eventId, bundle]) => {
         const marketKeys = visibleKeys(bundle);
         const legacy = isLegacyBundle(bundle);
+        const key0 = marketKeys[0];
         const firstMarket = marketKeys.length > 0 ? bundle.markets[marketKeys[0]]! : null;
         const closeTs =
           firstMarket?.endTs ?? Math.floor(new Date(bundle.news.at).getTime() / 1000 - 60);
@@ -178,99 +182,104 @@ export function MarketsHomeView({
               </div>
             </div>
 
-            <div className="markets-grid">
-              {marketKeys.map((key) => {
-                const cfg = bundle.markets[key]!;
-                const copy = MARKET_QUESTION_COPY[key];
-                const labels = sideLabels(key);
+            {key0 === "W" ? (
+              (() => {
+                const cfg = bundle.markets.W!;
                 const snap = snapshots[cfg.market];
                 const yesPrice = snap ? snap.state.price : 0.5;
-                const noPrice = 1 - yesPrice;
-                const yesPct = Math.round(yesPrice * 100);
                 const resolved = snap?.state.resolved ?? false;
                 const winner = snap?.state.winner ?? null;
                 const expired = snap ? snap.state.expired : cfg.endTs * 1000 <= nowMs;
-
+                const sides = [
+                  { side: "yes" as const, letter: "A", label: "Whales buy SOL", price: yesPrice },
+                  { side: "no" as const, letter: "B", label: "Whales sell SOL", price: 1 - yesPrice },
+                ];
                 return (
-                  <article
-                    key={cfg.market}
-                    className="market-card"
-                    style={key === "W" ? { gridColumn: "1 / -1" } : undefined}
-                  >
-                    <div>
-                      <div className="market-top" style={{ marginBottom: 8 }}>
-                        <span className="market-key-pill" title={copy.rule}>
-                          {copy.badge}
-                          <Info size={11} style={{ marginLeft: 5, opacity: 0.75 }} />
-                        </span>
-                        <a
-                          className="solscan-link"
-                          href={solscanAccountUrl(cfg.market, "devnet")}
-                          target="_blank"
-                          rel="noreferrer"
-                          title="View on Solscan Devnet"
-                        >
-                          <span>{shortAddr(cfg.market)}</span>
-                          <ExternalLink size={11} />
-                        </a>
-                      </div>
-
-                      <h3 className="market-question-min">{copy.title}</h3>
+                  <div className="tide">
+                    <div className="tide-head">
+                      <h3 className="tide-question">Will the whales buy or sell SOL?</h3>
+                      <span className="tide-rule" title={MARKET_QUESTION_COPY.W.rule}>
+                        <Info size={12} /> How it settles
+                      </span>
                     </div>
-
-                    <div>
-                      <div className="price-box" style={{ marginBottom: 10 }}>
-                        <div className="price-header">
-                          <span>Current market price</span>
-                          <span className="mono">{cfg.liquidityMusdc} mUSDC</span>
-                        </div>
-
-                        <div className="price-values">
-                          <span className="price-yes">{labels.yes} {formatUsdPrice(yesPrice)}</span>
-                          <span className="price-no">{labels.no} {formatUsdPrice(noPrice)}</span>
-                        </div>
-
-                        <div className="price-bar" aria-label={`YES price ${yesPct}%`}>
-                          <div
-                            className="price-bar-yes"
-                            style={{ width: `${Math.max(4, Math.min(96, yesPct))}%` }}
-                          />
-                        </div>
-                      </div>
-
-                      {resolved && winner ? (
-                        <button
-                          type="button"
-                          className="btn-secondary market-cta"
-                          onClick={() => onGoToProofs(eventId)}
-                        >
-                          <span>Resolved: {winner === "yes" ? labels.yes : labels.no} · Claim</span>
-                          <ArrowRight size={14} />
-                        </button>
-                      ) : expired ? (
-                        <button
-                          type="button"
-                          className="btn-secondary market-cta"
-                          onClick={() => onSelectMarketToTrade(cfg.market)}
-                        >
-                          <span>Closed</span>
-                          <ArrowRight size={14} />
-                        </button>
-                      ) : (
-                        <button
-                          type="button"
-                          className="btn-primary market-cta"
-                          onClick={() => onSelectMarketToTrade(cfg.market)}
-                        >
-                          <span>Trade</span>
-                          <ArrowRight size={14} />
-                        </button>
-                      )}
+                    <div className="tide-sides">
+                      {sides.map((o) => {
+                        const won = resolved && winner === o.side;
+                        return (
+                          <button
+                            key={o.side}
+                            type="button"
+                            className={`tide-side ${o.side} ${won ? "won" : ""}`}
+                            disabled={expired && !resolved}
+                            onClick={() =>
+                              resolved ? onGoToProofs(eventId) : onSelectMarketToTrade(cfg.market, o.side)
+                            }
+                          >
+                            <span className="tide-letter">{o.letter}</span>
+                            <span className="tide-label">{o.label}</span>
+                            <span className="tide-price mono">
+                              {won ? "Won" : `${Math.round(o.price * 100)}¢`}
+                            </span>
+                          </button>
+                        );
+                      })}
                     </div>
-                  </article>
+                    <div className="tide-bar" aria-label={`Whales buy ${Math.round(yesPrice * 100)}%`}>
+                      <span style={{ width: `${Math.max(3, Math.min(97, yesPrice * 100))}%` }} />
+                    </div>
+                    <div className="tide-foot">
+                      <span className="mono">{cfg.liquidityMusdc} mUSDC pool</span>
+                      <span>·</span>
+                      <span>{expired ? (resolved ? "Settled on-chain" : "Betting closed · settling") : "Closes 1 min before the release"}</span>
+                      <a
+                        className="solscan-link tide-link"
+                        href={solscanAccountUrl(cfg.market, "devnet")}
+                        target="_blank"
+                        rel="noreferrer"
+                        title="Market account on Solscan (devnet)"
+                      >
+                        <span>{shortAddr(cfg.market)}</span>
+                        <ExternalLink size={11} />
+                      </a>
+                    </div>
+                  </div>
                 );
-              })}
-            </div>
+              })()
+            ) : (
+              <div className="legacy-list">
+                {marketKeys.map((key) => {
+                  const cfg = bundle.markets[key]!;
+                  const copy = MARKET_QUESTION_COPY[key];
+                  const snap = snapshots[cfg.market];
+                  const yesPrice = snap ? snap.state.price : 0.5;
+                  const resolved = snap?.state.resolved ?? false;
+                  const winner = snap?.state.winner ?? null;
+                  return (
+                    <div key={cfg.market} className="legacy-row" title={copy.rule}>
+                      <span className="legacy-key mono">{key}</span>
+                      <span className="legacy-q">{copy.title}</span>
+                      <span className="legacy-price mono">
+                        {resolved && winner ? `Result: ${winner.toUpperCase()}` : `YES ${Math.round(yesPrice * 100)}¢`}
+                      </span>
+                      <a
+                        className="solscan-link"
+                        href={solscanAccountUrl(cfg.market, "devnet")}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="Market account on Solscan"
+                      >
+                        <ExternalLink size={11} />
+                      </a>
+                    </div>
+                  );
+                })}
+                {legacy && (
+                  <button type="button" className="legacy-proofs" onClick={() => onGoToProofs(eventId)}>
+                    See the proofs <ArrowRight size={12} />
+                  </button>
+                )}
+              </div>
+            )}
           </section>
         );
       })}

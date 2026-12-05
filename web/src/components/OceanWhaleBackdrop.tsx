@@ -342,7 +342,9 @@ export function OceanWhaleBackdrop({ enabled = true }: OceanWhaleBackdropProps) 
       const spreadX = Math.max(width * 0.29, 270);
       const spreadY = Math.max(height * 0.22, 160);
 
-      for (let i = 0; i < COIN_COUNT; i++) {
+      // Fewer coins on small screens so they never bury the text.
+      const coinCount = width < 640 ? Math.round(COIN_COUNT * 0.22) : width < 1024 ? Math.round(COIN_COUNT * 0.55) : COIN_COUNT;
+      for (let i = 0; i < coinCount; i++) {
         const rNorm = Math.pow(Math.random(), 0.7);
         const angle = Math.random() * Math.PI * 2;
         const rx = rNorm * spreadX * (0.65 + Math.random() * 0.6);

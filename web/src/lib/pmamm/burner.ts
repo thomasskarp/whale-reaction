@@ -126,13 +126,14 @@ export async function fundBurner(connection: Connection, owner: PublicKey): Prom
   }
 }
 
-/** Ask our gas Worker for a little devnet SOL. Never throws. */
+/** Ask our gas Worker for devnet SOL (fees) and, if needed, 50 mUSDC. Never throws. */
 export async function requestGas(owner: PublicKey): Promise<boolean> {
   try {
+    const usdcAta = getAssociatedTokenAddressSync(DEVNET.usdcMint, owner);
     const res = await fetch(DEVNET.gasUrl, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ wallet: owner.toBase58() }),
+      body: JSON.stringify({ wallet: owner.toBase58(), usdcAta: usdcAta.toBase58() }),
     });
     return res.ok;
   } catch {
@@ -147,11 +148,12 @@ export const LOW = { sol: 0.003, usdc: 10 };
 export async function ensureFunded(connection: Connection, owner: PublicKey) {
   const before = await getBalances(connection, owner);
   if (before.sol >= LOW.sol && before.usdc >= LOW.usdc) return { balances: before, fund: null };
-  const [fund, gas] = await Promise.all([
-    before.usdc < LOW.usdc ? fundBurner(connection, owner) : Promise.resolve(null),
-    before.sol < LOW.sol ? requestGas(owner) : Promise.resolve(false),
-  ]);
-  const after = fund?.funded || gas ? await getBalances(connection, owner) : before;
+  // 1) The pm-AMM faucet (mUSDC). 2) Our gas Worker: SOL for fees, plus mUSDC if the faucet
+  //    is capped. The Worker only sends what is still missing.
+  const fund = before.usdc < LOW.usdc ? await fundBurner(connection, owner) : null;
+  const mid = fund?.funded ? await getBalances(connection, owner) : before;
+  const gas = mid.sol < LOW.sol || mid.usdc < LOW.usdc ? await requestGas(owner) : false;
+  const after = gas ? await getBalances(connection, owner) : mid;
   return { balances: after, fund };
 }
 

@@ -28,6 +28,8 @@ import { formatSolanaTxError, type TradeReceipt } from "../lib/pmamm/txHelpers";
 
 interface TradeViewProps {
   selectedMarketAddr: string;
+  /** Side picked on the markets page (A buy = yes, B sell = no). */
+  preferredSide?: "yes" | "no" | null;
   onSelectMarket: (addr: string) => void;
   snapshots: Record<string, LiveMarketSnapshot>;
   positions: Record<string, UserPositionBalance>;
@@ -51,6 +53,7 @@ function switcherLabel(eventId: string): string {
 
 export function TradeView({
   selectedMarketAddr,
+  preferredSide,
   onSelectMarket,
   snapshots,
   positions,
@@ -65,7 +68,10 @@ export function TradeView({
   const activeEntry =
     allEntries.find((e) => e.config.market === selectedMarketAddr) ?? allEntries[0];
 
-  const [side, setSide] = useState<Side>("yes");
+  const [side, setSide] = useState<Side>(preferredSide ?? "yes");
+  useEffect(() => {
+    if (preferredSide) setSide(preferredSide);
+  }, [preferredSide, selectedMarketAddr]);
   const [amountUsdc, setAmountUsdc] = useState<number>(5);
   const [customInput, setCustomInput] = useState<string>("5");
   const [submitting, setSubmitting] = useState(false);
@@ -571,7 +577,9 @@ export function TradeView({
               <span>Syncing devnet market…</span>
             ) : (
               <span>
-                Buy {side.toUpperCase()} · {amountUsdc} mUSDC →
+                {marketKey === "W"
+                  ? `Bet ${side === "yes" ? labels.yes : labels.no} · ${amountUsdc} mUSDC`
+                  : `Buy ${side.toUpperCase()} · ${amountUsdc} mUSDC`}
               </span>
             )}
           </button>

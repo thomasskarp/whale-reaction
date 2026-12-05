@@ -1724,3 +1724,382 @@ button {
   font-size: 12px;
   color: var(--text-muted);
 }
+
+/* ================================================================
+   Redesign (Dec 5): one "tide" card per news, compact controls,
+   phone-first layout. Buy = Solana green, sell = coral. Nothing else
+   gets color, so the two sides are what the eye finds first.
+   ================================================================ */
+
+:root {
+  --tide-buy: #14f195;
+  --tide-buy-ink: #8ff7c9;
+  --tide-buy-wash: rgba(20, 241, 149, 0.08);
+  --tide-buy-edge: rgba(20, 241, 149, 0.32);
+  --tide-sell: #fb7185;
+  --tide-sell-ink: #fda4af;
+  --tide-sell-wash: rgba(251, 113, 133, 0.08);
+  --tide-sell-edge: rgba(251, 113, 133, 0.32);
+  --hull: rgba(6, 11, 21, 0.62);
+  --hull-edge: rgba(148, 163, 184, 0.12);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Controls: one size family. 32px buttons, 36px choices; no giant bars. */
+.btn-primary,
+.btn-secondary {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+.btn-primary:active,
+.btn-secondary:active,
+.tide-side:active:not(:disabled),
+.legacy-proofs:active {
+  transform: scale(0.97);
+}
+
+/* Event card: lighter hull, tighter header */
+.event-bundle {
+  background: var(--hull);
+  border-color: var(--hull-edge);
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  backdrop-filter: blur(6px);
+}
+.event-header {
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom-color: rgba(148, 163, 184, 0.08);
+}
+.event-title-min {
+  font-size: 17px;
+  text-wrap: balance;
+}
+.countdown-min {
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+.countdown-value-min {
+  font-size: 13px;
+}
+
+/* The tide card: the market itself */
+.tide-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.tide-question {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+.tide-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--text-muted);
+  cursor: help;
+  white-space: nowrap;
+}
+.tide-sides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.tide-side {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--hull-edge);
+  background: rgba(4, 8, 16, 0.5);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.16s var(--ease-out), background-color 0.16s var(--ease-out), transform 0.12s var(--ease-out);
+}
+.tide-side.yes:hover:not(:disabled) {
+  border-color: var(--tide-buy-edge);
+  background: var(--tide-buy-wash);
+}
+.tide-side.no:hover:not(:disabled) {
+  border-color: var(--tide-sell-edge);
+  background: var(--tide-sell-wash);
+}
+.tide-side:focus-visible {
+  outline: 2px solid var(--accent-ocean);
+  outline-offset: 2px;
+}
+.tide-side:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.tide-side.won {
+  opacity: 1;
+}
+.tide-side.yes.won {
+  border-color: var(--tide-buy-edge);
+  background: var(--tide-buy-wash);
+}
+.tide-side.no.won {
+  border-color: var(--tide-sell-edge);
+  background: var(--tide-sell-wash);
+}
+.tide-letter {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+}
+.tide-side.yes .tide-letter {
+  color: #04140c;
+  background: var(--tide-buy);
+}
+.tide-side.no .tide-letter {
+  color: #1a0509;
+  background: var(--tide-sell);
+}
+.tide-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tide-price {
+  font-size: 14px;
+  font-weight: 700;
+}
+.tide-side.yes .tide-price {
+  color: var(--tide-buy-ink);
+}
+.tide-side.no .tide-price {
+  color: var(--tide-sell-ink);
+}
+.tide-bar {
+  margin-top: 10px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--tide-sell-edge);
+  overflow: hidden;
+}
+.tide-bar span {
+  display: block;
+  height: 100%;
+  background: var(--tide-buy);
+  border-radius: 999px;
+  transition: width 0.3s var(--ease-out);
+}
+.tide-foot {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.tide-link {
+  margin-left: auto;
+}
+
+/* Earlier 3-question markets: quiet rows, not three big cards */
+.legacy-list {
+  display: flex;
+  flex-direction: column;
+}
+.legacy-row {
+  display: grid;
+  grid-template-columns: 22px 1fr auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 2px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.07);
+  font-size: 13px;
+}
+.legacy-key {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.legacy-q {
+  color: var(--text-secondary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.legacy-price {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.legacy-proofs {
+  align-self: flex-start;
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--hull-edge);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s var(--ease-out), border-color 0.15s var(--ease-out);
+}
+.legacy-proofs:hover {
+  color: var(--text-primary);
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+/* Trade ticket: same compact family */
+.side-btn {
+  padding: 0 12px;
+  min-height: 40px;
+  border-radius: 9px;
+  font-size: 13px;
+  transition: border-color 0.15s var(--ease-out), background-color 0.15s var(--ease-out), color 0.15s var(--ease-out);
+}
+.side-btn.yes.active {
+  background: var(--tide-buy-wash);
+  border-color: var(--tide-buy-edge);
+  color: var(--tide-buy-ink);
+}
+.side-btn.no.active {
+  background: var(--tide-sell-wash);
+  border-color: var(--tide-sell-edge);
+  color: var(--tide-sell-ink);
+}
+.btn-trade-exec {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+.btn-trade-exec.yes {
+  background: var(--tide-buy);
+}
+.btn-trade-exec.no {
+  background: var(--tide-sell);
+  color: #1a0509;
+}
+
+.hero-title-min {
+  text-wrap: balance;
+}
+.hero-sub-min {
+  text-wrap: pretty;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 640px) {
+  .navbar-inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+  .brand-title {
+    font-size: 15px;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .nav-tab {
+    flex: 1 0 auto;
+    justify-content: center;
+    padding: 7px 10px;
+  }
+  .wallet-pill {
+    padding: 5px 8px;
+    gap: 8px;
+  }
+  .btn-reset-wallet span,
+  .btn-reset-wallet {
+    font-size: 0;
+    gap: 0;
+  }
+  .btn-reset-wallet svg {
+    width: 14px;
+    height: 14px;
+  }
+  .main-container {
+    padding: 16px 12px 40px;
+  }
+  .hero-title-min {
+    font-size: 24px;
+  }
+  .event-bundle {
+    padding: 14px;
+    border-radius: 14px;
+  }
+  .event-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .event-header-main {
+    flex: none;
+    width: 100%;
+  }
+  .hero-sub-min {
+    font-size: 14px;
+  }
+  .hero-minimal,
+  .hero-title-min,
+  .hero-sub-min {
+    text-shadow: 0 1px 12px rgba(2, 6, 14, 0.95);
+  }
+  .tide-head {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .tide-sides {
+    grid-template-columns: 1fr;
+  }
+  .legacy-row {
+    grid-template-columns: 18px 1fr auto;
+  }
+  .legacy-row .solscan-link {
+    display: none;
+  }
+  .side-toggle {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tide-side,
+  .tide-bar span,
+  .market-card {
+    transition: none;
+  }
+}
