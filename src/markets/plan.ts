@@ -25,7 +25,7 @@ export function eventLabel(eventId: string): string {
 export function marketSpecs(eventId: string, newsAtIso: string, closeBeforeSecs = 60): MarketSpec[] {
   const endTs = Math.floor(Date.parse(newsAtIso) / 1000) - closeBeforeSecs;
   const l = eventLabel(eventId);
-  // One market per news from 2026-12-04 (decided by Gaston): A "whales buy SOL" (YES) vs
+  // One market per news from 2026-12-04 (product decision): A "whales buy SOL" (YES) vs
   // B "whales sell SOL" (NO). Answered from on-chain whale activity alone, no price oracle.
   // Markets A/B/C opened before that day stay in data/markets.json and are still resolved.
   const specs: MarketSpec[] = [

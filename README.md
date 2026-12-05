@@ -1,4 +1,4 @@
-# Whale Reaction 🐋 (Reacción Ballena)
+# Whale Reaction 🐋
 
 **Bet on how Solana whales react to big news. The blockchain is the referee: no oracle.**
 
@@ -35,12 +35,13 @@ Built for the Solana **Perps & Prediction Markets** hackathon (December 2026), o
 4. **All on Solana.** Perps (Jupiter), prices (Pyth) and the market (pm-AMM) live on the same chain. The whole loop closes on-chain.
 5. **We measured before building.** The richest wallets barely trade (3 of 167 traded SOL in 30 days). Perps traders do (141 of 155). So we picked perps whales.
 
-## Proven on past events
+## Results so far
 
-| News | Bought | Sold | Winner |
-|---|---|---|---|
-| Fed decision, Oct 28 2026 | 3 | 7 | **B · whales sold** |
-| US jobs report, Nov 6 2026 | 9 | 3 | **A · whales bought** |
+| News | Bought | Sold | Winner | |
+|---|---|---|---|---|
+| **US jobs report, Dec 4 2026** | **30** | **6** | **A · whales bought** | settled live on devnet: SOL fell 17.7%, the whales bought the dip |
+| US jobs report, Nov 6 2026 | 9 | 3 | **A · whales bought** | backtest |
+| Fed decision, Oct 28 2026 | 3 | 7 | **B · whales sold** | backtest |
 
 Full proofs, with every move and its Solscan link: [`proofs/`](proofs/).
 
@@ -57,13 +58,6 @@ HELIUS_API_KEY=... node src/cli/perps-backtest.ts fomc-2026-10-28
 ```
 
 It reads the whales' Jupiter Perps history from mainnet, decodes the events with the program's on-chain IDL, and writes the same proof as in `proofs/`.
-
-## Honest limits
-
-- **Small sample.** Only 15 to 40 whales move per event, so 3 or 4 coordinated wallets could tip the result.
-- **Leveraged traders.** These are the largest perps traders, not the richest holders.
-- **Settlement runs a public script.** The data is on-chain and anyone can rerun the script, but we trigger it. A fully on-chain resolver is the next step.
-- **Devnet only.** Test money, no real value.
 
 ## Repo layout
 
