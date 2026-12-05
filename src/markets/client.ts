@@ -1,6 +1,6 @@
 // pm-AMM client on DEVNET, signing with the builder keypair.
 // The keypair is devnet-only test money and lives OUTSIDE the repo
-// (default ~/.config/reaccion-ballena/devnet-builder.json).
+// (default ~/.config/whale-reaction/devnet-builder.json).
 // @anchor-lang/core is CommonJS, so the SDK is loaded with require().
 
 import { createRequire } from "node:module";
@@ -20,7 +20,7 @@ export const DEVNET_MUSDC = "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ";
 export const FAUCET_URL = "https://pm-amm-devnet.vercel.app/api/faucet";
 
 export function keypairPath(): string {
-  return process.env.RB_DEVNET_KEYPAIR ?? join(homedir(), ".config", "reaccion-ballena", "devnet-builder.json");
+  return process.env.RB_DEVNET_KEYPAIR ?? join(homedir(), ".config", "whale-reaction", "devnet-builder.json");
 }
 
 /** Loads the devnet builder keypair, creating it the first time. */
