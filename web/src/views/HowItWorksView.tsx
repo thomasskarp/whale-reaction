@@ -61,6 +61,24 @@ export function HowItWorksView({ onGoToProofs }: HowItWorksViewProps) {
 
   return (
     <div className="verify-view">
+        <ul className="virtues virtues-top" aria-label="Why Whale Reaction">
+          <li>
+            <span className="virtue-k">01</span>
+            <strong>No oracle, no referee</strong>
+            <span>The answer is already on Solana: every whale move is a public Jupiter Perps event.</span>
+          </li>
+          <li>
+            <span className="virtue-k">02</span>
+            <strong>Verify it in one click</strong>
+            <span>Every counted move links to Solscan. Anyone can rerun the count and get the same result.</span>
+          </li>
+          <li>
+            <span className="virtue-k">03</span>
+            <strong>Bet in one tap</strong>
+            <span>No wallet to install. You get test SOL and 50 mUSDC the moment you open the page.</span>
+          </li>
+        </ul>
+
       {/* 1. Whale Thermometer (Section 4) */}
       <section className="event-bundle">
         <div className="event-header">
