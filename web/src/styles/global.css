@@ -2442,3 +2442,214 @@ input {
     display: none;
   }
 }
+
+/* ================================================================
+   Final finish (Dec 5, late): lighter type, aligned grids, trade page
+   ================================================================ */
+
+/* Lighter, more delicate type: 600 is the heaviest weight anywhere. */
+body {
+  font-weight: 400;
+}
+.hero-title-min {
+  font-weight: 500;
+  letter-spacing: -0.05em;
+}
+.event-title-min,
+.tide-question,
+.feed-title,
+.trade-question,
+.ticket-title,
+.thermo-title,
+.event-title,
+.brand-title {
+  font-weight: 500;
+}
+.tide-side,
+.nav-tab,
+.side-btn,
+.switcher-pill,
+.amount-chip {
+  font-weight: 500;
+}
+.tide-price,
+.countdown-value-min,
+.price-yes,
+.price-no,
+.position-val {
+  font-weight: 500;
+}
+strong,
+b {
+  font-weight: 600;
+}
+
+/* One content width for every section so edges line up */
+.main-container {
+  max-width: 1080px;
+}
+
+/* Virtues strip */
+.virtues {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--hull-edge);
+  background: var(--hull-edge);
+}
+.virtues li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  background: rgba(6, 11, 21, 0.78);
+  backdrop-filter: blur(6px);
+}
+.virtue-k {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--tide-buy);
+  letter-spacing: 0.08em;
+}
+.virtues strong {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+.virtues li > span:last-child {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  text-wrap: pretty;
+}
+
+/* Trade page: one row of equal-height chips, panels that line up */
+.market-switcher-bar {
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.market-switcher-bar::-webkit-scrollbar {
+  display: none;
+}
+.switcher-group {
+  flex: 0 0 auto;
+  height: 36px;
+  padding: 0 4px 0 12px;
+  gap: 8px;
+  border-radius: 10px;
+  background: var(--hull);
+  border: 1px solid var(--hull-edge);
+  backdrop-filter: blur(6px);
+}
+.switcher-group:has(.switcher-main) {
+  padding: 0;
+}
+.switcher-group.active {
+  border-color: rgba(20, 241, 149, 0.35);
+}
+.switcher-group.settled {
+  opacity: 0.72;
+}
+.switcher-main {
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.switcher-group.active .switcher-main {
+  color: var(--text-primary);
+}
+.switcher-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.switcher-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--text-muted);
+}
+.switcher-dot.open {
+  background: var(--tide-buy);
+  box-shadow: 0 0 6px rgba(20, 241, 149, 0.6);
+}
+.switcher-pill {
+  height: 28px;
+  min-width: 28px;
+  padding: 0 8px;
+  font-size: 12px;
+}
+.switcher-pill.active {
+  background: rgba(20, 241, 149, 0.1);
+  border-color: rgba(20, 241, 149, 0.35);
+  color: var(--tide-buy-ink);
+}
+.trade-grid {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+.trade-panel {
+  background: var(--hull);
+  border: 1px solid var(--hull-edge);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  backdrop-filter: blur(6px);
+  text-shadow: none;
+  display: flex;
+  flex-direction: column;
+}
+.trade-question {
+  font-size: 20px;
+}
+.price-box,
+.position-box,
+.quote-box {
+  border-radius: 10px;
+  border-color: var(--hull-edge);
+  background: rgba(3, 7, 15, 0.45);
+}
+
+@media (max-width: 900px) {
+  .virtues {
+    grid-template-columns: 1fr;
+  }
+  .trade-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.navbar-inner {
+  max-width: 1080px;
+}
+
+.price-values {
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+@media (max-width: 640px) {
+  .price-yes,
+  .price-no {
+    font-size: 13px;
+  }
+}
