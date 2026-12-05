@@ -20,9 +20,12 @@ import {
   solscanAccountUrl,
 } from "../lib/format";
 import type { LiveMarketSnapshot } from "../hooks/useMarketsLive";
+import type { Connection } from "@solana/web3.js";
+import { RecentTrades } from "../components/RecentTrades";
 import type { MarketConfig } from "../types/data";
 
 interface MarketsHomeViewProps {
+  connection: Connection;
   snapshots: Record<string, LiveMarketSnapshot>;
   loadingLive: boolean;
   lastUpdatedAt: number | null;
@@ -40,6 +43,7 @@ function shortSourceLabel(source: string): string {
 }
 
 export function MarketsHomeView({
+  connection,
   snapshots,
   loadingLive,
   lastUpdatedAt,
@@ -281,6 +285,8 @@ export function MarketsHomeView({
           </section>
         );
       })}
+
+      <RecentTrades connection={connection} />
 
       {/* Minimalist Upcoming Queue */}
       {queuedEvents.map((ev) => (

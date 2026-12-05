@@ -69,6 +69,7 @@ export default function App() {
               lastUpdatedAt={live.lastUpdatedAt}
               rpcError={live.rpcError}
               onRefreshLive={() => void live.refresh()}
+              connection={burner.connection}
               onSelectMarketToTrade={handleSelectMarketToTrade}
               onGoToProofs={handleGoToProofs}
               onGoToVerify={() => setActiveTab("verify")}
