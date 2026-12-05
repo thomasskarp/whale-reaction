@@ -32,8 +32,11 @@ export default function App() {
     }).length;
   }, [allEntries, live.snapshots, nowMs]);
 
-  const handleSelectMarketToTrade = (marketAddress: string) => {
+  const [preferredSide, setPreferredSide] = useState<"yes" | "no" | null>(null);
+
+  const handleSelectMarketToTrade = (marketAddress: string, side?: "yes" | "no") => {
     setSelectedMarketAddr(marketAddress);
+    setPreferredSide(side ?? null);
     setActiveTab("trade");
   };
 
@@ -75,6 +78,7 @@ export default function App() {
           {activeTab === "trade" && (
             <TradeView
               selectedMarketAddr={selectedMarketAddr}
+              preferredSide={preferredSide}
               onSelectMarket={setSelectedMarketAddr}
               snapshots={live.snapshots}
               positions={live.positions}

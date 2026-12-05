@@ -1,5 +1,5 @@
 // Cloudflare Worker: tops up a brand-new Whale Reaction devnet burner with a little
-// SOL for fees. The pm-AMM faucet gives mUSDC but 0 SOL, and without SOL a burner
+// SOL for fees and 50 mUSDC to bet with. The pm-AMM faucet gives mUSDC but 0 SOL, and without SOL a burner
 // cannot sign. DEVNET ONLY. No dependencies: raw JSON-RPC + WebCrypto Ed25519.
 // Secret GAS_WALLET_SECRET: a devnet-only keypair made for this Worker (JSON array, 64 bytes).
 // GET /address returns its public key and balance, so it can be topped up.
@@ -9,6 +9,15 @@ const RPCS = ["https://solana-devnet.gateway.tatum.io", "https://solana-devnet.a
 const TOP_UP_LAMPORTS = 10_000_000; // 0.01 SOL
 const ONLY_BELOW_LAMPORTS = 3_000_000; // 0.003 SOL
 const PER_IP_PER_HOUR = 5;
+// mUSDC (pm-AMM devnet test dollars, classic SPL token, 6 decimals). The pm-AMM faucet has a
+// daily cap, so new burners also get a few mUSDC from this wallet's own stock.
+const MUSDC_MINT = "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ";
+const MUSDC_DECIMALS = 6;
+const MUSDC_GIFT = 50_000_000n; // 50 mUSDC
+const MUSDC_ONLY_BELOW = 10_000_000n; // wallets with 10+ mUSDC get none
+const GAS_MUSDC_ATA = "5zdexb2tXv4Gm8WHfUVEygk4VUr53vsmWGWwnZUn91Y7"; // this wallet's mUSDC account
+const TOKEN_PROGRAM = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA";
+const ATA_PROGRAM = "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL";
 const ALLOWED = [/^https:\/\/reaccion-ballena\.vercel\.app$/, /^https:\/\/[a-z0-9-]+\.vercel\.app$/, /^http:\/\/localhost:\d+$/];
 
 const hits = new Map();
@@ -44,6 +53,14 @@ async function lamportsOf(address) {
   return value ? value.lamports : 0;
 }
 
+/** Raw mUSDC units in a token account (0 if it does not exist yet). */
+async function tokenUnitsOf(address) {
+  const { value } = await rpc("getAccountInfo", [address, { commitment: "confirmed", encoding: "base64" }]);
+  if (!value) return 0n;
+  const data = Uint8Array.from(atob(value.data[0]), (c) => c.charCodeAt(0));
+  return data.length >= 72 ? new DataView(data.buffer).getBigUint64(64, true) : 0n;
+}
+
 async function rpc(method, params) {
   let last;
   for (const url of RPCS) {
@@ -70,23 +87,43 @@ async function gasKey(secret) {
   return { key, from: kp.slice(32, 64) };
 }
 
-async function transfer(secret, to) {
+/**
+ * One transaction: SOL for fees (if sol) and/or 50 mUSDC (if usdcAta). The recipient's mUSDC
+ * account comes from the browser, but the Associated Token program checks it is the real one
+ * for (wallet, mUSDC) before anything is sent to it.
+ */
+async function topUp(secret, to, { sol, usdcAta }) {
   const { key, from } = await gasKey(secret);
   const { value } = await rpc("getLatestBlockhash", [{ commitment: "confirmed" }]);
-  const data = concat(Uint8Array.from([2, 0, 0, 0]), u64le(TOP_UP_LAMPORTS)); // SystemProgram::Transfer
+  const zero = new Uint8Array(32);
+  // accounts: 0 payer (signer, w) | 1 wallet (w) | 2 wallet mUSDC (w) | 3 our mUSDC (w)
+  //           4 mint | 5 system | 6 token program | 7 ATA program  (read-only)
+  const keys = usdcAta
+    ? [from, to, b58decode(usdcAta), b58decode(GAS_MUSDC_ATA), b58decode(MUSDC_MINT), zero, b58decode(TOKEN_PROGRAM), b58decode(ATA_PROGRAM)]
+    : [from, to, zero];
+  const ix = [];
+  if (sol) ix.push(concat(Uint8Array.from([5, 2, 0, 1, 12, 2, 0, 0, 0]), u64le(TOP_UP_LAMPORTS)));
+  if (usdcAta) {
+    ix.push(Uint8Array.from([7, 6, 0, 2, 1, 4, 5, 6, 1, 1])); // CreateIdempotent
+    ix.push(concat(Uint8Array.from([6, 4, 3, 4, 2, 0, 10, 12]), u64le(MUSDC_GIFT), Uint8Array.from([MUSDC_DECIMALS]))); // TransferChecked
+  }
+  if (!usdcAta) ix[0][0] = 2; // system program index in the short account list
+  const header = usdcAta ? [1, 0, 4] : [1, 0, 1];
   const message = concat(
-    Uint8Array.from([1, 0, 1, 3]), from, to, new Uint8Array(32), b58decode(value.blockhash),
-    Uint8Array.from([1, 2, 2, 0, 1, data.length]), data,
+    Uint8Array.from([...header, keys.length]), ...keys, b58decode(value.blockhash),
+    Uint8Array.from([ix.length]), ...ix,
   );
   const sig = new Uint8Array(await crypto.subtle.sign({ name: "Ed25519" }, key, message));
   const signature = await rpc("sendTransaction", [b64(concat(Uint8Array.from([1]), sig, message)), { encoding: "base64", preflightCommitment: "confirmed" }]);
-  for (let i = 0; i < 25; i++) {
-    const st = (await rpc("getSignatureStatuses", [[signature]])).value[0];
-    if (st?.err) throw new Error("transfer failed on-chain");
+  // Wait for confirmation; free RPCs rate-limit polling, so a failed poll is not a failed top-up.
+  for (let i = 0; i < 12; i++) {
+    await new Promise((r) => setTimeout(r, 1500));
+    let st;
+    try { st = (await rpc("getSignatureStatuses", [[signature]])).value[0]; } catch { continue; }
+    if (st?.err) throw new Error("top-up failed on-chain");
     if (st && (st.confirmationStatus === "confirmed" || st.confirmationStatus === "finalized")) return signature;
-    await new Promise((r) => setTimeout(r, 800));
   }
-  return signature; // sent, not yet confirmed
+  return signature; // sent; the browser re-reads balances anyway
 }
 
 function cors(origin) {
@@ -108,11 +145,16 @@ export default {
     }
     if (req.method !== "POST") return reply(405, { error: "POST only" });
 
-    let to, wallet;
+    let to, wallet, usdcAta;
     try {
-      wallet = (await req.json()).wallet;
-      to = b58decode(String(wallet));
+      const body = await req.json();
+      wallet = String(body.wallet);
+      to = b58decode(wallet);
       if (to.length !== 32) throw new Error();
+      if (body.usdcAta != null) {
+        usdcAta = String(body.usdcAta);
+        if (b58decode(usdcAta).length !== 32) throw new Error();
+      }
     } catch {
       return reply(400, { error: "invalid wallet" });
     }
@@ -125,12 +167,18 @@ export default {
     hits.set(ip, recent);
 
     try {
-      const balance = await lamportsOf(wallet);
-      if (balance >= ONLY_BELOW_LAMPORTS) return reply(200, { ok: true, skipped: "wallet already has gas", sol: balance / 1e9 });
-      const signature = await transfer(env.GAS_WALLET_SECRET, to);
-      return reply(200, { ok: true, signature, sol: TOP_UP_LAMPORTS / 1e9 });
+      const needSol = (await lamportsOf(wallet)) < ONLY_BELOW_LAMPORTS;
+      const needUsdc = usdcAta ? (await tokenUnitsOf(usdcAta)) < MUSDC_ONLY_BELOW : false;
+      if (!needSol && !needUsdc) return reply(200, { ok: true, skipped: "wallet already funded" });
+      const signature = await topUp(env.GAS_WALLET_SECRET, to, { sol: needSol, usdcAta: needUsdc ? usdcAta : null });
+      return reply(200, {
+        ok: true,
+        signature,
+        sol: needSol ? TOP_UP_LAMPORTS / 1e9 : 0,
+        usdc: needUsdc ? Number(MUSDC_GIFT) / 10 ** MUSDC_DECIMALS : 0,
+      });
     } catch (e) {
-      return reply(502, { error: `gas transfer failed: ${e instanceof Error ? e.message : String(e)}` });
+      return reply(502, { error: `top-up failed: ${e instanceof Error ? e.message : String(e)}` });
     }
   },
 };
