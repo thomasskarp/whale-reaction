@@ -30,8 +30,8 @@ export const DEVNET = {
   programId: new PublicKey("GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y"),
   usdcMint: new PublicKey("3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ"), // mUSDC, 6 dp
   faucetUrl: "https://pm-amm-devnet.vercel.app/api/faucet",
-  /** Our own Vercel function: sends a little devnet SOL for fees (the faucet sends none). */
-  gasUrl: "/api/gas",
+  /** Our Cloudflare Worker (gas-worker/): sends a little devnet SOL for fees (the faucet sends none). */
+  gasUrl: "https://whale-reaction-gas.grancobud.workers.dev",
 };
 
 /** Change it per app so two apps on the same domain don't share a wallet. */
@@ -126,7 +126,7 @@ export async function fundBurner(connection: Connection, owner: PublicKey): Prom
   }
 }
 
-/** Ask our /api/gas function for a little devnet SOL. Never throws. */
+/** Ask our gas Worker for a little devnet SOL. Never throws. */
 export async function requestGas(owner: PublicKey): Promise<boolean> {
   try {
     const res = await fetch(DEVNET.gasUrl, {

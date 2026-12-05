@@ -69,7 +69,7 @@ It reads the whales' Jupiter Perps history from mainnet, decodes the events with
 
 ```
 web/            the app (React + Vite): markets, trading with a burner wallet, proofs
-api/gas.mjs     gives new burner wallets a little devnet SOL for fees
+gas-worker/     Cloudflare Worker that gives new burner wallets a little devnet SOL for fees
 src/            the engine: cohort, Jupiter Perps decoder, counter, resolution, markets
 test/           unit tests
 config/         every rule and threshold (cohort.json)
