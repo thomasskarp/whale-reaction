@@ -72,7 +72,7 @@ export function ProofsView({
   const resolvedLiveMarkets = useMemo(() => {
     const out: Array<{ eventTitle: string; key: MarketKey; cfg: MarketConfig; winner: "yes" | "no" }> = [];
     for (const bundle of Object.values(marketsData)) {
-      for (const key of ["A", "B", "C"] as const) {
+      for (const key of ["W", "A", "B", "C"] as const) {
         const cfg = bundle.markets[key];
         if (!cfg) continue;
         const snap = snapshots[cfg.market];
@@ -161,6 +161,7 @@ export function ProofsView({
   const baseWhalesMoved = baseline.whalesUp + baseline.whalesDown + baseline.whalesFlat;
   const postWhalesMoved = totals.whalesUp + totals.whalesDown + totals.whalesFlat;
 
+  const outcomeW = outcomes.W_whales_buy ?? null;
   const outcomeA = outcomes.A_more_whales_long ?? "NO";
   const outcomeB = outcomes.B_more_liquidations_than_day_before ?? "NO";
   const outcomeC = outcomes.C_price_up ?? "NO";
@@ -275,6 +276,24 @@ export function ProofsView({
           </div>
         </div>
 
+        {outcomeW && (
+          <div className="outcome-card" style={{ marginBottom: 14 }}>
+            <div className="outcome-top">
+              <span className="market-key-pill">Whale move · buy or sell SOL?</span>
+              <span className={`outcome-badge ${outcomeW === "YES" ? "yes" : "no"}`}>
+                {outcomeW === "YES" ? "A · Whales bought" : "B · Whales sold"}
+              </span>
+            </div>
+            <div className="outcome-metric">
+              <strong>{totals.whalesUp}</strong> whales bought vs <strong>{totals.whalesDown}</strong> sold ·
+              net {formatCompactUsd(totals.netLongChangeUsd)} SOL long exposure
+            </div>
+          </div>
+        )}
+
+        <p className="mono" style={{ fontSize: 11, color: "var(--text-muted)", margin: "0 0 8px" }}>
+          Earlier 3-question format (also resolved from the same proof):
+        </p>
         <div className="markets-grid" style={{ marginBottom: 14 }}>
           <div className="outcome-card">
             <div className="outcome-top">

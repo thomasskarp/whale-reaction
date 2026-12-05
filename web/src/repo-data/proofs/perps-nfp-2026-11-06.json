@@ -12,7 +12,7 @@
  },
  "cohortHash": "bbe906d279ca8369c0f9b73f03ebe0bae8516b572e74ac3b5fd9e4a127496801",
  "cohortSize": 153,
- "rulesHash": "7f83b11ce9da56b1949b85e419f63b9a65ad0910b04d13223940257fe1d514f9",
+ "rulesHash": "1093df8d5903272b781f2466fb3c39eb313530da10753192d70fbda995cc444a",
  "markets": [
   "SOL"
  ],
@@ -32,7 +32,8 @@
  "outcomes": {
   "A_more_whales_long": "YES",
   "B_more_liquidations_than_day_before": "NO",
-  "C_price_up": "NO"
+  "C_price_up": "NO",
+  "W_whales_buy": "YES"
  },
  "moves": [
   {
@@ -1100,7 +1101,7 @@
    "explorer": "https://solscan.io/tx/54axh3gt3Y2kRozPSUu9qh48eS91C3qbMtsQ5gVyiA5g2NnJWMPshfjrHVTrS3hG67engSid8GZAzpaxDvfTG4WC"
   }
  ],
- "generatedAt": "2026-12-02T11:41:16.852Z",
+ "generatedAt": "2026-12-05T12:17:37.006Z",
  "baseline": {
   "whalesUp": 13,
   "whalesDown": 8,

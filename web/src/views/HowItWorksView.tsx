@@ -19,6 +19,15 @@ interface HowItWorksViewProps {
 
 const COHORT_PAGE_SIZE = 8;
 
+const EVENT_SHORT: Record<string, string> = { nfp: "US Jobs", fomc: "FOMC", cpi: "US CPI", imp: "US Imports" };
+
+function shortEventTitle(id: string, at: string, fallback: string): string {
+  const prefix = EVENT_SHORT[id.split("-")[0]];
+  if (!prefix) return fallback;
+  const d = new Date(at).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  return `${prefix} · ${d}`;
+}
+
 function fmtUsdCompact(val: number): string {
   const abs = Math.abs(val);
   if (abs >= 1_000_000) return `$${(abs / 1_000_000).toFixed(2)}M`;
@@ -70,25 +79,21 @@ export function HowItWorksView({ onGoToProofs }: HowItWorksViewProps) {
             const postWhales = p.totals.whalesUp + p.totals.whalesDown + p.totals.whalesFlat;
             const maxWhales = Math.max(baseWhales, postWhales, 1);
             const maxEvents = Math.max(p.baseline.eventsCounted, p.totals.eventsCounted, 1);
-            const outcomeA = p.outcomes.A_more_whales_long ?? "NO";
+            const outcomeW = p.outcomes.W_whales_buy ?? p.outcomes.A_more_whales_long ?? "NO";
 
             return (
               <div key={p.event.id} className="thermo-card">
                 <div className="thermo-top">
                   <div>
                     <div className="thermo-title">
-                      {p.event.id.startsWith("nfp")
-                        ? "US Jobs · Nov 6"
-                        : p.event.id.startsWith("fomc")
-                          ? "FOMC · Oct 28"
-                          : p.event.title}
+                      {shortEventTitle(p.event.id, p.event.at, p.event.title)}
                     </div>
                     <div className="mono" style={{ fontSize: 11, color: "var(--text-muted)" }}>
                       {formatUtcDateTime(p.event.at)}
                     </div>
                   </div>
-                  <span className={`outcome-badge ${outcomeA === "YES" ? "yes" : "no"}`}>
-                    A: {outcomeA}
+                  <span className={`outcome-badge ${outcomeW === "YES" ? "yes" : "no"}`}>
+                    {outcomeW === "YES" ? "Whales bought" : "Whales sold"}
                   </span>
                 </div>
 

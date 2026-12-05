@@ -30,6 +30,8 @@ export const DEVNET = {
   programId: new PublicKey("GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y"),
   usdcMint: new PublicKey("3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ"), // mUSDC, 6 dp
   faucetUrl: "https://pm-amm-devnet.vercel.app/api/faucet",
+  /** Our Cloudflare Worker (gas-worker/): sends a little devnet SOL for fees (the faucet sends none). */
+  gasUrl: "https://whale-reaction-gas.grancobud.workers.dev",
 };
 
 /** Change it per app so two apps on the same domain don't share a wallet. */
@@ -124,6 +126,20 @@ export async function fundBurner(connection: Connection, owner: PublicKey): Prom
   }
 }
 
+/** Ask our gas Worker for a little devnet SOL. Never throws. */
+export async function requestGas(owner: PublicKey): Promise<boolean> {
+  try {
+    const res = await fetch(DEVNET.gasUrl, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ wallet: owner.toBase58() }),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}
+
 /** Below these, `ensureFunded` asks the faucet for a top-up. */
 export const LOW = { sol: 0.003, usdc: 10 };
 
@@ -131,8 +147,11 @@ export const LOW = { sol: 0.003, usdc: 10 };
 export async function ensureFunded(connection: Connection, owner: PublicKey) {
   const before = await getBalances(connection, owner);
   if (before.sol >= LOW.sol && before.usdc >= LOW.usdc) return { balances: before, fund: null };
-  const fund = before.usdc < LOW.usdc ? await fundBurner(connection, owner) : null;
-  const after = fund?.funded ? await getBalances(connection, owner) : before;
+  const [fund, gas] = await Promise.all([
+    before.usdc < LOW.usdc ? fundBurner(connection, owner) : Promise.resolve(null),
+    before.sol < LOW.sol ? requestGas(owner) : Promise.resolve(false),
+  ]);
+  const after = fund?.funded || gas ? await getBalances(connection, owner) : before;
   return { balances: after, fund };
 }
 

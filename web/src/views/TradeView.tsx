@@ -13,7 +13,7 @@ import {
   Loader2,
   RefreshCw,
 } from "lucide-react";
-import { MARKET_QUESTION_COPY, getAllMarketEntries, marketsData } from "../lib/dataLoader";
+import { MARKET_QUESTION_COPY, getAllMarketEntries, marketsData, sideLabels, visibleKeys } from "../lib/dataLoader";
 import {
   formatCountdown,
   formatUsdPrice,
@@ -25,7 +25,6 @@ import { minOutput, quoteSwap } from "../lib/pmamm/pm-amm-helpers";
 import type { Balances } from "../lib/pmamm/burner";
 import type { LiveMarketSnapshot, UserPositionBalance } from "../hooks/useMarketsLive";
 import { formatSolanaTxError, type TradeReceipt } from "../lib/pmamm/txHelpers";
-import type { MarketKey } from "../types/data";
 
 interface TradeViewProps {
   selectedMarketAddr: string;
@@ -41,6 +40,14 @@ interface TradeViewProps {
 }
 
 const PRESET_AMOUNTS = [5, 10, 25];
+
+const EVENT_SHORT: Record<string, string> = { nfp: "Jobs", fomc: "Fed", cpi: "CPI", imp: "Imports" };
+
+function switcherLabel(eventId: string): string {
+  const m = eventId.match(/^([a-z]+)-\d{4}-(\d{2})-(\d{2})$/);
+  if (!m) return eventId;
+  return `${EVENT_SHORT[m[1]] ?? m[1]} ${m[2]}/${m[3]}`;
+}
 
 export function TradeView({
   selectedMarketAddr,
@@ -84,6 +91,7 @@ export function TradeView({
 
   const { eventId, bundle, marketKey, config } = activeEntry;
   const copy = MARKET_QUESTION_COPY[marketKey];
+  const labels = sideLabels(marketKey);
   const snap = snapshots[config.market];
   const pos = positions[config.market] ?? { yesBalance: 0, noBalance: 0 };
 
@@ -254,10 +262,10 @@ export function TradeView({
         {bundles.map(([evId, b]) => (
           <div key={evId} className="switcher-group">
             <span className="switcher-label">
-              {evId.startsWith("nfp") ? "Jobs 12/04" : evId.startsWith("fomc") ? "Fed 12/09" : evId}
+              {switcherLabel(evId)}
             </span>
             <div className="switcher-pills">
-              {(["A", "B", "C"] as MarketKey[]).map((k) => {
+              {visibleKeys(b).map((k) => {
                 const m = b.markets[k];
                 if (!m) return null;
                 const active = m.market === config.market;
@@ -271,7 +279,7 @@ export function TradeView({
                       onSelectMarket(m.market);
                     }}
                   >
-                    {k}
+                    {k === "W" ? "Buy / Sell" : k}
                   </button>
                 );
               })}
@@ -289,7 +297,7 @@ export function TradeView({
               <span
                 className={`status-badge ${resolved ? "resolved" : expired ? "closed" : "open"}`}
               >
-                {resolved ? `Resolved: ${winner?.toUpperCase()}` : expired ? "Closed" : "Open"}
+                {resolved ? `Resolved: ${winner === "yes" ? labels.yes : labels.no}` : expired ? "Closed" : "Open"}
               </span>
               <span className="market-key-pill" title={copy.rule}>
                 {copy.badge}
@@ -323,8 +331,8 @@ export function TradeView({
               <span className="mono">{snap ? "LIVE" : "SEED"}</span>
             </div>
             <div className="price-values">
-              <span className="price-yes">YES {formatUsdPrice(yesPrice)}</span>
-              <span className="price-no">NO {formatUsdPrice(noPrice)}</span>
+              <span className="price-yes">{labels.yes} {formatUsdPrice(yesPrice)}</span>
+              <span className="price-no">{labels.no} {formatUsdPrice(noPrice)}</span>
             </div>
             <div className="price-bar">
               <div
@@ -354,7 +362,7 @@ export function TradeView({
 
             <div className="position-grid">
               <div className="position-cell">
-                <span className="position-side yes">YES shares</span>
+                <span className="position-side yes">{labels.yesShort} shares</span>
                 <span className="mono position-val">{pos.yesBalance.toFixed(2)}</span>
                 {!expired && !resolved && pos.yesBalance > 0.01 && (
                   <button
@@ -369,7 +377,7 @@ export function TradeView({
               </div>
 
               <div className="position-cell">
-                <span className="position-side no">NO shares</span>
+                <span className="position-side no">{labels.noShort} shares</span>
                 <span className="mono position-val">{pos.noBalance.toFixed(2)}</span>
                 {!expired && !resolved && pos.noBalance > 0.01 && (
                   <button
@@ -426,7 +434,7 @@ export function TradeView({
                 setTxError(null);
               }}
             >
-              <span>BUY YES</span>
+              <span>{marketKey === "W" ? labels.yes : "BUY YES"}</span>
               <span className="mono">{formatUsdPrice(yesPrice)}</span>
             </button>
             <button
@@ -437,7 +445,7 @@ export function TradeView({
                 setTxError(null);
               }}
             >
-              <span>BUY NO</span>
+              <span>{marketKey === "W" ? labels.no : "BUY NO"}</span>
               <span className="mono">{formatUsdPrice(noPrice)}</span>
             </button>
           </div>
