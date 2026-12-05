@@ -14,6 +14,7 @@ import {
 } from "../lib/dataLoader";
 import {
   formatCountdown,
+  formatUsdPrice,
   formatUtcDateTime,
   shortAddr,
   solscanAccountUrl,
@@ -215,7 +216,7 @@ export function MarketsHomeView({
                             <span className="tide-letter">{o.letter}</span>
                             <span className="tide-label">{o.label}</span>
                             <span className="tide-price mono">
-                              {won ? "Won" : `${Math.round(o.price * 100)}¢`}
+                              {won ? "Won" : formatUsdPrice(o.price)}
                             </span>
                           </button>
                         );
@@ -256,7 +257,7 @@ export function MarketsHomeView({
                       <span className="legacy-key mono">{key}</span>
                       <span className="legacy-q">{copy.title}</span>
                       <span className="legacy-price mono">
-                        {resolved && winner ? `Result: ${winner.toUpperCase()}` : `YES ${Math.round(yesPrice * 100)}¢`}
+                        {resolved && winner ? `Result: ${winner.toUpperCase()}` : `YES ${formatUsdPrice(yesPrice)}`}
                       </span>
                       <a
                         className="solscan-link"

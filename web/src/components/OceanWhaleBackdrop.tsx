@@ -165,87 +165,105 @@ const SOLANA_MARK_W = 397.7;
 const SOLANA_MARK_H = 311.7;
 
 /**
- * High-DPI Solana coin sprite: glassy dark face, thin gradient rim, the real
- * Solana logomark with its brand gradient, and a soft specular highlight.
- * Drawn once at 2x and downscaled when rendered, so it stays crisp.
+ * Glassy orb sprites ("bubbles" of money): a dark translucent sphere with a rim light,
+ * a soft inner glow and a specular highlight, carrying either the official Solana mark
+ * or a dollar sign. Drawn once at 2x and downscaled, so they stay crisp.
  */
-function createSolanaCoinSprite(): HTMLCanvasElement {
+function createOrbSprite(kind: "sol" | "usd"): HTMLCanvasElement {
   const size = 192;
   const c = document.createElement("canvas");
   c.width = size;
   c.height = size;
   const ctx = c.getContext("2d");
   if (!ctx) return c;
-
   const cx = size / 2;
   const cy = size / 2;
-  const r = size * 0.42;
+  const r = size * 0.4;
+  const tint = kind === "sol" ? [20, 241, 149] : [56, 189, 248];
+  const rgba = (a: number) => `rgba(${tint[0]}, ${tint[1]}, ${tint[2]}, ${a})`;
 
-  // Soft underwater glow
-  const glow = ctx.createRadialGradient(cx, cy, r * 0.8, cx, cy, size * 0.5);
-  glow.addColorStop(0, "rgba(20, 241, 149, 0.18)");
-  glow.addColorStop(0.55, "rgba(153, 69, 255, 0.08)");
-  glow.addColorStop(1, "rgba(0, 0, 0, 0)");
-  ctx.fillStyle = glow;
+  // Outer halo in the water
+  const halo = ctx.createRadialGradient(cx, cy, r * 0.9, cx, cy, size * 0.5);
+  halo.addColorStop(0, rgba(0.16));
+  halo.addColorStop(1, rgba(0));
+  ctx.fillStyle = halo;
   ctx.beginPath();
   ctx.arc(cx, cy, size * 0.5, 0, Math.PI * 2);
   ctx.fill();
 
-  // Thin brand-gradient rim
-  const rimGrad = ctx.createLinearGradient(cx - r, cy + r, cx + r, cy - r);
-  rimGrad.addColorStop(0, "#9945FF");
-  rimGrad.addColorStop(0.5, "#19FB9B");
-  rimGrad.addColorStop(1, "#00D1FF");
-  ctx.fillStyle = rimGrad;
+  // Sphere body: lit from the top-left, deep at the bottom-right
+  const body = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.1, cx, cy, r);
+  body.addColorStop(0, "rgba(40, 62, 92, 0.95)");
+  body.addColorStop(0.55, "rgba(10, 20, 38, 0.95)");
+  body.addColorStop(1, "rgba(3, 7, 16, 0.98)");
+  ctx.fillStyle = body;
   ctx.beginPath();
   ctx.arc(cx, cy, r, 0, Math.PI * 2);
   ctx.fill();
 
-  // Deep glassy face
-  const faceGrad = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.05, cx, cy, r * 0.95);
-  faceGrad.addColorStop(0, "#1c2a44");
-  faceGrad.addColorStop(0.6, "#0b1222");
-  faceGrad.addColorStop(1, "#04070f");
-  ctx.fillStyle = faceGrad;
+  // Inner glow rising from the bottom (light passing through the glass)
+  const inner = ctx.createRadialGradient(cx, cy + r * 0.55, r * 0.05, cx, cy + r * 0.3, r * 0.9);
+  inner.addColorStop(0, rgba(0.35));
+  inner.addColorStop(1, rgba(0));
+  ctx.fillStyle = inner;
   ctx.beginPath();
-  ctx.arc(cx, cy, r * 0.9, 0, Math.PI * 2);
+  ctx.arc(cx, cy, r, 0, Math.PI * 2);
   ctx.fill();
 
-  // Inner hairline ring
-  ctx.strokeStyle = "rgba(255, 255, 255, 0.12)";
-  ctx.lineWidth = 1.5;
+  // Rim light
+  ctx.lineWidth = r * 0.07;
+  const rim = ctx.createLinearGradient(cx - r, cy + r, cx + r, cy - r);
+  if (kind === "sol") {
+    rim.addColorStop(0, "#9945FF");
+    rim.addColorStop(0.5, "#19FB9B");
+    rim.addColorStop(1, "#00D1FF");
+  } else {
+    rim.addColorStop(0, "#2775CA");
+    rim.addColorStop(1, "#7dd3fc");
+  }
+  ctx.strokeStyle = rim;
   ctx.beginPath();
-  ctx.arc(cx, cy, r * 0.82, 0, Math.PI * 2);
+  ctx.arc(cx, cy, r * 0.965, 0, Math.PI * 2);
   ctx.stroke();
 
-  // Official logomark, centered, with a faint glow behind it
-  const markW = r * 1.0;
-  const scale = markW / SOLANA_MARK_W;
-  const markH = SOLANA_MARK_H * scale;
+  // Mark
   ctx.save();
-  ctx.translate(cx - markW / 2, cy - markH / 2);
-  ctx.scale(scale, scale);
-  const markGrad = ctx.createLinearGradient(360.9, -37.5, 141.2, 383.3);
-  markGrad.addColorStop(0, "#00FFA3");
-  markGrad.addColorStop(1, "#DC1FFF");
-  ctx.shadowColor = "rgba(20, 241, 149, 0.45)";
-  ctx.shadowBlur = 18 / scale;
-  ctx.fillStyle = markGrad;
-  ctx.fill(new Path2D(SOLANA_MARK_PATH));
+  ctx.shadowColor = rgba(0.55);
+  ctx.shadowBlur = 14;
+  if (kind === "sol") {
+    const markW = r * 0.95;
+    const scale = markW / SOLANA_MARK_W;
+    const markH = SOLANA_MARK_H * scale;
+    ctx.translate(cx - markW / 2, cy - markH / 2);
+    ctx.scale(scale, scale);
+    const g = ctx.createLinearGradient(360.9, -37.5, 141.2, 383.3);
+    g.addColorStop(0, "#00FFA3");
+    g.addColorStop(1, "#DC1FFF");
+    ctx.fillStyle = g;
+    ctx.fill(new Path2D(SOLANA_MARK_PATH));
+  } else {
+    ctx.fillStyle = "#e0f2fe";
+    ctx.font = `700 ${Math.round(r * 1.15)}px "Geist", "Inter", system-ui, sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("$", cx, cy + r * 0.04);
+  }
   ctx.restore();
 
-  // Specular highlight (top-left), clipped to the face
+  // Specular highlight + small glint: what makes it read as a ball, not a disc
   ctx.save();
   ctx.beginPath();
-  ctx.arc(cx, cy, r * 0.9, 0, Math.PI * 2);
+  ctx.arc(cx, cy, r, 0, Math.PI * 2);
   ctx.clip();
-  const spec = ctx.createLinearGradient(cx - r, cy - r, cx + r * 0.2, cy + r * 0.2);
-  spec.addColorStop(0, "rgba(255, 255, 255, 0.22)");
-  spec.addColorStop(0.45, "rgba(255, 255, 255, 0.04)");
+  const spec = ctx.createRadialGradient(cx - r * 0.38, cy - r * 0.48, 0, cx - r * 0.38, cy - r * 0.48, r * 0.62);
+  spec.addColorStop(0, "rgba(255, 255, 255, 0.42)");
+  spec.addColorStop(0.5, "rgba(255, 255, 255, 0.08)");
   spec.addColorStop(1, "rgba(255, 255, 255, 0)");
   ctx.fillStyle = spec;
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = "rgba(255, 255, 255, 0.75)";
   ctx.beginPath();
-  ctx.ellipse(cx - r * 0.25, cy - r * 0.35, r * 0.85, r * 0.5, -Math.PI / 5, 0, Math.PI * 2);
+  ctx.ellipse(cx - r * 0.42, cy - r * 0.52, r * 0.13, r * 0.07, -Math.PI / 4, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 
@@ -269,7 +287,7 @@ export function OceanWhaleBackdrop({ enabled = true }: OceanWhaleBackdropProps) 
     const fgCtx = fgCanvas.getContext("2d");
     if (!bgCtx || !fgCtx) return;
 
-    const coinSprite = createSolanaCoinSprite();
+    const orbSprites = { sol: createOrbSprite("sol"), usd: createOrbSprite("usd") };
 
     let animId = 0;
     let width = window.innerWidth;
@@ -297,8 +315,8 @@ export function OceanWhaleBackdrop({ enabled = true }: OceanWhaleBackdropProps) 
 
     const bodyImg = new Image();
     const jawImg = new Image();
-    bodyImg.src = "/assets/whale-body.png";
-    jawImg.src = "/assets/whale-jaw.png";
+    bodyImg.src = "/assets/whale-body@2x.webp";
+    jawImg.src = "/assets/whale-jaw@2x.webp";
 
     let bodyLoaded = false;
     let jawLoaded = false;
@@ -366,7 +384,7 @@ export function OceanWhaleBackdrop({ enabled = true }: OceanWhaleBackdropProps) 
           orbitSpeed: (0.05 + Math.random() * 0.09) * (i % 6 === 0 ? -1 : 1),
           size: (18 + Math.random() * 12) * (0.62 + z * 0.52),
           alpha: 0.45 + z * 0.5,
-          hue: "",
+          hue: Math.random() < 0.72 ? "sol" : "usd",
           phase: Math.random() * Math.PI * 2,
           tumbleSpeed: 0.8 + Math.random() * 1.1,
           eaten: false,
@@ -571,16 +589,16 @@ export function OceanWhaleBackdrop({ enabled = true }: OceanWhaleBackdropProps) 
           p.canBeEaten && pauseRemaining <= 0 && mDist < suctionRadius * 0.65 && jawOpen > 0.38;
         const targetCtx = !beingSwallowed && p.z >= 0.62 ? fgCtx : bgCtx;
 
-        // Gentle 3D underwater coin tumble (scaleX oscillation, keeping Solana mark clear)
-        const tumble = 0.68 + 0.32 * Math.cos(timeSec * p.tumbleSpeed + p.phase);
-        const tilt = Math.sin(timeSec * 0.7 + p.phase) * 0.25;
+        // Orbs don't flip: a gentle breathing scale and a slow sway instead
+        const tumble = 0.96 + 0.04 * Math.cos(timeSec * p.tumbleSpeed + p.phase);
+        const tilt = Math.sin(timeSec * 0.7 + p.phase) * 0.12;
 
         targetCtx.save();
         targetCtx.translate(p.x, p.y);
         targetCtx.rotate(tilt);
-        targetCtx.scale(tumble, 1);
+        targetCtx.scale(tumble, tumble);
         targetCtx.globalAlpha = p.alpha * fadeAtPause;
-        targetCtx.drawImage(coinSprite, -p.size * 0.5, -p.size * 0.5, p.size, p.size);
+        targetCtx.drawImage(p.hue === "usd" ? orbSprites.usd : orbSprites.sol, -p.size * 0.5, -p.size * 0.5, p.size, p.size);
         targetCtx.restore();
       }
 

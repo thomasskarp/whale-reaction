@@ -233,35 +233,24 @@ export function HowItWorksView({ onGoToProofs }: HowItWorksViewProps) {
 
         <section className="event-bundle" style={{ marginBottom: 0 }}>
           <h2 className="event-title-min" style={{ marginBottom: 12 }}>
-            Free On-Chain Verification &amp; Limits
+            Verified on-chain, free for anyone
           </h2>
 
           <div className="verify-steps">
             <div className="verify-step">
               <ShieldCheck size={14} color="#38BDF8" />
-              <span>Jupiter Perps events decoded via public on-chain Anchor IDL</span>
+              <span>Every whale move is a Jupiter Perps event, decoded with the program's public on-chain IDL</span>
             </div>
             <div className="verify-step">
               <ShieldCheck size={14} color="#38BDF8" />
-              <span>Market C resolved from on-chain Pyth SOL/USD</span>
+              <span>SOL price read straight from the Pyth SOL/USD account on Solana</span>
             </div>
             <div className="verify-step">
               <ShieldCheck size={14} color="#14F195" />
-              <span>Settled on PREDICT pm-AMM (Solana Devnet)</span>
+              <span>Markets trade and settle on PREDICT pm-AMM (Solana devnet)</span>
             </div>
           </div>
 
-          <div className="limits-box">
-            <div style={{ fontSize: 11.5, fontWeight: 600, color: "var(--warn-color)", marginBottom: 6 }}>
-              Honest Limitations
-            </div>
-            <ul className="limits-list">
-              <li>Small active sample per release (15–40 whales; 3–4 wallets can sway Market A).</li>
-              <li>Two backtests do not prove causation (Nov 6 jobs saw more activity prior).</li>
-              <li>Leveraged perps traders, not net-worth holders.</li>
-              <li>Resolution is triggered by our public-event script; on-chain resolver comes next.</li>
-            </ul>
-          </div>
 
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 12 }}>
             <a
