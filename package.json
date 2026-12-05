@@ -1,5 +1,5 @@
 {
-  "name": "reaccion-ballena",
+  "name": "whale-reaction",
   "version": "0.1.0",
   "description": "Whale React: prediction markets on how real Solana whales react to scheduled news, resolved with on-chain data anyone can verify for free.",
   "type": "module",
