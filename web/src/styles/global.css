@@ -2103,3 +2103,235 @@ button {
     transition: none;
   }
 }
+
+/* ================================================================
+   Typography & finish (Dec 5)
+   Geist for the interface, Geist Mono for every number, Instrument
+   Serif only for the big headline. Scale 1.25 from a 14px base:
+   11 · 12 · 14 · 16 · 18 · 22 · 28 · 44+.
+   ================================================================ */
+
+:root {
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-primary: #eef2f7;
+  --text-secondary: #a3b0c2;
+  --text-muted: #6b7a90;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+body {
+  font-size: 14px;
+  font-feature-settings: "ss01", "cv11";
+  letter-spacing: -0.003em;
+}
+button,
+input {
+  font-family: inherit;
+}
+.mono,
+.tide-price,
+.countdown-value-min,
+.wallet-bal,
+.legacy-price,
+.nav-count {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+::selection {
+  background: rgba(20, 241, 149, 0.28);
+  color: #fff;
+}
+
+/* Header */
+.brand-title {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.badge-devnet {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+.nav-tab {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+}
+
+/* Hero: centered, one serif moment */
+.hero-minimal {
+  max-width: 720px;
+  margin: 18px auto 34px;
+  padding: 0 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero-eyebrow-min {
+  margin: 0 0 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.hero-title-min {
+  font-family: var(--font-sans);
+  font-size: clamp(34px, 5.4vw, 60px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  margin: 0 0 16px;
+  color: #f8fafc;
+  text-wrap: balance;
+}
+.hero-title-min em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-size: 1.12em;
+  color: var(--tide-buy);
+}
+.hero-sub-min {
+  max-width: 560px;
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  text-wrap: pretty;
+}
+.hero-sub-min strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.hero-sync {
+  margin: 0;
+  padding: 5px 8px 5px 10px;
+  border-radius: 999px;
+  background: rgba(6, 11, 21, 0.6);
+  border: 1px solid var(--hull-edge);
+  font-size: 11px;
+}
+
+/* Event cards */
+.event-title-min {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.event-meta-min {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.status-badge {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  padding: 3px 7px;
+}
+.countdown-label-min {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+.tide-question {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.tide-side {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.tide-price {
+  font-size: 15px;
+  font-weight: 600;
+}
+.tide-foot,
+.legacy-row {
+  font-variant-numeric: tabular-nums;
+}
+.legacy-q {
+  font-size: 13px;
+}
+
+/* Proofs / How it works / Trade headings use the same voice */
+.trade-question,
+.event-title,
+.thermo-title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.trade-question {
+  font-size: 22px;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.market-key-pill {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Upcoming row */
+.upcoming-min {
+  font-size: 12px;
+  border-style: solid;
+  border-color: var(--hull-edge);
+  background: var(--hull);
+}
+
+@media (max-width: 640px) {
+  .hero-minimal {
+    margin: 8px auto 22px;
+  }
+  .hero-title-min {
+    font-size: 34px;
+  }
+  .hero-sub-min {
+    font-size: 15px;
+  }
+  .trade-question {
+    font-size: 19px;
+  }
+}
+
+/* Soft pool of shade behind the hero so coins never fight the words */
+.hero-minimal {
+  position: relative;
+  isolation: isolate;
+}
+.hero-minimal::before {
+  content: "";
+  position: absolute;
+  inset: -28px -60px;
+  z-index: -1;
+  background: radial-gradient(ellipse at center, rgba(3, 7, 15, 0.82) 0%, rgba(3, 7, 15, 0.55) 45%, rgba(3, 7, 15, 0) 72%);
+  pointer-events: none;
+}
+
+.main-container {
+  overflow-x: clip;
+}
+@media (max-width: 640px) {
+  .hero-eyebrow-min {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+  .hero-minimal::before {
+    inset: -16px -12px;
+  }
+}

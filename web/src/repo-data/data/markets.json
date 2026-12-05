@@ -19,7 +19,9 @@
     "marketId": 104958508073146,
     "market": "7fgUVGzB3SpN3FUQExLDEvhfJb3pekWaXVFmBpshdY5j",
     "createSignature": "3zMbfsRR1biXJmcTkti5r936DLbengkWrUAQ9vK1QFvbpuhnng53b2fBuvsGQjDYGY4XjMZ3N27CGNc8tKTWntHa",
-    "liquidityMusdc": 150
+    "liquidityMusdc": 150,
+    "resolveSignature": "5RYh6F8jSY5VHP1JSZET2qdba8QFCk3PV6at14Ca7SuW7mjV7mReq5CuRJgAR1bHknVKAyR3HbaGhXDiRsjik1Jd",
+    "resolvedSide": "yes"
    },
    "B": {
     "key": "B",
@@ -29,7 +31,9 @@
     "marketId": 78557184333805,
     "market": "CVbnjw6LBMcWL6FokGZdjpBsLkE82nT9cRsY7o7Wkz4V",
     "createSignature": "g4tLJfUNyVTDgYb1GudpDpcT7KPxTG1eWHam8tyDLD9CWrZMRYcB46AZQxPpP3QVdr3L9Smo3WddsBv9RpsqBxm",
-    "liquidityMusdc": 150
+    "liquidityMusdc": 150,
+    "resolveSignature": "3ZN3Lsap9zDwB3WAcanyGZod3aRsU6QE7ggVJV1mYz2WGfHfN24AvUSFLD5MPyf3AgWGJrNLuULDc31JVY6HekwK",
+    "resolvedSide": "yes"
    },
    "C": {
     "key": "C",
@@ -39,7 +43,9 @@
     "marketId": 16873259832475,
     "market": "9K27Bw7h4m5sMMbEEDfu24Ri4AXPKjLFmRskNSH86YyD",
     "createSignature": "3UvWSd6p42Q6fDLy2LLsQc2oZ1PXNNT8a4TFmhU1DExgPy9vQexgEQ7ZkDtoy3tgYt8QxbgTmiicTiJjBv6Wub9e",
-    "liquidityMusdc": 150
+    "liquidityMusdc": 150,
+    "resolveSignature": "5uFBVP9eQAzcUF45HmUREkCxhGykfJyR23hBLujhzgqER9ujFeL9ENmcycXCbw97kwKUiH3nW5j6RqT7A9SqkJHk",
+    "resolvedSide": "no"
    }
   }
  },

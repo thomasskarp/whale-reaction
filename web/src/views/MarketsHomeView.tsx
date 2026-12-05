@@ -84,37 +84,34 @@ export function MarketsHomeView({
     <div>
       {/* Minimal Hero */}
       <section className="hero-minimal">
-        <div className="hero-minimal-top">
-          <div>
-            <h1 className="hero-title-min">Bet on how Solana whales react.</h1>
-            <p className="hero-sub-min">
-              One market per news: <strong>whales buy SOL</strong> or <strong>whales sell SOL</strong>.
-            </p>
-            <p className="hero-sub-min" style={{ marginTop: 4 }}>
-              The blockchain is the referee — no oracle. 153 Jupiter Perps whales · verified on-chain.
-            </p>
-          </div>
-
-          <div className="sync-inline" style={{ marginTop: 0 }}>
-            <span className={`sync-dot ${rpcError ? "warn" : "ok"}`} />
-            <span className="mono">
-              {rpcError
-                ? "Devnet offline (static mode)"
-                : loadingLive && !lastUpdatedAt
-                  ? "Syncing…"
-                  : lastUpdatedAt
-                    ? `Devnet · ${new Date(lastUpdatedAt).toLocaleTimeString()}`
-                    : "Devnet live"}
-            </span>
-            <button
-              type="button"
-              className="btn-icon-min"
-              onClick={onRefreshLive}
-              title="Refresh live devnet prices"
-            >
-              <RefreshCw size={12} />
-            </button>
-          </div>
+        <p className="hero-eyebrow-min">Solana devnet · Jupiter Perps · PREDICT pm-AMM</p>
+        <h1 className="hero-title-min">
+          Bet on how Solana <em>whales</em> react.
+        </h1>
+        <p className="hero-sub-min">
+          One market per big US release: do the 153 largest perps traders <strong>buy</strong> or{" "}
+          <strong>sell</strong> SOL? Settled from on-chain data. No oracle, no referee.
+        </p>
+        <div className="sync-inline hero-sync">
+          <span className={`sync-dot ${rpcError ? "warn" : "ok"}`} />
+          <span className="mono">
+            {rpcError
+              ? "Devnet offline (static mode)"
+              : loadingLive && !lastUpdatedAt
+                ? "Syncing…"
+                : lastUpdatedAt
+                  ? `Live on devnet · ${new Date(lastUpdatedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`
+                  : "Devnet live"}
+          </span>
+          <button
+            type="button"
+            className="btn-icon-min"
+            onClick={onRefreshLive}
+            title="Refresh live devnet prices"
+            aria-label="Refresh live devnet prices"
+          >
+            <RefreshCw size={12} />
+          </button>
         </div>
       </section>
 
