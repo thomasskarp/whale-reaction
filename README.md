@@ -2,7 +2,7 @@
 
 **Bet on how Solana whales react to big news. The blockchain is the referee: no oracle.**
 
-Live app (Solana devnet, test money): https://reaccion-ballena.vercel.app
+Live app (Solana devnet, test money): https://whalereact.dev.ar (mirror: https://reaccion-ballena.vercel.app)
 
 Built for the Solana **Perps & Prediction Markets** hackathon (December 2026), on **PREDICT's pm-AMM**.
 
