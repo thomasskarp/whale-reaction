@@ -18,7 +18,7 @@ const MUSDC_ONLY_BELOW = 10_000_000n; // wallets with 10+ mUSDC get none
 const GAS_MUSDC_ATA = "5zdexb2tXv4Gm8WHfUVEygk4VUr53vsmWGWwnZUn91Y7"; // this wallet's mUSDC account
 const TOKEN_PROGRAM = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA";
 const ATA_PROGRAM = "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL";
-const ALLOWED = [/^https:\/\/reaccion-ballena\.vercel\.app$/, /^https:\/\/[a-z0-9-]+\.vercel\.app$/, /^http:\/\/localhost:\d+$/];
+const ALLOWED = [/^https:\/\/whalereact\.dev\.ar$/, /^https:\/\/reaccion-ballena\.vercel\.app$/, /^https:\/\/[a-z0-9-]+\.vercel\.app$/, /^http:\/\/localhost:\d+$/];
 
 const hits = new Map();
 
